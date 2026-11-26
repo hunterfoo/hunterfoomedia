@@ -52,3 +52,17 @@ https://hunterfoomedia.com/* https://www.hunterfoomedia.com/:splat 301
 /zh/articles/* /zh/notes/:splat 301
 /ms/articles /ms/notes/ 301
 /ms/articles/* /ms/notes/:splat 301
+
+# Leftover i18n source was being published by Pages; send it to the live Chinese services page.
+/tools/src_zh/services /zh/services/ 301
+/tools/src_zh/services/ /zh/services/ 301
+/tools/src_zh/services/index.html /zh/services/ 301
+/tools/src_zh/services/ai-automation /zh/services/#ai-consultant 301
+/tools/src_zh/services/ai-automation/ /zh/services/#ai-consultant 301
+/tools/src_zh/services/ai-automation/index.html /zh/services/#ai-consultant 301
+/tools/src_zh/services/personal-brand /zh/services/ 301
+/tools/src_zh/services/personal-brand/ /zh/services/ 301
+/tools/src_zh/services/personal-brand/index.html /zh/services/ 301
+/tools/src_zh/services/social-reels /zh/services/#social-media 301
+/tools/src_zh/services/social-reels/ /zh/services/#social-media 301
+/tools/src_zh/services/social-reels/index.html /zh/services/#social-media 301
