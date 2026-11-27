@@ -74,3 +74,13 @@ footer .legal{font-size:12px;color:var(--muted);padding:0 0 22px;margin:0}footer
 .footer-nav{align-items:flex-start;gap:14px 40px}.fn-g{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;max-width:640px}
 .fn-g strong{flex:0 0 100%;color:var(--orange);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
 @media(max-width:760px){.footer-nav{flex-direction:column}}
+
+/* Notes article figures (cover under title + inline images). 1200x630, same as og-image. */
+.note-figure{margin:22px 0 8px;max-width:900px}
+.note-figure img{width:100%;height:auto;display:block;aspect-ratio:1200/630;object-fit:cover;background:#ccd1cb}
+.note-figure figcaption{font-size:13px;line-height:1.6;color:#64705f;margin:8px 0 20px}
+.note-image-slot{width:100%;aspect-ratio:1200/630;background:#ccd1cb;border:1px dashed #9aa894;display:flex;align-items:center;justify-content:center;text-align:center;color:#64705f;font-size:13px;letter-spacing:.04em;padding:16px;box-sizing:border-box}
+.page-intro .note-cover{margin:18px 0 8px;max-width:900px}
+.page-intro .note-cover .note-image-slot{background:#1c332b;border-color:#3d564c;color:#c7d1c9}
+.page-intro .note-cover figcaption{color:#c7d1c9}
+@media(max-width:760px){.note-figure,.page-intro .note-cover{margin-left:0;margin-right:0}}

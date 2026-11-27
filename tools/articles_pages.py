@@ -400,184 +400,156 @@ TOUCH_EN = "https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/touchpoint-b
 TOUCH_BM = "https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/touchpoint-budget-bm.pdf"
 
 ART4_EN = """
-<p>On 9 October 2026 the government tabled Budget 2027. For this Budget 2027 Malaysia SME AI grant, the %s set aside 30 million ringgit through MDEC to help 4,000 micro, small and medium enterprises (MSMEs) adopt AI and automate their operations. The same programme will also train and certify 5,000 AI professionals. In the official %s, this is named the MDEC AI Enablement Programme (Program Pendayaan AI).</p>
-<p>The speech does not say how much each business can get, which costs qualify, who is eligible, or when applications open. The RM30 million also covers training and certification, so it is not a fixed grant for every firm. Applications are not open yet.</p>
-<p>You do not have to wait in a vacuum. Start now by sorting out which work in the business is worth automating first. When MDEC publishes the rules, you will have a concrete case ready. If the grant does not come through, that plan still works. These Malaysian grants do not apply to businesses in Singapore. We serve businesses in Malaysia and Singapore; only eligible Malaysian MSMEs could use this programme once it opens.</p>
+<p>Since Budget 2027 came out, quite a few business owners have asked me the same thing: how do I get the Budget 2027 Malaysia SME AI grant? It sounds as if you have to move now, or you will miss it.</p>
+<!-- IMAGE PLACEHOLDER: inline-1. Do not generate this image. When the designer delivers the file, replace the inner slot with: <img src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-1.jpg" width="1200" height="630" alt="A small-business owner in Malaysia messaging or talking with someone about the AI grant after the budget was tabled"> -->
+<figure class="note-figure" data-image-slot="inline-1" data-src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-1.jpg" data-size="1200x630">
+<div class="note-image-slot" role="img" aria-label="A small-business owner in Malaysia messaging or talking with someone about the AI grant after the budget was tabled"><span>Image to come · 1200×630 · inline 1</span></div>
+<figcaption>Image to come · 1200×630 · inline 1</figcaption>
+</figure>
 
-<h2>What official documents have confirmed</h2>
-<p>These points are in the Ministry of Finance documents, not in vendor commentary:</p>
-<ul>
-<li>A MDEC fund of 30 million ringgit will help 4,000 MSMEs adopt AI and automate their operations, and will train and certify 5,000 AI professionals (Budget Speech 2027, paragraph 157).</li>
-<li>The official name in the Budget 2027 touchpoints is the AI Enablement Programme, or Program Pendayaan AI in Malay.</li>
-<li>The same touchpoints also list a MADANI MSME &amp; Hawker Digital Grant (Geran Digital PMKS &amp; Penjaja Madani) of 100 million ringgit under Bank Simpanan Nasional (BSN), for MSMEs, cooperatives, professional service providers and hawkers. The amount per applicant, what it covers, and how to apply have not been published. Do not assume the 2025 digital-grant rules still apply.</li>
-</ul>
-<p>Read the primary sources yourself: the %s and the %s (the Malay text is in the %s).</p>
+<p>I get that feeling. The budget does include support for smaller businesses that want to use AI, and it sounds like money you can use right away. My view is different. The money is not in companies' hands yet. The rules are not out, and applications are not open. What a company should do first is not fill in a form. It is to get clear about one thing: which piece of work in the company is actually worth automating first.</p>
+<p>When I go into a company, I do not start with “which grant are you applying for?”, and I do not start by handing over a new tool. I first watch how the team already works: which tasks keep repeating and eat up the day, which work faces the customer, and which work is internal. Only then do we talk about where AI fits, what to do first, and how. That is how I work as a Forward Deployed Engineer (FDE). If a grant comes later, good. If it does not, this work is still worth doing.</p>
+<!-- IMAGE PLACEHOLDER: inline-2. Do not generate this image. When the designer delivers the file, replace the inner slot with: <img src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-2.jpg" width="1200" height="630" alt="Someone sitting with a small company team, looking at everyday work rather than presenting a slide deck"> -->
+<figure class="note-figure" data-image-slot="inline-2" data-src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-2.jpg" data-size="1200x630">
+<div class="note-image-slot" role="img" aria-label="Someone sitting with a small company team, looking at everyday work rather than presenting a slide deck"><span>Image to come · 1200×630 · inline 2</span></div>
+<figcaption>Image to come · 1200×630 · inline 2</figcaption>
+</figure>
 
-<h2>What has not been announced yet</h2>
-<ul>
-<li>The amount of support per business.</li>
-<li>Whether help will be a cash grant, a voucher, a payment to a vendor, or something else.</li>
-<li>Which costs qualify: subscriptions, training, consulting, or hands-on implementation.</li>
-<li>Who may apply, and whether a vendor must be on an approved list.</li>
-<li>The application date, form and process.</li>
-</ul>
-<p>Until MDEC and the Ministry of Finance publish those rules, nobody can honestly promise that a project will be covered, or that an application will be approved.</p>
-
-<h2>What to do now</h2>
-<p>While the details are pending, a business can already:</p>
-<ul>
-<li>Write down one or two tasks that actually take up time, and why they are worth automating first.</li>
-<li>Note who does that work today, which tools you already use, and what “done” would look like.</li>
-<li>Keep your company or business registration documents ready, so you are not starting from zero when the window opens.</li>
-</ul>
-<p>Treat any later grant as a possible extra, not as the reason to start. If you want company-side tax treatment of software or related spending, including accelerated capital allowances, ask your tax adviser. We do not give tax advice, and we cannot say whether a particular invoice will qualify.</p>
-
-<h2>How this relates to our FDE service</h2>
-<p>If you are not sure which work to automate first, look at our <a href="/services/#ai-consultant">AI consulting / Forward Deployed Engineer (FDE) service</a>, or the rest of <a href="/services/">what we offer</a>. We work inside the business: we learn how the team actually operates, then help you decide where AI fits, what to do first, and how — and we can help implement it if you want us to.</p>
-<p>That is not a grant application service, and it does not guarantee that FDE work will be a qualifying cost. Hunter Foo Media is not an MDEC-approved vendor, and we do not appear on any published Budget 2027 vendor list — because no such 2027 list has been published. For a wider view of how we work as Forward Deployed Engineers, see <a href="/notes/keeping-your-business-in-step-with-ai/">Keeping your business in step with AI</a>.</p>
-<p>If you would like to sort out a first step, message us on WhatsApp. You approve each step. We do not promise search rankings, grant approval, or recommendations from AI tools. Fees are by written quote.</p>
-""" % (ext(BUDGET_SPEECH, "Budget Speech 2027"), ext(TOUCH_EN, "Budget 2027 touchpoints"), ext(BUDGET_SPEECH, "Budget Speech 2027 (PDF)"), ext(TOUCH_EN, "English touchpoints (PDF)"), ext(TOUCH_BM, "Malay ringkasan langkah (PDF)"))
+<p>On the official numbers, I will only repeat what the government has already written. Budget 2027 set aside 30 million ringgit for MDEC's AI Enablement Programme (Program Pendayaan AI) to help 4,000 MSMEs adopt AI and automate their operations; the same fund also includes training. How much each business may get, and how to apply, have not been published. Some people divide 30 million by 4,000 and get about RM7,500. That is not an official figure. If you want to check, read the %s and the %s yourself.</p>
+<p>So that is what I have been telling owners: first get clear about the work you want to do. When the details come out, you can prepare the application. We work with businesses in Malaysia and Singapore, but this grant is only for eligible Malaysian companies. If you are in Singapore and asking the same question, the first step is still the same: decide what you actually want to automate. I am not an MDEC-approved vendor, and I cannot promise that any application will go through. Tax questions are better asked of your tax adviser.</p>
+<p>If you are also wondering which work to automate first, message me on WhatsApp, or take a look at our <a href="/services/#ai-consultant">AI consulting / FDE service</a>. We can look at it together. You approve each step. Fees are by written quote.</p>
+""" % (ext(BUDGET_SPEECH, "Budget Speech 2027"), ext(TOUCH_EN, "Budget 2027 touchpoints"))
 
 ART4_ZH = """
-<p>2026 年 10 月 9 日，政府提呈了 2027 财政预算案 中小企业 AI 补助的相关措施。%s写明：通过 MDEC 拨款 3,000 万令吉，协助 4,000 家微型、小型和中型企业采用 AI 并自动化营运；同一计划也将培训并认证 5,000 名 AI 专业人员。在官方%s里，这项计划的名称是 Program Pendayaan AI（英文为 AI Enablement Programme，下文称 AI 推行计划）。</p>
-<p>演词没有写每家的金额、哪些开支算数、谁可以申请，也没有写何时开放。这 3,000 万令吉还包含培训和认证，所以不是每一家都会拿到一笔固定补助。现在还不能申请。</p>
-<p>企业不必空等。先理清公司里哪一项工作适合先自动化，等 MDEC 公布细则，再准备申请。就算最后没有补助，这套做法本身仍然用得上。马来西亚这项补助不适用于新加坡的企业。我们服务新马企业；开放后，只有符合资格的马来西亚企业才可能用到它。</p>
+<p>这些天，2027 年财政预算案一公布，就有不少老板来问我同一件事：2027 财政预算案 中小企业 AI 补助怎么申请？怎样才能拿到？好像不赶快动手，就会错过。</p>
+<!-- IMAGE PLACEHOLDER: inline-1. Do not generate this image. When the designer delivers the file, replace the inner slot with: <img src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-1.jpg" width="1200" height="630" alt="马来西亚中小企业老板在预算案公布后，正跟人问起 AI 补助的事"> -->
+<figure class="note-figure" data-image-slot="inline-1" data-src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-1.jpg" data-size="1200x630">
+<div class="note-image-slot" role="img" aria-label="马来西亚中小企业老板在预算案公布后，正跟人问起 AI 补助的事"><span>图片待补 · 1200×630 · 文中图 1</span></div>
+<figcaption>图片待补 · 1200×630 · 文中图 1</figcaption>
+</figure>
 
-<h2>官方已经写明的</h2>
-<p>下面这些来自财政部文件，不是厂商自己的解读：</p>
-<ul>
-<li>MDEC 基金 3,000 万令吉，协助 4,000 家 PMKS 采用 AI 并自动化营运，并培训认证 5,000 名 AI 专业人员（2027 年预算案演词第 157 段）。</li>
-<li>预算步骤摘要里的正式名称是 Program Pendayaan AI / AI Enablement Programme（AI 推行计划）。</li>
-<li>同一份摘要还列出一项由 BSN 经手的 Geran Digital PMKS &amp; Penjaja Madani（MADANI MSME &amp; Hawker Digital Grant），总额 1 亿令吉，对象包括 PMKS、合作社、专业服务提供者和小贩。每家金额、覆盖范围和申请办法尚未公布。不要假定 2025 年数码补助的旧规则仍然适用。</li>
-</ul>
-<p>建议直接看原文：%s，以及%s（马来文见%s）。</p>
+<p>我理解这种心情。预算案里确实有给中小企业用 AI 的支持，听起来像一笔可以马上用的钱。可是在我看来，钱还没到企业手上。细则没出来，窗口也还没开。你现在最该做的，不是先写申请，而是先弄清楚：公司里哪一件事，值得先用 AI 来做。</p>
+<p>我进到一家企业里，不会先问你想申请哪个补助，也不会先塞一个新工具给你。我会先看你们平时怎么做事：哪些工作天天在重复、最花时间，哪些是对着客户的，哪些是对内的。看清楚了，才谈哪里适合用 AI、先做什么、怎么做。这就是我做 FDE（驻场 AI 工程师）时的做法。补助有最好，没有的话，这件事本身还是该做的。</p>
+<!-- IMAGE PLACEHOLDER: inline-2. Do not generate this image. When the designer delivers the file, replace the inner slot with: <img src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-2.jpg" width="1200" height="630" alt="有人坐在一家小企业的团队旁边，一起看日常怎么做事，而不是在放简报"> -->
+<figure class="note-figure" data-image-slot="inline-2" data-src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-2.jpg" data-size="1200x630">
+<div class="note-image-slot" role="img" aria-label="有人坐在一家小企业的团队旁边，一起看日常怎么做事，而不是在放简报"><span>图片待补 · 1200×630 · 文中图 2</span></div>
+<figcaption>图片待补 · 1200×630 · 文中图 2</figcaption>
+</figure>
 
-<h2>尚未公布的</h2>
-<ul>
-<li>每家能获得多少支持。</li>
-<li>援助会是现金、抵用券、付给供应商，还是别的形式。</li>
-<li>哪些开支算数：订阅、培训、顾问，还是落地实施。</li>
-<li>谁可以申请，以及供应商是否必须先进入认可名单。</li>
-<li>申请日期、表格和流程。</li>
-</ul>
-<p>在 MDEC 和财政部公布这些规则之前，没有人可以诚实保证某个项目一定会被覆盖，或申请一定能获批。</p>
-
-<h2>企业现在可以做的</h2>
-<p>细则还没出来，企业已经可以先做这些：</p>
-<ul>
-<li>写下公司里真正占时间的一两项工作，以及为什么值得先自动化。</li>
-<li>记下现在是谁在做、已经在用哪些工具、做到什么程度算完成。</li>
-<li>把公司或商业登记文件备齐，等窗口一开，就不用从头找资料。</li>
-</ul>
-<p>以后如果有补助，把它当成可能的额外支持，而不是动手的前提。如果公司想了解软件或相关开支的税务处理，包括加速资本津贴，请向你的税务顾问查询。我们不提供税务意见，也不能判断某一张发票能不能申报。</p>
-
-<h2>这和我们的 FDE 服务怎么接</h2>
-<p>如果还不确定哪一项工作该先自动化，可以先看我们的<a href="/services/#ai-consultant">AI 顾问｜FDE 驻场式陪跑</a>，或<a href="/services/">全部五项服务</a>。我们会进到企业里面，先了解团队怎么做事，再一起判断哪里适合用 AI、先做什么、怎么做；需要落地时，也可以帮忙执行。</p>
-<p>这不是代为申请补助的服务，也不能保证 FDE 的工作一定属于合格开支。Hunter Foo Media 不是 MDEC 认可供应商，也不在任何已公布的 2027 年补助供应商名单上——因为这样的 2027 年名单尚未公布。若想更完整地了解我们作为 Forward Deployed Engineer 的做法，可阅读<a href="/notes/keeping-your-business-in-step-with-ai/">AI 不停迭代，公司怎样持续跟上？</a>。</p>
-<p>我们做 FDE 驻场式陪跑，为的是解决企业对 AI 的焦虑，帮你跟上 AI 的脚步。若想先理清第一步，欢迎 WhatsApp 我们。每一步都由你确认。我们不保证搜索排名、补助获批，或被 AI 工具推荐。费用以书面报价为准。</p>
-""" % (ext(BUDGET_SPEECH, "预算案演词"), ext(TOUCH_BM, "Belanjawan 2027 步骤摘要"), ext(BUDGET_SPEECH, "2027 年预算案演词（PDF）"), ext(TOUCH_EN, "英文步骤摘要（PDF）"), ext(TOUCH_BM, "马来文步骤摘要（PDF）"))
+<p>讲到数字，我只转述官方已经写下的：预算案给 MDEC 的 AI 推行计划（Program Pendayaan AI）拨了 3,000 万令吉，要帮 4,000 家中小企业用上 AI、把营运自动化；同一笔钱也用来做培训。每家能拿多少、怎么申请，都还没公布。有人把 3,000 万除以 4,000，得出大约 7,500 令吉，那不是官方数字。想核对的，可以直接看%s和%s。</p>
+<p>所以我才会跟老板说：先把要做的那件事理清楚。等细则出来再准备申请，不迟。我们服务新马企业，但这笔补助只给马来西亚这边符合资格的企业。新加坡的老板如果也在问，其实重点一样，还是先弄清要做哪一件事。我不是 MDEC 的认可供应商，也不能保证申请一定会过。税务上的问题，去问你的税务顾问就好。</p>
+<p>如果你也在想，公司到底该先自动化哪一项工作，欢迎 WhatsApp 我，也可以先看看我们的<a href="/services/#ai-consultant">AI 顾问｜FDE 驻场式陪跑</a>。我们可以一起看。每一步都由你确认。费用以书面报价为准。</p>
+""" % (ext(BUDGET_SPEECH, "预算案演词"), ext(TOUCH_BM, "步骤摘要"))
 
 ART4_MS = """
-<p>Pada 9 Oktober 2026 kerajaan membentangkan Belanjawan 2027. Untuk Belanjawan 2027 geran AI PMKS ini, %s memperuntukkan 30 juta ringgit melalui MDEC untuk membantu 4,000 perusahaan mikro, kecil dan sederhana (PMKS) menerima pakai AI dan mengautomasikan operasi. Program yang sama juga akan melatih dan memperakui 5,000 profesional AI. Dalam %s rasmi, rancangan ini dinamakan Program Pendayaan AI (AI Enablement Programme).</p>
-<p>Ucapan itu tidak menyatakan berapa yang boleh diterima setiap perniagaan, perbelanjaan mana yang layak, siapa yang boleh memohon, atau bila permohonan dibuka. RM30 juta itu juga merangkumi latihan dan pentauliahan, jadi ia bukan geran tetap untuk setiap firma. Permohonan belum dibuka.</p>
-<p>Anda tidak perlu menunggu tanpa membuat apa-apa. Mulakan sekarang dengan menyusun kerja mana dalam perniagaan yang wajar diautomasikan dahulu. Apabila MDEC menerbitkan peraturan, anda sudah ada kes yang jelas. Jika geran tidak diluluskan, rancangan itu tetap berguna. Geran Malaysia ini tidak terpakai kepada perniagaan di Singapura. Kami berkhidmat untuk perniagaan di Malaysia dan Singapura; hanya PMKS Malaysia yang layak mungkin menggunakan program ini apabila ia dibuka.</p>
+<p>Sejak Belanjawan 2027 diumumkan, ramai juga boss datang tanya saya perkara yang sama: macam mana nak dapat Belanjawan 2027 geran AI PMKS? Macam kalau tak cepat-cepat mohon, akan terlepas.</p>
+<!-- IMAGE PLACEHOLDER: inline-1. Do not generate this image. When the designer delivers the file, replace the inner slot with: <img src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-1.jpg" width="1200" height="630" alt="Seorang pemilik PKS di Malaysia bertanya tentang geran AI selepas belanjawan diumumkan"> -->
+<figure class="note-figure" data-image-slot="inline-1" data-src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-1.jpg" data-size="1200x630">
+<div class="note-image-slot" role="img" aria-label="Seorang pemilik PKS di Malaysia bertanya tentang geran AI selepas belanjawan diumumkan"><span>Imej menyusul · 1200×630 · imej dalam teks 1</span></div>
+<figcaption>Imej menyusul · 1200×630 · imej dalam teks 1</figcaption>
+</figure>
 
-<h2>Apa yang sudah disahkan dokumen rasmi</h2>
-<p>Perkara ini ada dalam dokumen Kementerian Kewangan, bukan tafsiran vendor:</p>
-<ul>
-<li>Dana MDEC sebanyak 30 juta ringgit akan membantu 4,000 PMKS menerima pakai AI dan mengautomasikan operasi, serta melatih dan memperakui 5,000 profesional AI (Ucapan Belanjawan 2027, perenggan 157).</li>
-<li>Nama rasmi dalam ringkasan langkah Belanjawan 2027 ialah Program Pendayaan AI, atau AI Enablement Programme dalam bahasa Inggeris.</li>
-<li>Ringkasan yang sama juga menyenaraikan Geran Digital PMKS &amp; Penjaja Madani (MADANI MSME &amp; Hawker Digital Grant) berjumlah 100 juta ringgit di bawah Bank Simpanan Nasional (BSN), untuk PMKS, koperasi, penyedia perkhidmatan profesional dan penjaja. Amaun setiap pemohon, skop, dan cara memohon belum diterbitkan. Jangan anggap peraturan geran digital 2025 masih terpakai.</li>
-</ul>
-<p>Baca sumber utama sendiri: %s dan %s (teks bahasa Inggeris ada dalam %s).</p>
+<p>Saya faham perasaan tu. Memang ada sokongan dalam belanjawan untuk perniagaan kecil yang nak guna AI, dan bunyinya macam duit yang boleh dipakai terus. Pandangan saya lain. Duit tu belum sampai ke tangan syarikat. Peraturan belum keluar, dan permohonan belum dibuka. Apa yang syarikat patut buat dahulu bukan isi borang. Ia ialah nak jelas: kerja mana dalam syarikat yang benar-benar wajar diautomasikan dahulu.</p>
+<p>Bila saya masuk ke suatu syarikat, saya tak mula dengan “geran mana nak dimohon?”, dan saya pun tak mula dengan bagi alat baharu. Saya dulu tengok macam mana pasukan sudah bekerja: kerja mana yang berulang-ulang dan makan masa, mana yang menghadap pelanggan, mana yang dalaman. Lepas tu baru kita cakap di mana AI sesuai, apa dibuat dahulu, dan bagaimana. Itu cara saya kerja sebagai Forward Deployed Engineer (FDE). Kalau geran datang kemudian, bagus. Kalau tak ada pun, kerja ni tetap patut dibuat.</p>
+<!-- IMAGE PLACEHOLDER: inline-2. Do not generate this image. When the designer delivers the file, replace the inner slot with: <img src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-2.jpg" width="1200" height="630" alt="Seseorang duduk bersama pasukan sebuah syarikat kecil, melihat kerja harian, bukan membentang slaid"> -->
+<figure class="note-figure" data-image-slot="inline-2" data-src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-2.jpg" data-size="1200x630">
+<div class="note-image-slot" role="img" aria-label="Seseorang duduk bersama pasukan sebuah syarikat kecil, melihat kerja harian, bukan membentang slaid"><span>Imej menyusul · 1200×630 · imej dalam teks 2</span></div>
+<figcaption>Imej menyusul · 1200×630 · imej dalam teks 2</figcaption>
+</figure>
 
-<h2>Apa yang belum diumumkan</h2>
-<ul>
-<li>Amaun bantuan untuk setiap perniagaan.</li>
-<li>Sama ada bantuan akan berbentuk geran tunai, baucar, bayaran kepada vendor, atau lain-lain.</li>
-<li>Perbelanjaan mana yang layak: langganan, latihan, perundingan, atau pelaksanaan di tapak.</li>
-<li>Siapa yang boleh memohon, dan sama ada vendor mesti berada dalam senarai diluluskan.</li>
-<li>Tarikh, borang dan proses permohonan.</li>
-</ul>
-<p>Sehingga MDEC dan Kementerian Kewangan menerbitkan peraturan itu, tiada siapa yang boleh berjanji secara jujur bahawa sesuatu projek akan dilindungi, atau bahawa permohonan akan diluluskan.</p>
-
-<h2>Apa yang boleh dilakukan sekarang</h2>
-<p>Sementara butiran belum keluar, perniagaan sudah boleh:</p>
-<ul>
-<li>Tulis satu atau dua tugas yang benar-benar mengambil masa, dan mengapa ia wajar diautomasikan dahulu.</li>
-<li>Catat siapa yang membuat kerja itu hari ini, alat yang sudah digunakan, dan apa maksud “siap”.</li>
-<li>Sediakan dokumen pendaftaran syarikat atau perniagaan, supaya anda tidak bermula dari kosong apabila tetingkap dibuka.</li>
-</ul>
-<p>Anggap sebarang geran kemudian sebagai tambahan yang mungkin, bukan sebab untuk bermula. Jika syarikat ingin tahu tentang rawatan cukai untuk perisian atau perbelanjaan berkaitan, termasuk elaun modal dipercepatkan, tanya penasihat cukai anda. Kami tidak memberi nasihat cukai, dan tidak boleh menyatakan sama ada invois tertentu layak.</p>
-
-<h2>Kaitan dengan perkhidmatan FDE kami</h2>
-<p>Jika anda belum pasti kerja mana yang patut diautomasikan dahulu, lihat <a href="/services/#ai-consultant">khidmat rundingan AI / Forward Deployed Engineer (FDE)</a> kami, atau <a href="/services/">semua perkhidmatan kami</a>. Kami bekerja di dalam perniagaan: mempelajari cara pasukan benar-benar beroperasi, kemudian membantu anda memutuskan di mana AI sesuai, apa yang perlu dibuat dahulu, dan bagaimana — serta boleh membantu pelaksanaannya jika anda mahu.</p>
-<p>Ini bukan khidmat memohon geran, dan tidak menjamin bahawa kerja FDE akan menjadi kos yang layak. Hunter Foo Media bukan vendor diluluskan MDEC, dan kami tidak berada dalam mana-mana senarai vendor Belanjawan 2027 yang telah diterbitkan — kerana senarai 2027 sedemikian belum diterbitkan. Untuk gambaran lebih luas tentang kerja kami sebagai Forward Deployed Engineer, baca <a href="/notes/keeping-your-business-in-step-with-ai/">Bagaimana perniagaan boleh kekal seiring dengan AI</a>.</p>
-<p>Jika anda ingin menyusun langkah pertama, WhatsApp kami. Anda meluluskan setiap langkah. Kami tidak menjanjikan kedudukan carian, kelulusan geran, atau cadangan daripada alat AI. Yuran melalui sebut harga bertulis.</p>
-""" % (ext(BUDGET_SPEECH, "Ucapan Belanjawan 2027"), ext(TOUCH_BM, "ringkasan langkah Belanjawan 2027"), ext(BUDGET_SPEECH, "Ucapan Belanjawan 2027 (PDF)"), ext(TOUCH_BM, "ringkasan langkah BM (PDF)"), ext(TOUCH_EN, "touchpoints Inggeris (PDF)"))
+<p>Pasal nombor rasmi, saya hanya ulangi apa yang kerajaan sudah tulis. Belanjawan 2027 memperuntukkan 30 juta ringgit untuk Program Pendayaan AI MDEC (AI Enablement Programme) bagi membantu 4,000 PMKS menerima pakai AI dan mengautomasikan operasi; dana yang sama juga merangkumi latihan. Berapa yang boleh diterima setiap perniagaan, dan cara memohon, belum diterbitkan. Ada orang bahagikan 30 juta dengan 4,000, dapat kira-kira RM7,500. Itu bukan angka rasmi. Kalau nak semak, baca sendiri %s dan %s.</p>
+<p>Jadi itu yang saya cakap dengan boss: dulu jelas kerja yang nak dibuat. Bila butiran keluar, baru sediakan permohonan. Kami berkhidmat untuk perniagaan di Malaysia dan Singapura, tetapi geran ini hanya untuk syarikat Malaysia yang layak. Kalau anda di Singapura dan tanya soalan yang sama, langkah pertama tetap sama: tentukan apa yang benar-benar nak diautomasikan. Saya bukan vendor diluluskan MDEC, dan tak boleh jamin permohonan mesti lulus. Soalan cukai, tanya penasihat cukai anda.</p>
+<p>Kalau anda pun sedang fikir kerja mana yang patut diautomasikan dahulu, WhatsApp saya, atau tengok dulu <a href="/services/#ai-consultant">khidmat rundingan AI / FDE</a> kami. Kita boleh tengok sama-sama. Anda luluskan setiap langkah. Yuran melalui sebut harga bertulis.</p>
+""" % (ext(BUDGET_SPEECH, "Ucapan Belanjawan 2027"), ext(TOUCH_BM, "ringkasan langkah"))
 
 ART4 = {"slug": "budget-2027-malaysia-sme-ai-grant", "date": "2026-11-27",
-  "en": {"title": "Budget 2027 Malaysia SME AI grant | MDEC AI Enablement",
-         "h1": "Budget 2027 Malaysia SME AI grant: the MDEC AI Enablement Programme",
-         "desc": "Budget 2027 Malaysia SME AI grant: the MDEC AI Enablement Programme has RM30 million for 4,000 MSMEs. How to apply is not out; RM7,500 is not official.",
-         "lede": "The Budget 2027 Malaysia SME AI grant has been announced under the MDEC AI Enablement Programme, but the amount per business and how to apply have not been published. RM7,500 is not an official figure.",
-         "eyebrow": "BUDGET 2027 · AI", "body": ART4_EN, "next": "NEXT STEP", "cta": "Want to sort out what to automate first?",
+  "cover": {
+    "src": "/assets/notes/budget-2027-malaysia-sme-ai-grant-cover.jpg",
+    "en": {"alt": "A small-business owner in Malaysia at a desk, looking at a phone after Budget 2027 was tabled",
+           "pending": "Cover image to come · 1200×630",
+           "caption": "Cover image to come · 1200×630"},
+    "zh": {"alt": "马来西亚中小企业老板坐在办公桌前看着手机，像刚听完预算案、正在想 AI 补助的事",
+           "pending": "封面图待补 · 1200×630",
+           "caption": "封面图待补 · 1200×630"},
+    "ms": {"alt": "Seorang pemilik PKS di Malaysia di meja kerja, melihat telefon selepas Belanjawan 2027 diumumkan",
+           "pending": "Imej kulit menyusul · 1200×630",
+           "caption": "Imej kulit menyusul · 1200×630"},
+  },
+  "en": {"title": "Budget 2027 Malaysia SME AI grant: don't rush to apply",
+         "h1": "Budget 2027 Malaysia SME AI grant: the MDEC AI Enablement Programme isn't here yet",
+         "desc": "Budget 2027 Malaysia SME AI grant is out; owners ask me how to apply. My view: the MDEC AI Enablement Programme isn't in hand yet. RM7,500 is not official.",
+         "lede": "Since Budget 2027 came out, quite a few business owners have asked me: how do I get the Budget 2027 Malaysia SME AI grant? My view is simple. The money under the MDEC AI Enablement Programme is not in companies' hands yet, so don't rush to apply.",
+         "eyebrow": "BUDGET 2027 · AI", "body": ART4_EN, "next": "NEXT STEP", "cta": "Wondering what to automate first?",
          "wa": "Hi Hunter, I read your note on the Budget 2027 Malaysia SME AI grant. Our business is: ____", "cta_note": "Malaysian number +60196273143. English or Chinese. Fees by written quote."},
-  "zh": {"title": "2027 财政预算案 中小企业 AI 补助与 AI 推行计划｜Hunter Foo Media",
-         "h1": "2027 财政预算案 中小企业 AI 补助：AI 推行计划官方说了什么",
-         "desc": "2027 财政预算案 中小企业 AI 补助里，AI 推行计划拨了 3,000 万令吉给 4,000 家 PMKS。每家金额和申请办法尚未公布；约 7,500 令吉不是官方数字。",
-         "lede": "2027 财政预算案 中小企业 AI 补助里，官方已为 AI 推行计划拨款，但每家能拿多少、怎么申请，都还没公布。约 7,500 令吉不是官方数字。",
-         "eyebrow": "预算案 · 企业 AI", "body": ART4_ZH, "next": "下一步", "cta": "想先理清哪项工作适合自动化？",
+  "zh": {"title": "2027 财政预算案 中小企业 AI 补助：AI 推行计划还没下来｜Hunter Foo Media",
+         "h1": "2027 财政预算案 中小企业 AI 补助：先别问怎么申请",
+         "desc": "2027 财政预算案 中小企业 AI 补助一出，不少老板问我怎么申请。我的看法是：AI 推行计划的钱还没下来，企业先把要做的事理清。约 7,500 令吉不是官方数字。",
+         "lede": "预算案一出来，最近不少老板问我：2027 财政预算案 中小企业 AI 补助怎么拿？我的看法很简单：AI 推行计划的钱还没到企业手上，先别急着申请。",
+         "eyebrow": "预算案 · 企业 AI", "body": ART4_ZH, "next": "下一步", "cta": "也在想公司该先做哪一件事？",
          "wa": "你好 Hunter，我看了你写的 2027 财政预算案 中小企业 AI 补助。我们的业务是：＿＿", "cta_note": "马来西亚号码 +60196273143。简体中文或英文都行。费用以书面报价为准。"},
-  "ms": {"title": "Belanjawan 2027 geran AI PMKS: Program Pendayaan AI",
-         "h1": "Belanjawan 2027 geran AI PMKS: apa kata Program Pendayaan AI",
-         "desc": "Belanjawan 2027 geran AI PMKS: Program Pendayaan AI ada RM30 juta untuk 4,000 PMKS. Cara mohon belum keluar; RM7,500 bukan angka rasmi.",
-         "lede": "Belanjawan 2027 geran AI PMKS telah diumumkan di bawah Program Pendayaan AI, tetapi amaun setiap perniagaan dan cara memohon belum diterbitkan. RM7,500 bukan angka rasmi.",
-         "eyebrow": "BELANJAWAN 2027 · AI", "body": ART4_MS, "next": "LANGKAH SETERUSNYA", "cta": "Mahu menyusun kerja mana yang patut diautomasikan?",
+  "ms": {"title": "Belanjawan 2027 geran AI PMKS: jangan buru-buru mohon",
+         "h1": "Belanjawan 2027 geran AI PMKS: Program Pendayaan AI belum sampai",
+         "desc": "Belanjawan 2027 geran AI PMKS sudah keluar, boss tanya cara mohon. Pandangan saya: duit Program Pendayaan AI belum sampai. RM7,500 bukan angka rasmi.",
+         "lede": "Sejak Belanjawan 2027 keluar, ramai juga boss tanya saya: macam mana nak dapat Belanjawan 2027 geran AI PMKS? Pandangan saya ringkas. Duit di bawah Program Pendayaan AI belum sampai ke tangan syarikat, jadi jangan buru-buru mohon.",
+         "eyebrow": "BELANJAWAN 2027 · AI", "body": ART4_MS, "next": "LANGKAH SETERUSNYA", "cta": "Sedang fikir kerja mana yang patut diautomasikan dahulu?",
          "wa": "Hai Hunter, saya baca catatan anda tentang Belanjawan 2027 geran AI PMKS. Perniagaan kami: ____", "cta_note": "Nombor Malaysia +60196273143. Bahasa Inggeris atau Cina. Yuran melalui sebut harga bertulis."}}
-
-# Fix typo Mahs -> Mahu before writing! I'll set correctly below if I typo.
 
 ART4["faq"] = {
   "en": [
     ("Can I apply for the Budget 2027 Malaysia SME AI grant now?",
-     "No. Budget 2027 announced the MDEC AI Enablement Programme, but the amount per business, qualifying costs, eligibility and the application process have not been published. Watch MDEC and the Ministry of Finance for the official rules."),
-    ("Is RM7,500 the official amount for each business?",
-     "No. That number is only what you get if you divide RM30 million by 4,000 businesses. It is not an official cap or grant size. The same fund also covers training and certifying 5,000 AI professionals."),
-    ("What should a business do while waiting for the details?",
-     "Start by sorting out which work is worth automating first, and keep your registration documents ready. When the rules are published, you can prepare the application. The plan still works if there is no grant."),
-    ("Does this grant apply to businesses in Singapore?",
-     "No. These are Malaysian Budget measures for eligible Malaysian MSMEs. We serve businesses in Malaysia and Singapore, but a Singapore business cannot use this programme."),
-    ("Are you an MDEC-approved vendor? Can you guarantee approval?",
-     "No. Hunter Foo Media is not an MDEC-approved vendor, and we do not promise that any application will be approved, or that our work will be a qualifying cost. No 2027 vendor list has been published yet."),
+     "Not yet. The MDEC AI Enablement Programme has been announced, but how to apply and how much each business may get have not been published."),
+    ("Is RM7,500 the official amount per business?",
+     "No. That is only what you get if you divide the total by 4,000. It is not an official figure."),
+    ("Can you guarantee approval? Are you an MDEC-approved vendor?",
+     "No. I cannot promise that any application will go through, and I am not an MDEC-approved vendor. Tax questions are better asked of your tax adviser."),
   ],
   "zh": [
     ("现在可以申请 2027 财政预算案 中小企业 AI 补助吗？",
-     "还不能。预算案已宣布 MDEC 的 AI 推行计划，但每家金额、合格开支、申请资格和流程都还没公布。请以 MDEC 和财政部日后发布的官方规则为准。"),
+     "还不能。AI 推行计划已经宣布了，但怎么申请、每家能拿多少，都还没公布。"),
     ("每家是不是 7,500 令吉？",
-     "不是。把 3,000 万令吉除以 4,000 家，只是民间算法，不是官方限额或补助额度。同一笔钱还包含培训并认证 5,000 名 AI 专业人员。"),
-    ("等细则的时候，企业该先做什么？",
-     "先理清哪一项工作适合先自动化，并把登记文件备齐。细则公布后，再准备申请。就算没有补助，这套做法仍然用得上。"),
-    ("新加坡的企业能用这项补助吗？",
-     "不能。这是马来西亚预算案给符合资格的马来西亚企业的措施。我们服务新马企业，但新加坡的企业不能使用这项计划。"),
-    ("你们是 MDEC 认可供应商吗？能保证申请通过吗？",
-     "不是，也不能保证。Hunter Foo Media 不是 MDEC 认可供应商。我们不保证申请会获批，也不保证我们的工作一定属于合格开支。2027 年的供应商名单尚未公布。"),
+     "不是。那只是有人自己把总额除出来的数字，不是官方数字。"),
+    ("能保证申请通过吗？你们是 MDEC 认可供应商吗？",
+     "不能，也不是。我不能保证申请一定会过，我也不是 MDEC 的认可供应商。税务问题请问你的税务顾问。"),
   ],
   "ms": [
     ("Bolehkah saya memohon Belanjawan 2027 geran AI PMKS sekarang?",
-     "Tidak. Belanjawan 2027 telah mengumumkan Program Pendayaan AI MDEC, tetapi amaun setiap perniagaan, kos yang layak, kelayakan dan proses permohonan belum diterbitkan. Pantau MDEC dan Kementerian Kewangan untuk peraturan rasmi."),
+     "Belum. Program Pendayaan AI sudah diumumkan, tetapi cara memohon dan amaun setiap perniagaan belum diterbitkan."),
     ("Adakah RM7,500 amaun rasmi untuk setiap perniagaan?",
-     "Tidak. Angka itu hanya hasil RM30 juta dibahagi dengan 4,000 perniagaan. Ia bukan had atau amaun rasmi. Dana yang sama juga merangkumi latihan dan pentauliahan 5,000 profesional AI."),
-    ("Apa yang patut dibuat perniagaan sambil menunggu butiran?",
-     "Mulakan dengan menyusun kerja mana yang wajar diautomasikan dahulu, dan sediakan dokumen pendaftaran. Apabila peraturan diterbitkan, baharu sediakan permohonan. Rancangan itu tetap berguna walaupun tiada geran."),
-    ("Adakah geran ini terpakai kepada perniagaan di Singapura?",
-     "Tidak. Ini langkah Belanjawan Malaysia untuk PMKS Malaysia yang layak. Kami berkhidmat untuk perniagaan di Malaysia dan Singapura, tetapi perniagaan Singapura tidak boleh menggunakan program ini."),
-    ("Adakah anda vendor diluluskan MDEC? Boleh jamin kelulusan?",
-     "Tidak. Hunter Foo Media bukan vendor diluluskan MDEC, dan kami tidak menjamin permohonan akan diluluskan, atau bahawa kerja kami akan menjadi kos yang layak. Senarai vendor 2027 belum diterbitkan."),
+     "Tidak. Itu hanya hasil jumlah keseluruhan dibahagi dengan 4,000. Ia bukan angka rasmi."),
+    ("Boleh jamin kelulusan? Adakah anda vendor diluluskan MDEC?",
+     "Tidak. Saya tidak boleh jamin permohonan mesti lulus, dan saya bukan vendor diluluskan MDEC. Soalan cukai, tanya penasihat cukai anda."),
   ],
 }
 
+
+def cover_block(lang, a):
+    c = a.get("cover")
+    if not c:
+        return ""
+    t = c[lang]
+    cap = t.get("caption") or t.get("pending")
+    cap_html = "<figcaption>%s</figcaption>\n" % cap if cap else ""
+    return (
+        "<!-- IMAGE PLACEHOLDER: cover. Do not generate this image. When the designer delivers the file, replace the inner slot with: "
+        '<img src="%s" width="1200" height="630" alt="%s"> -->\n'
+        '<figure class="note-figure note-cover" data-image-slot="cover" data-src="%s" data-size="1200x630">\n'
+        '<div class="note-image-slot" role="img" aria-label="%s"><span>%s</span></div>\n'
+        "%s</figure>\n" % (c["src"], t["alt"], c["src"], t["alt"], t["pending"], cap_html)
+    )
+
+def inline_figure(slot, src, alt, pending, caption=""):
+    cap = caption or pending
+    cap_html = "<figcaption>%s</figcaption>\n" % cap if cap else ""
+    return (
+        "<!-- IMAGE PLACEHOLDER: %s. Do not generate this image. When the designer delivers the file, replace the inner slot with: "
+        '<img src="%s" width="1200" height="630" alt="%s"> -->\n'
+        '<figure class="note-figure" data-image-slot="%s" data-src="%s" data-size="1200x630">\n'
+        '<div class="note-image-slot" role="img" aria-label="%s"><span>%s</span></div>\n'
+        "%s</figure>\n" % (slot, src, alt, slot, src, alt, pending, cap_html)
+    )
+
 def faq_block(lang, a):
+
     faqs = (a.get("faq") or {}).get(lang) or []
     if not faqs:
         return ""
@@ -635,10 +607,10 @@ def index_main(lang, p):
 
 def article_main(lang, a, p):
     t = a[lang]; h = INDEX[lang]
-    return ('\n<article>\n<section class="wrap page-intro">\n<p class="crumbs"><a href="/">%s</a> / <a href="/notes/">%s</a> / %s</p>\n<p class="eyebrow"><i></i>%s</p>\n<h1>%s</h1>\n<p class="lede">%s</p>\n'
+    return ('\n<article>\n<section class="wrap page-intro">\n<p class="crumbs"><a href="/">%s</a> / <a href="/notes/">%s</a> / %s</p>\n<p class="eyebrow"><i></i>%s</p>\n<h1>%s</h1>\n%s<p class="lede">%s</p>\n'
             '<p class="crumbs" style="margin-top:18px"><time datetime="%s">%s</time> · %s</p>\n</section>\n'
             '<section class="paper"><div class="wrap section prose">\n%s\n<p class="related"><a href="/notes/">← %s</a>%s<a href="/services/">%s</a></p>\n</div></section>\n</article>\n' % (
-            h["crumb"], h["h1"].rstrip(".。"), t["h1"], t["eyebrow"], t["h1"], t["lede"], a["date"], DATE_FMT[lang](a["date"]), BY[lang], t["body"] + faq_block(lang, a), ALL_LABEL[lang],
+            h["crumb"], h["h1"].rstrip(".。"), t["h1"], t["eyebrow"], t["h1"], cover_block(lang, a), t["lede"], a["date"], DATE_FMT[lang](a["date"]), BY[lang], t["body"] + faq_block(lang, a), ALL_LABEL[lang],
             "".join('<a href="/notes/%s/">%s</a>' % (b["slug"], b[lang]["h1"]) for b in ARTICLES if b["slug"] != a["slug"]),
             {"en": "Our services", "zh": "看我们的服务", "ms": "Perkhidmatan kami"}[lang])
             + contact(lang, t["next"], t["cta"], t["wa"], t["cta_note"]))
