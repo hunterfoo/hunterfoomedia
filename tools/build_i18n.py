@@ -285,12 +285,17 @@ for lang in LANGS:
     write(lang, "/notes/", build(put(art_shell(ai["title"], ai["desc"], "/notes/"), ld, index_main(lang, p)), "/notes/", lang))
     for a in ARTICLES:
         t = a[lang]; path = "/notes/%s/" % a["slug"]; au = D + path
-        ld = {"@context": "https://schema.org", "@graph": [
+        graph = [
             {"@type": "Article", "@id": au + "#article", "headline": t["h1"], "description": t["desc"], "inLanguage": hl, "url": au,
              "mainEntityOfPage": {"@type": "WebPage", "@id": au}, "datePublished": a["date"], "dateModified": a.get("modified", a["date"]),
              "image": D + "/assets/og-image.jpg", "author": {"@type": "Person", "@id": D + "/#founder", "name": "Hunter Foo", "url": D + "/about/"},
              "publisher": PUB, "isPartOf": {"@id": D + "/#website"}},
-            crumbs([(ai["crumb"], D + "/"), (ai["h1"].rstrip(".。"), iu), (t["h1"], au)])]}
+            crumbs([(ai["crumb"], D + "/"), (ai["h1"].rstrip(".。"), iu), (t["h1"], au)])]
+        faqs = (a.get("faq") or {}).get(lang) or []
+        if faqs:
+            graph.append({"@type": "FAQPage", "@id": au + "#faq", "url": au + "#faq", "inLanguage": hl, "isPartOf": {"@id": au},
+                          "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in faqs]})
+        ld = {"@context": "https://schema.org", "@graph": graph}
         write(lang, path, build(put(art_shell(t["title"], t["desc"], path, "article"), ld, article_main(lang, a, p)), path, lang))
 
 # sitemap

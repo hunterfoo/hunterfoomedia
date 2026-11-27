@@ -93,7 +93,7 @@ def _main(k):
              '<p class="hm-links"><a class="hm-link" href="/services/#ai-can-do">%s</a></p></section>\n'
              % (x["aie"], x["aih"], x["out"], chips(0, 3), x["inn"], chips(3, 6), x["aigo"]))
     cards = "".join('<li><a href="/notes/%s/"><time datetime="%s">%s</time><h3>%s</h3><p>%s</p></a></li>'
-                    % (a["slug"], a["date"], DATE_FMT[k](a["date"]), a[k]["h1"], x["nblurb"][a["slug"]]) for a in ARTICLES)
+                    % (a["slug"], a["date"], DATE_FMT[k](a["date"]), a[k]["h1"], x["nblurb"][a["slug"]]) for a in ARTICLES if a["slug"] in x["nblurb"])
     o.append('<section class="paper hm-sec" id="notes"><div class="wrap section"><p class="pd-kicker">%s</p><h2 class="hm-h2">%s</h2><p class="hm-lede">%s</p>'
              '<ul class="hm-notes">%s</ul><p class="hm-links"><a class="hm-link" href="/notes/">%s</a></p></div></section>\n'
              % (x["nte"], x["nth"], x["ntp"], cards, x["nall"]))

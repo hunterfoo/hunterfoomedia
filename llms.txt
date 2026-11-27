@@ -20,6 +20,7 @@
 ## Notes
 
 - [Notes index](https://www.hunterfoomedia.com/notes/) · [笔记](https://www.hunterfoomedia.com/zh/notes/) · [Catatan](https://www.hunterfoomedia.com/ms/notes/)
+- [Budget 2027 Malaysia SME AI grant](https://www.hunterfoomedia.com/notes/budget-2027-malaysia-sme-ai-grant/) (2026-11-27): What Budget 2027 officially says about the MDEC AI Enablement Programme (RM30 million to help 4,000 MSMEs), what has not been published yet, why RM7,500 is not an official figure, and what a business can do while waiting; no grant approval promised
 - [Keeping your business in step with AI](https://www.hunterfoomedia.com/notes/keeping-your-business-in-step-with-ai/) (2026-10-30): Hunter Foo on why there is no standard answer to keeping up with fast-changing AI, what HFM does as Forward Deployed Engineers, why trust starts with being findable in search and AI answers with a website as the foundation; no rankings or AI recommendations promised
 - [What Singapore SMEs should know before running Meta hiring ads](https://www.hunterfoomedia.com/notes/meta-hiring-ads-singapore-sme/) (2026-10-28): Meta's Employment special ad category, targeting limits, fair job-ad wording under Singapore's TAFEP guidelines, WhatsApp for applicants, fast follow-up
 
