@@ -3,17 +3,17 @@
 WA = "https://wa.me/60196273143"
 
 INDEX = {
- "en": {"title": "Notes on AI Automation, Ads and Hiring | Hunter Foo Media",
-        "desc": "Practical notes for businesses in Malaysia and Singapore on AI automation, ads, hiring and content. Written from real work, no hype, to help you keep pace with AI.",
-        "eyebrow": "NOTES", "h1": "Notes on AI automation, ads and hiring", "lede": "Practical notes on AI automation, ads, hiring and content for businesses in Malaysia and Singapore. Written from what we actually do.",
+ "en": {"title": "Notes on AI Automation and Websites | Hunter Foo Media",
+        "desc": "Practical notes for businesses in Malaysia and Singapore on AI automation, websites and keeping pace with AI. Written from real work, no hype.",
+        "eyebrow": "NOTES", "h1": "Notes on AI automation and websites", "lede": "Practical notes on AI automation, websites and keeping pace with AI, for businesses in Malaysia and Singapore. Written from what we actually do.",
         "read": "Read the note", "crumb": "Home", "next": "CONTACT", "cta": "Ask us a question", "wa": "Hi Hunter, I read your notes and have a question:"},
- "zh": {"title": "AI 自动化、广告与招聘笔记｜Hunter Foo Media",
-        "desc": "写给马来西亚与新加坡企业的实用笔记，内容涵盖 AI 自动化、广告、招聘与内容经营。都从实际工作出发，不吹牛，帮企业跟上 AI 的脚步。",
-        "eyebrow": "笔记", "h1": "AI 自动化、广告与招聘笔记", "lede": "写给马来西亚和新加坡企业的实用笔记：AI 自动化、广告、招聘和内容。都是我们实际在做的事。",
+ "zh": {"title": "AI 自动化与网站笔记｜Hunter Foo Media",
+        "desc": "写给马来西亚与新加坡企业的实用笔记，内容涵盖 AI 自动化、网站，以及如何跟上 AI 的脚步。都从实际工作出发，不吹牛。",
+        "eyebrow": "笔记", "h1": "AI 自动化与网站笔记", "lede": "写给马来西亚和新加坡企业的实用笔记：AI 自动化、网站，以及如何跟上 AI 的脚步。都是我们实际在做的事。",
         "read": "阅读全文", "crumb": "首页", "next": "联系", "cta": "有问题直接问", "wa": "你好 Hunter，我看了你的笔记，想问："},
- "ms": {"title": "Catatan Automasi AI, Iklan dan Pengambilan | Hunter Foo Media",
-        "desc": "Nota praktikal untuk perniagaan di Malaysia dan Singapura tentang automasi AI, iklan, pengambilan pekerja dan kandungan. Ditulis daripada kerja sebenar, supaya anda kekal seiring dengan AI.",
-        "eyebrow": "CATATAN", "h1": "Catatan automasi AI, iklan dan pengambilan", "lede": "Nota praktikal tentang automasi AI, iklan, pengambilan pekerja dan kandungan untuk perniagaan di Malaysia dan Singapura. Berdasarkan kerja yang kami buat sendiri.",
+ "ms": {"title": "Catatan Automasi AI dan Laman Web | Hunter Foo Media",
+        "desc": "Nota praktikal untuk perniagaan di Malaysia dan Singapura tentang automasi AI, laman web dan cara kekal seiring dengan AI. Ditulis daripada kerja sebenar.",
+        "eyebrow": "CATATAN", "h1": "Catatan automasi AI dan laman web", "lede": "Nota praktikal tentang automasi AI, laman web dan cara kekal seiring dengan AI, untuk perniagaan di Malaysia dan Singapura. Berdasarkan kerja yang kami buat sendiri.",
         "read": "Baca catatan", "crumb": "Utama", "next": "HUBUNGI", "cta": "Tanya kami", "wa": "Hai Hunter, saya baca catatan anda dan ada soalan:"},
 }
 
@@ -74,7 +74,7 @@ ART_EN = """
 <p>A hiring ad with many likes and few messages has not done its job. Track how many people messaged, how many passed your basic questions, how many attended an interview, and how many started work. Start with a modest budget, change one thing at a time (the image, the first line, the location), and only spend more once people are actually turning up.</p>
 
 <h2>Where we can help</h2>
-<p>Hunter Foo Media plans and runs Meta ads for small businesses in Singapore and Malaysia, including hiring ads: campaign setup, caption and image, the WhatsApp reply flow, and a simple report on what is happening. You approve every ad before it runs. We cannot promise a number of applicants or hires, and we are not a recruitment agency, so the hiring decisions stay with you. Fees are by written quote.</p>
+<p>Hunter Foo Media plans and runs Meta ads for small businesses in Singapore and Malaysia, including hiring ads: campaign setup, caption and image, the WhatsApp reply flow, and a simple report on what is happening. You approve every ad before it runs. We cannot promise a number of applicants or hires, so the hiring decisions stay with you. Fees are by written quote.</p>
 <p>For a wider view of keeping a business in step with AI, read <a href="/notes/keeping-your-business-in-step-with-ai/">Keeping your business in step with AI</a>.</p>
 """ % (ext(META_HELP, "About ads for employment"), ext(TAFEP, "guide to writing fair job advertisements"), ext(PDPC, "advisory guidelines on NRIC numbers"))
 
@@ -128,7 +128,7 @@ ART_ZH = """
 <p>一条招聘广告点赞很多、私讯很少，就是没做到它该做的事。要记的是：多少人发了消息、多少人通过基本问题、多少人来面试、多少人真的上班。预算先从小开始，一次只改一样（图片、第一行、地区），等真的有人来面试了再加钱。</p>
 
 <h2>我们能帮什么</h2>
-<p>Hunter Foo Media 帮新加坡和马来西亚的企业规划和投放 Meta 广告，包括招聘广告：开设广告活动、写文案做图、设好 WhatsApp 回复流程，再给你一份看得懂的简单报告。每条广告上线前都由你确认。我们不能保证有多少人应征或录用；我们也不是职业中介，录不录用由你决定。费用以书面报价为准。</p>
+<p>Hunter Foo Media 帮新加坡和马来西亚的企业规划和投放 Meta 广告，包括招聘广告：开设广告活动、写文案做图、设好 WhatsApp 回复流程，再给你一份看得懂的简单报告。每条广告上线前都由你确认。我们不能保证有多少人应征或录用；录不录用由你决定。费用以书面报价为准。</p>
 <p>若想从更宽的角度看企业如何跟上 AI，可阅读<a href="/notes/keeping-your-business-in-step-with-ai/">AI 不停迭代，公司怎样持续跟上？</a>。</p>
 """ % (ext(META_HELP, "About ads for employment"), ext(TAFEP, "公平招聘广告写作指南"), ext(PDPC, "关于 NRIC 号码的咨询指南"))
 
@@ -182,7 +182,7 @@ ART_MS = """
 <p>Iklan kerja yang banyak like tetapi sedikit mesej belum buat kerjanya. Jejak berapa orang menghantar mesej, berapa lulus soalan asas, berapa hadir temu duga, dan berapa benar-benar mula bekerja. Mulakan dengan bajet sederhana, ubah satu perkara pada satu masa (gambar, baris pertama, lokasi), dan tambah bajet hanya selepas orang betul-betul datang.</p>
 
 <h2>Di mana kami boleh bantu</h2>
-<p>Hunter Foo Media merancang dan menjalankan iklan Meta untuk perniagaan kecil di Singapura dan Malaysia, termasuk iklan pengambilan pekerja: persediaan kempen, kapsyen dan gambar, aliran balasan WhatsApp, dan laporan ringkas tentang apa yang berlaku. Anda luluskan setiap iklan sebelum ia disiarkan. Kami tidak boleh menjanjikan bilangan pemohon atau pekerja, dan kami bukan agensi pekerjaan, jadi keputusan pengambilan kekal di tangan anda. Yuran melalui sebut harga bertulis.</p>
+<p>Hunter Foo Media merancang dan menjalankan iklan Meta untuk perniagaan kecil di Singapura dan Malaysia, termasuk iklan pengambilan pekerja: persediaan kempen, kapsyen dan gambar, aliran balasan WhatsApp, dan laporan ringkas tentang apa yang berlaku. Anda luluskan setiap iklan sebelum ia disiarkan. Kami tidak boleh menjanjikan bilangan pemohon atau pekerja, jadi keputusan pengambilan kekal di tangan anda. Yuran melalui sebut harga bertulis.</p>
 <p>Untuk pandangan yang lebih luas tentang cara perniagaan kekal seiring dengan AI, baca <a href="/notes/keeping-your-business-in-step-with-ai/">Bagaimana perniagaan boleh kekal seiring dengan AI</a>.</p>
 """ % (ext(META_HELP, "About ads for employment"), ext(TAFEP, "Panduan menulis iklan kerja yang adil"), ext(PDPC, "garis panduan nasihat tentang nombor NRIC"))
 
@@ -555,8 +555,8 @@ ARTICLES = [
          "lede": "Facebook and Instagram can reach people who are not on job portals. Here is what to get right first: Meta's rules, fair wording, the ad itself, and how you reply.",
          "eyebrow": "META ADS · HIRING", "body": ART_EN, "next": "NEXT STEP", "cta": "Planning a hiring ad?",
          "wa": "Hi Hunter, I read your article on Meta hiring ads. We are hiring for: ____ in ____", "cta_note": "Malaysian number +60196273143. English or Chinese. Fees by written quote."},
-  "zh": {"title": "新加坡 SME 投 Meta 招聘广告前要知道的事｜Hunter Foo Media",
-         "h1": "新加坡 SME 投 Meta 招聘广告前要知道的事",
+  "zh": {"title": "新加坡中小企业投 Meta 招聘广告前要知道的事｜Hunter Foo Media",
+         "h1": "新加坡中小企业投 Meta 招聘广告前要知道的事",
          "desc": "Meta 就业类特殊广告限制、定位限制、公平招聘文案、简单的图文技巧、用 WhatsApp 接应征者、快速跟进。写给在新加坡招聘的企业的实用指南。",
          "lede": "Facebook 和 Instagram 能碰到不上求职网站的人。投之前先把几件事做对：Meta 的规则、公平的写法、广告本身，以及你怎么回复。",
          "eyebrow": "META 广告 · 招聘", "body": ART_ZH, "next": "下一步", "cta": "准备投招聘广告？",
