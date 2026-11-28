@@ -259,13 +259,18 @@ for lang in LANGS:
     write(lang, "/demo/", build(shell, "/demo/", lang))
 
     # Notes (formerly Articles): index + each article, same shell pattern as About
-    def art_shell(title, desc, path, ogtype="website"):
+    def art_shell(title, desc, path, ogtype="website", og_image=None, og_alt=None):
         sh = open(os.path.join(SRC, "services/ai-automation/index.html")).read()
         sh = re.sub(r'<title>.*?</title>', lambda m: '<title>%s</title>' % title, sh)
         sh = re.sub(r'<meta name="description" content="[^"]*">', lambda m: '<meta name="description" content="%s">' % desc, sh)
         sh = re.sub(r'<meta (property|name)="(og|twitter):title" content="[^"]*">', lambda m: '<meta %s="%s:title" content="%s">' % (m.group(1), m.group(2), title), sh)
         sh = re.sub(r'<meta (property|name)="(og|twitter):description" content="[^"]*">', lambda m: '<meta %s="%s:description" content="%s">' % (m.group(1), m.group(2), desc), sh)
         sh = sh.replace('<meta property="og:type" content="website">', '<meta property="og:type" content="%s">' % ogtype)
+        if og_image:
+            sh = re.sub(r'(<meta property="og:image" content=")[^"]*(">)', lambda m: m.group(1) + og_image + m.group(2), sh)
+            sh = re.sub(r'(<meta name="twitter:image" content=")[^"]*(">)', lambda m: m.group(1) + og_image + m.group(2), sh)
+            if og_alt:
+                sh = re.sub(r'(<meta property="og:image:alt" content=")[^"]*(">)', lambda m: m.group(1) + og_alt.replace("&", "&amp;").replace('"', "&quot;") + m.group(2), sh)
         sh = sh.replace(D + "/services/ai-automation/", D + path).replace(' aria-current="page"', '')
         sh = sh.replace('<a href="/notes/">', '<a href="/notes/" aria-current="page">')
         return sh
@@ -285,10 +290,13 @@ for lang in LANGS:
     write(lang, "/notes/", build(put(art_shell(ai["title"], ai["desc"], "/notes/"), ld, index_main(lang, p)), "/notes/", lang))
     for a in ARTICLES:
         t = a[lang]; path = "/notes/%s/" % a["slug"]; au = D + path
+        cover = a.get("cover") or {}
+        img_url = D + cover["src"] if cover.get("src") else D + "/assets/og-image.jpg"
+        og_alt = (cover.get(lang) or {}).get("alt")
         graph = [
             {"@type": "Article", "@id": au + "#article", "headline": t["h1"], "description": t["desc"], "inLanguage": hl, "url": au,
              "mainEntityOfPage": {"@type": "WebPage", "@id": au}, "datePublished": a["date"], "dateModified": a.get("modified", a["date"]),
-             "image": D + "/assets/og-image.jpg", "author": {"@type": "Person", "@id": D + "/#founder", "name": "Hunter Foo", "url": D + "/about/"},
+             "image": img_url, "author": {"@type": "Person", "@id": D + "/#founder", "name": "Hunter Foo", "url": D + "/about/"},
              "publisher": PUB, "isPartOf": {"@id": D + "/#website"}},
             crumbs([(ai["crumb"], D + "/"), (ai["h1"].rstrip(".。"), iu), (t["h1"], au)])]
         faqs = (a.get("faq") or {}).get(lang) or []
@@ -296,7 +304,7 @@ for lang in LANGS:
             graph.append({"@type": "FAQPage", "@id": au + "#faq", "url": au + "#faq", "inLanguage": hl, "isPartOf": {"@id": au},
                           "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in faqs]})
         ld = {"@context": "https://schema.org", "@graph": graph}
-        write(lang, path, build(put(art_shell(t["title"], t["desc"], path, "article"), ld, article_main(lang, a, p)), path, lang))
+        write(lang, path, build(put(art_shell(t["title"], t["desc"], path, "article", og_image=img_url if cover else None, og_alt=og_alt), ld, article_main(lang, a, p)), path, lang))
 
 # sitemap
 # <lastmod> = date (Asia/Kuala_Lumpur) the page's content last changed, not the build date:

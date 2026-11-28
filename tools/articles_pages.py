@@ -401,18 +401,14 @@ TOUCH_BM = "https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/touchpoint-b
 
 ART4_EN = """
 <p>Since Budget 2027 came out, quite a few business owners have asked me the same thing: how do I get the Budget 2027 Malaysia SME AI grant? It sounds as if you have to move now, or you will miss it.</p>
-<!-- IMAGE PLACEHOLDER: inline-1. Do not generate this image. When the designer delivers the file, replace the inner slot with: <img src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-1.jpg" width="1200" height="630" alt="A small-business owner in Malaysia messaging or talking with someone about the AI grant after the budget was tabled"> -->
-<figure class="note-figure" data-image-slot="inline-1" data-src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-1.jpg" data-size="1200x630">
-<div class="note-image-slot" role="img" aria-label="A small-business owner in Malaysia messaging or talking with someone about the AI grant after the budget was tabled"><span>Image to come · 1200×630 · inline 1</span></div>
-<figcaption>Image to come · 1200×630 · inline 1</figcaption>
+<figure class="note-figure">
+<img src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-1.jpg" width="1200" height="630" alt="A small-business owner in Malaysia messaging or talking with someone about the AI grant after the budget was tabled" loading="lazy">
 </figure>
 
 <p>I get that feeling. The budget does include support for smaller businesses that want to use AI, and it sounds like money you can use right away. My view is different. The money is not in companies' hands yet. The rules are not out, and applications are not open. What a company should do first is not fill in a form. It is to get clear about one thing: which piece of work in the company is actually worth automating first.</p>
 <p>When I go into a company, I do not start with “which grant are you applying for?”, and I do not start by handing over a new tool. I first watch how the team already works: which tasks keep repeating and eat up the day, which work faces the customer, and which work is internal. Only then do we talk about where AI fits, what to do first, and how. That is how I work as a Forward Deployed Engineer (FDE). If a grant comes later, good. If it does not, this work is still worth doing.</p>
-<!-- IMAGE PLACEHOLDER: inline-2. Do not generate this image. When the designer delivers the file, replace the inner slot with: <img src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-2.jpg" width="1200" height="630" alt="Someone sitting with a small company team, looking at everyday work rather than presenting a slide deck"> -->
-<figure class="note-figure" data-image-slot="inline-2" data-src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-2.jpg" data-size="1200x630">
-<div class="note-image-slot" role="img" aria-label="Someone sitting with a small company team, looking at everyday work rather than presenting a slide deck"><span>Image to come · 1200×630 · inline 2</span></div>
-<figcaption>Image to come · 1200×630 · inline 2</figcaption>
+<figure class="note-figure">
+<img src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-2.jpg" width="1200" height="630" alt="Someone sitting with a small company team, looking at everyday work rather than presenting a slide deck" loading="lazy">
 </figure>
 
 <p>On the official numbers, I will only repeat what the government has already written. Budget 2027 set aside 30 million ringgit for MDEC's AI Enablement Programme (Program Pendayaan AI) to help 4,000 MSMEs adopt AI and automate their operations; the same fund also includes training. How much each business may get, and how to apply, have not been published. Some people divide 30 million by 4,000 and get about RM7,500. That is not an official figure. If you want to check, read the %s and the %s yourself.</p>
@@ -422,18 +418,14 @@ ART4_EN = """
 
 ART4_ZH = """
 <p>这些天，2027 年财政预算案一公布，就有不少老板来问我同一件事：2027 财政预算案 中小企业 AI 补助怎么申请？怎样才能拿到？好像不赶快动手，就会错过。</p>
-<!-- IMAGE PLACEHOLDER: inline-1. Do not generate this image. When the designer delivers the file, replace the inner slot with: <img src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-1.jpg" width="1200" height="630" alt="马来西亚中小企业老板在预算案公布后，正跟人问起 AI 补助的事"> -->
-<figure class="note-figure" data-image-slot="inline-1" data-src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-1.jpg" data-size="1200x630">
-<div class="note-image-slot" role="img" aria-label="马来西亚中小企业老板在预算案公布后，正跟人问起 AI 补助的事"><span>图片待补 · 1200×630 · 文中图 1</span></div>
-<figcaption>图片待补 · 1200×630 · 文中图 1</figcaption>
+<figure class="note-figure">
+<img src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-1.jpg" width="1200" height="630" alt="马来西亚中小企业老板在预算案公布后，正跟人问起 AI 补助的事" loading="lazy">
 </figure>
 
 <p>我理解这种心情。预算案里确实有给中小企业用 AI 的支持，听起来像一笔可以马上用的钱。可是在我看来，钱还没到企业手上。细则没出来，窗口也还没开。你现在最该做的，不是先写申请，而是先弄清楚：公司里哪一件事，值得先用 AI 来做。</p>
 <p>我进到一家企业里，不会先问你想申请哪个补助，也不会先塞一个新工具给你。我会先看你们平时怎么做事：哪些工作天天在重复、最花时间，哪些是对着客户的，哪些是对内的。看清楚了，才谈哪里适合用 AI、先做什么、怎么做。这就是我做 FDE（驻场 AI 工程师）时的做法。补助有最好，没有的话，这件事本身还是该做的。</p>
-<!-- IMAGE PLACEHOLDER: inline-2. Do not generate this image. When the designer delivers the file, replace the inner slot with: <img src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-2.jpg" width="1200" height="630" alt="有人坐在一家小企业的团队旁边，一起看日常怎么做事，而不是在放简报"> -->
-<figure class="note-figure" data-image-slot="inline-2" data-src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-2.jpg" data-size="1200x630">
-<div class="note-image-slot" role="img" aria-label="有人坐在一家小企业的团队旁边，一起看日常怎么做事，而不是在放简报"><span>图片待补 · 1200×630 · 文中图 2</span></div>
-<figcaption>图片待补 · 1200×630 · 文中图 2</figcaption>
+<figure class="note-figure">
+<img src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-2.jpg" width="1200" height="630" alt="有人坐在一家小企业的团队旁边，一起看日常怎么做事，而不是在放简报" loading="lazy">
 </figure>
 
 <p>讲到数字，我只转述官方已经写下的：预算案给 MDEC 的 AI 推行计划（Program Pendayaan AI）拨了 3,000 万令吉，要帮 4,000 家中小企业用上 AI、把营运自动化；同一笔钱也用来做培训。每家能拿多少、怎么申请，都还没公布。有人把 3,000 万除以 4,000，得出大约 7,500 令吉，那不是官方数字。想核对的，可以直接看%s和%s。</p>
@@ -443,18 +435,14 @@ ART4_ZH = """
 
 ART4_MS = """
 <p>Sejak Belanjawan 2027 diumumkan, ramai juga boss datang tanya saya perkara yang sama: macam mana nak dapat Belanjawan 2027 geran AI PMKS? Macam kalau tak cepat-cepat mohon, akan terlepas.</p>
-<!-- IMAGE PLACEHOLDER: inline-1. Do not generate this image. When the designer delivers the file, replace the inner slot with: <img src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-1.jpg" width="1200" height="630" alt="Seorang pemilik PKS di Malaysia bertanya tentang geran AI selepas belanjawan diumumkan"> -->
-<figure class="note-figure" data-image-slot="inline-1" data-src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-1.jpg" data-size="1200x630">
-<div class="note-image-slot" role="img" aria-label="Seorang pemilik PKS di Malaysia bertanya tentang geran AI selepas belanjawan diumumkan"><span>Imej menyusul · 1200×630 · imej dalam teks 1</span></div>
-<figcaption>Imej menyusul · 1200×630 · imej dalam teks 1</figcaption>
+<figure class="note-figure">
+<img src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-1.jpg" width="1200" height="630" alt="Seorang pemilik PKS di Malaysia bertanya tentang geran AI selepas belanjawan diumumkan" loading="lazy">
 </figure>
 
 <p>Saya faham perasaan tu. Memang ada sokongan dalam belanjawan untuk perniagaan kecil yang nak guna AI, dan bunyinya macam duit yang boleh dipakai terus. Pandangan saya lain. Duit tu belum sampai ke tangan syarikat. Peraturan belum keluar, dan permohonan belum dibuka. Apa yang syarikat patut buat dahulu bukan isi borang. Ia ialah nak jelas: kerja mana dalam syarikat yang benar-benar wajar diautomasikan dahulu.</p>
 <p>Bila saya masuk ke suatu syarikat, saya tak mula dengan “geran mana nak dimohon?”, dan saya pun tak mula dengan bagi alat baharu. Saya dulu tengok macam mana pasukan sudah bekerja: kerja mana yang berulang-ulang dan makan masa, mana yang menghadap pelanggan, mana yang dalaman. Lepas tu baru kita cakap di mana AI sesuai, apa dibuat dahulu, dan bagaimana. Itu cara saya kerja sebagai Forward Deployed Engineer (FDE). Kalau geran datang kemudian, bagus. Kalau tak ada pun, kerja ni tetap patut dibuat.</p>
-<!-- IMAGE PLACEHOLDER: inline-2. Do not generate this image. When the designer delivers the file, replace the inner slot with: <img src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-2.jpg" width="1200" height="630" alt="Seseorang duduk bersama pasukan sebuah syarikat kecil, melihat kerja harian, bukan membentang slaid"> -->
-<figure class="note-figure" data-image-slot="inline-2" data-src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-2.jpg" data-size="1200x630">
-<div class="note-image-slot" role="img" aria-label="Seseorang duduk bersama pasukan sebuah syarikat kecil, melihat kerja harian, bukan membentang slaid"><span>Imej menyusul · 1200×630 · imej dalam teks 2</span></div>
-<figcaption>Imej menyusul · 1200×630 · imej dalam teks 2</figcaption>
+<figure class="note-figure">
+<img src="/assets/notes/budget-2027-malaysia-sme-ai-grant-inline-2.jpg" width="1200" height="630" alt="Seseorang duduk bersama pasukan sebuah syarikat kecil, melihat kerja harian, bukan membentang slaid" loading="lazy">
 </figure>
 
 <p>Pasal nombor rasmi, saya hanya ulangi apa yang kerajaan sudah tulis. Belanjawan 2027 memperuntukkan 30 juta ringgit untuk Program Pendayaan AI MDEC (AI Enablement Programme) bagi membantu 4,000 PMKS menerima pakai AI dan mengautomasikan operasi; dana yang sama juga merangkumi latihan. Berapa yang boleh diterima setiap perniagaan, dan cara memohon, belum diterbitkan. Ada orang bahagikan 30 juta dengan 4,000, dapat kira-kira RM7,500. Itu bukan angka rasmi. Kalau nak semak, baca sendiri %s dan %s.</p>
@@ -462,7 +450,7 @@ ART4_MS = """
 <p>Kalau anda pun sedang fikir kerja mana yang patut diautomasikan dahulu, WhatsApp saya, atau tengok dulu <a href="/services/#ai-consultant">khidmat rundingan AI / FDE</a> kami. Kita boleh tengok sama-sama. Anda luluskan setiap langkah. Yuran melalui sebut harga bertulis.</p>
 """ % (ext(BUDGET_SPEECH, "Ucapan Belanjawan 2027"), ext(TOUCH_BM, "ringkasan langkah"))
 
-ART4 = {"slug": "budget-2027-malaysia-sme-ai-grant", "date": "2026-11-27",
+ART4 = {"slug": "budget-2027-malaysia-sme-ai-grant", "date": "2026-11-27", "modified": "2026-11-28",
   "cover": {
     "src": "/assets/notes/budget-2027-malaysia-sme-ai-grant-cover.jpg",
     "en": {"alt": "A small-business owner in Malaysia at a desk, looking at a phone after Budget 2027 was tabled",
@@ -527,14 +515,10 @@ def cover_block(lang, a):
     if not c:
         return ""
     t = c[lang]
-    cap = t.get("caption") or t.get("pending")
-    cap_html = "<figcaption>%s</figcaption>\n" % cap if cap else ""
     return (
-        "<!-- IMAGE PLACEHOLDER: cover. Do not generate this image. When the designer delivers the file, replace the inner slot with: "
-        '<img src="%s" width="1200" height="630" alt="%s"> -->\n'
-        '<figure class="note-figure note-cover" data-image-slot="cover" data-src="%s" data-size="1200x630">\n'
-        '<div class="note-image-slot" role="img" aria-label="%s"><span>%s</span></div>\n'
-        "%s</figure>\n" % (c["src"], t["alt"], c["src"], t["alt"], t["pending"], cap_html)
+        '<figure class="note-figure note-cover">\n'
+        '<img src="%s" width="1200" height="630" alt="%s">\n'
+        '</figure>\n' % (c["src"], t["alt"])
     )
 
 def inline_figure(slot, src, alt, pending, caption=""):
