@@ -29,7 +29,7 @@ ICONS = [
 P = {}
 P["en"] = dict(
  title="AI Agency in Malaysia | Our 5 Services | Hunter Foo Media",
- desc="AI agency in Malaysia: AI consulting (Forward Deployed Engineer style), website building, website and Google Business Profile management, social media management and customized AI systems. Hunter Foo Media, Kuala Lumpur. WhatsApp +60196273143.",
+ desc="Forward Deployed Engineer (FDE) for Malaysia and Singapore businesses: AI consulting, websites, maintenance, social media and custom AI. WhatsApp +60196273143.",
  eyebrow="SERVICES · KUALA LUMPUR", h1='AI Agency in <span class="orange">Malaysia</span>',
  lede="Five services, from AI consulting to building a system made for your company.",
  lede2="We deliver them by working inside your company as a Forward Deployed Engineer (FDE, <span lang=\"zh-Hans\">驻场 AI 工程师</span>).",
@@ -53,6 +53,7 @@ P["en"] = dict(
       ("PA AI", "Manages the boss's schedule, reminds you to follow up, and drafts replies that are sent only after you confirm.")],
  fqe="FAQ", fqh="Common questions",
  faq=[("What is an AI agency?", "An AI agency is a company that helps businesses put AI to work in their daily operations: setting it up, connecting it to how the business already runs, and keeping it working. It is different from only selling a software subscription."),
+      ("How does FDE work with these five services?", "A Forward Deployed Engineer (FDE, <span lang=\"zh-Hans\">驻场 AI 工程师</span>) is how we deliver these five services, not a sixth service. An engagement starts with us learning how your business and team run; we then choose which services you need. You can begin with consulting, and add a website, maintenance, social media or a customized AI system only if they fit. You do not have to take all five."),
       ("How much does an AI agency cost in Malaysia?", "It depends on the scope. <a class=\"hm-link\" href=\"https://wa.me/60196273143\" target=\"_blank\" rel=\"noopener noreferrer\">Contact us on WhatsApp for a quote</a>."),
       ("Will the AI send things to my customers without my approval?", "No. Marketing AI publishes only after you approve, Customer Service AI hands complex cases to a person, and PA AI's drafted replies are sent only after you confirm."),
       RANKING_QA["en"],
@@ -73,7 +74,7 @@ P["en"] = dict(
 )
 P["zh"] = dict(
  title="马来西亚 AI Agency｜我们的五项服务｜Hunter Foo Media",
- desc="马来西亚 AI Agency：AI 顾问（FDE 驻场式陪跑）、制作网站、管理网站和 Google Business Profile、社交媒体管理、定制 AI 系统。Hunter Foo Media，吉隆坡。WhatsApp +60196273143。",
+ desc="驻场 AI 工程师（FDE）服务新马企业：AI 顾问、制作网站、网站维护、社交媒体管理和定制 AI 系统。欢迎 WhatsApp 询价 +60196273143。",
  eyebrow="服务 · 吉隆坡", h1='马来西亚 <span class="orange">AI Agency</span>',
  lede="五项服务：从 AI 顾问陪跑，到做一个为你公司量身定做的系统。",
  lede2="我们以驻场 AI 工程师（Forward Deployed Engineer，FDE）的方式进到企业里，再按需要选用下面这些服务。",
@@ -97,6 +98,7 @@ P["zh"] = dict(
       ("PA AI", "管理老板的日程，提醒跟进，起草回复，你确认后才发出。")],
  fqe="常见问题", fqh="常见问题",
  faq=[("什么是 AI agency？", "AI agency 是帮企业把 AI 用进日常运作的公司：把 AI 设置好，接上企业原本的做事方式，并让它持续运作。和只卖软件订阅不一样。"),
+      ("驻场 AI 工程师（FDE）和这五项服务是什么关系？", "驻场 AI 工程师（Forward Deployed Engineer，FDE）是我们进到企业里一起做的方式，不是第六项服务。合作先从了解你的业务和团队开始，再按需要选用这五项服务：可以从顾问做起，再决定要不要做网站、维护、社媒或定制 AI 系统。不必五项都做。"),
       ("马来西亚的 AI agency 要多少钱？", "要看范围。<a class=\"hm-link\" href=\"https://wa.me/60196273143\" target=\"_blank\" rel=\"noopener noreferrer\">欢迎 WhatsApp 咨询报价</a>。"),
       ("AI 会不经我批准就发东西给客户吗？", "不会。营销 AI 要你批准后才发布；客服 AI 遇到复杂情况会交给真人；PA AI 起草的回复，你确认后才发出。"),
       RANKING_QA["zh"],
@@ -117,7 +119,7 @@ P["zh"] = dict(
 )
 P["ms"] = dict(
  title="Agensi AI di Malaysia (AI Agency) | 5 Perkhidmatan Kami | Hunter Foo Media",
- desc="Agensi AI (AI agency) di Malaysia: perundingan AI (gaya Forward Deployed Engineer), pembinaan laman web, pengurusan laman web dan Google Business Profile, pengurusan media sosial dan sistem AI tersuai. Hunter Foo Media, Kuala Lumpur. WhatsApp +60196273143.",
+ desc="FDE (Forward Deployed Engineer) untuk perniagaan Malaysia dan Singapura: perundingan AI, laman web, penyelenggaraan, media sosial dan sistem AI tersuai.",
  eyebrow="PERKHIDMATAN · KUALA LUMPUR", h1='Agensi AI <span class="orange">(AI Agency)</span> di Malaysia',
  lede="Lima perkhidmatan, daripada perundingan AI hingga membina sistem yang dibuat khas untuk syarikat anda.",
  lede2="Kami menyampaikannya dengan bekerja di dalam syarikat anda sebagai jurutera AI yang ditempatkan di tapak (Forward Deployed Engineer, FDE).",
@@ -141,6 +143,7 @@ P["ms"] = dict(
       ("AI PA", "Mengurus jadual bos, mengingatkan tindakan susulan, dan merangka balasan yang dihantar hanya selepas anda sahkan.")],
  fqe="SOALAN LAZIM", fqh="Soalan lazim",
  faq=[("Apa itu agensi AI (AI agency)?", "Agensi AI ialah syarikat yang membantu perniagaan menggunakan AI dalam operasi harian: menyediakannya, menyambungkannya dengan cara perniagaan sedia berjalan, dan memastikan ia terus berfungsi. Ia berbeza daripada sekadar menjual langganan perisian."),
+      ("Bagaimana FDE berkaitan dengan lima perkhidmatan ini?", "Jurutera AI yang ditempatkan di tapak (Forward Deployed Engineer, FDE) ialah cara kami menyampaikan lima perkhidmatan ini, bukan perkhidmatan keenam. Kerjasama bermula dengan kami memahami cara perniagaan dan pasukan anda berjalan; kemudian kami pilih perkhidmatan yang diperlukan. Anda boleh bermula dengan perundingan, lalu menambah laman web, penyelenggaraan, media sosial atau sistem AI tersuai hanya jika sesuai. Anda tidak perlu mengambil kesemuanya."),
       ("Berapa kos agensi AI di Malaysia?", "Bergantung kepada skop. <a class=\"hm-link\" href=\"https://wa.me/60196273143\" target=\"_blank\" rel=\"noopener noreferrer\">Hubungi kami di WhatsApp untuk sebut harga</a>."),
       ("Adakah AI hantar sesuatu kepada pelanggan tanpa kelulusan saya?", "Tidak. AI Pemasaran hanya menerbitkan selepas anda luluskan, AI Khidmat Pelanggan menyerahkan kes rumit kepada orang, dan balasan yang dirangka AI PA dihantar hanya selepas anda sahkan."),
       RANKING_QA["ms"],

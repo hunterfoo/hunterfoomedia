@@ -11,7 +11,7 @@ ZH = '<span lang="zh-Hans">中文</span>'
 P = {}
 P["en"] = dict(
  title="Website Design Malaysia | SEO + AEO/GEO | Hunter Foo Media",
- desc="Website design in Malaysia for businesses: a company website, or one with SEO + AEO/GEO so Google and AI assistants can read it. Domain for the first year included. Kuala Lumpur team. Contact us on WhatsApp for a quote. WhatsApp +60196273143.",
+ desc="FDE (Forward Deployed Engineer) website design for Malaysia and Singapore businesses: a company site, or one with SEO + AEO/GEO. WhatsApp +60196273143.",
  eyebrow="WEBSITE DESIGN · MALAYSIA",
  h1='Website design in Malaysia: <span class="orange">a company website customers and AI can find</span>',
  lede=["We're a Kuala Lumpur team building company websites for businesses in Malaysia and Singapore. Two packages: Basic, or SEO + AEO/GEO.",
@@ -59,7 +59,7 @@ P["en"] = dict(
 )
 P["zh"] = dict(
  title="马来西亚网站设计｜含 SEO 方案｜Hunter Foo Media",
- desc="马来西亚企业网站设计：公司网站，或加 SEO + AEO/GEO，让 Google 和 AI 助手都读得懂。含第一年域名，吉隆坡团队。欢迎 WhatsApp 咨询报价。WhatsApp +60196273143。",
+ desc="以驻场 AI 工程师（FDE）方式为新马企业做网站：公司网站，或加 SEO + AEO/GEO，让 Google 和 AI 助手读得懂。欢迎 WhatsApp 询价。",
  eyebrow="网站设计 · 马来西亚",
  h1='马来西亚网站设计：<span class="orange">做一个客户和 AI 都找得到的公司网站</span>',
  lede=["我们是吉隆坡的团队，为马来西亚和新加坡的企业做网站。两个网站制作方案：基础版，或含 SEO + AEO/GEO。",
@@ -107,7 +107,7 @@ P["zh"] = dict(
 )
 P["ms"] = dict(
  title="Buat Website Malaysia | Pakej | Hunter Foo Media",
- desc="Buat website syarikat di Malaysia: pakej Asas, atau dengan SEO + AEO/GEO supaya Google dan pembantu AI boleh membacanya. Domain tahun pertama termasuk. Pasukan di Kuala Lumpur. Hubungi kami di WhatsApp untuk sebut harga. WhatsApp +60196273143.",
+ desc="FDE (Forward Deployed Engineer) membina laman web untuk perniagaan Malaysia dan Singapura: laman syarikat, atau dengan SEO + AEO/GEO. WhatsApp +60196273143.",
  eyebrow="BUAT WEBSITE · MALAYSIA",
  h1='Buat website syarikat di Malaysia: <span class="orange">mudah dicari pelanggan dan AI</span>',
  lede=["Kami pasukan di Kuala Lumpur yang membina laman web syarikat untuk perniagaan di Malaysia dan Singapura. Dua pakej website: Asas, atau SEO + AEO/GEO.",
