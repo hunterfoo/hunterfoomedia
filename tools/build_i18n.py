@@ -155,7 +155,7 @@ def build(src, path, lang):
     hn = re.search(r'<nav id="site-menu".*?</nav>', s, re.S)
     if hn and ('href="%s/about/"' % p) not in hn.group(0):
         s = s[:hn.end() - 6] + '<a class="m-only" href="%s/about/">%s</a>' % (p, LEGAL[lang]) + s[hn.end() - 6:]
-    s = s.replace('</head>', '<link rel="stylesheet" href="/assets/mobile-nav.css">\n</head>', 1)
+    s = s.replace('</head>', '<link rel="stylesheet" href="/assets/mobile-nav.css">\n<link rel="stylesheet" href="/assets/polish.css">\n</head>', 1)
     s = s.replace('</body>', '<script src="/assets/mobile-nav.js" defer></script>\n</body>', 1)
     s = re.sub(r'<p style="margin-top:10px;font-size:12.5px">© <span id="year">2026</span> Hunter Foo Media</p>', '', s)
     s = s.replace('<span>© <span id="year">2026</span> Hunter Foo Media</span>', '<span>Hunter Foo Media</span>')
