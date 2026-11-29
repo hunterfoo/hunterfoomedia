@@ -5,8 +5,8 @@
  body>header,header.header{position:sticky;top:0;z-index:60;background:rgba(19,45,37,.97);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:#f4f5f1}
  header.header{width:100%;padding:0 20px;min-height:64px;flex-wrap:wrap;gap:0 10px;border-bottom:1px solid #365044}
  body>header .wrap{flex-wrap:wrap;height:auto;min-height:62px}
- header .brand-logo{height:40px}
- .menu-toggle{display:inline-flex;align-items:center;justify-content:center;gap:8px;order:2;margin-left:auto;min-width:44px;min-height:44px;padding:0 12px;background:transparent;color:inherit;border:1px solid rgba(244,245,241,.35);border-radius:6px;cursor:pointer;font:600 14px/1 'DM Sans','Noto Sans SC',sans-serif}
+ header .brand-logo{height:40px;width:auto;aspect-ratio:214/192}
+ .menu-toggle{display:inline-flex;align-items:center;justify-content:center;gap:8px;order:2;margin-left:auto;min-width:44px;min-height:44px;padding:0 12px;background:transparent;color:inherit;border:1px solid rgba(244,245,241,.35);border-radius:6px;cursor:pointer;font:600 14px/1 'DM Sans','Noto Sans SC','HFM Fallback',sans-serif}
  .menu-toggle:focus-visible{outline:3px solid #ff7b45;outline-offset:2px}
  .menu-toggle .bars,.menu-toggle .bars::before,.menu-toggle .bars::after{display:block;width:18px;height:2px;background:currentColor;border-radius:2px;position:relative;transition:transform .2s,background .2s}
  .menu-toggle .bars::before,.menu-toggle .bars::after{content:"";position:absolute;left:0}

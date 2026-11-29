@@ -22,6 +22,24 @@ IDX = {"en": 0, "ms": 1}
 C = r'[\u3000-\u9fff\uff00-\uffef]'
 LEGAL = {"en": "About", "zh": "关于我们", "ms": "Tentang Kami"}
 MENU = {"en": ("Menu", "Close"), "zh": ("菜单", "关闭"), "ms": ("Menu", "Tutup")}
+
+# Google Fonts: preconnect + stylesheet in <head> (do not @import from CSS).
+FONT_HREF = "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap"
+FONT_LINKS = (
+    '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
+    '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
+    '<link rel="stylesheet" href="%s">\n' % FONT_HREF
+)
+
+def ensure_font_links(s):
+    """Insert font preconnect + stylesheet once, just before /styles.css (or </head>)."""
+    if "fonts.googleapis.com/css2" in s and "fonts.gstatic.com" in s:
+        return s
+    needle = '<link rel="stylesheet" href="/styles.css">'
+    if needle in s:
+        return s.replace(needle, FONT_LINKS + needle, 1)
+    return s.replace("</head>", FONT_LINKS + "</head>", 1)
+
 SUF = {"en": " a year", "ms": " setahun"}
 
 ORG = {"@type": ["Organization", "ProfessionalService"], "@id": D + "/#organization", "name": "Hunter Foo Media",
@@ -129,6 +147,7 @@ def foot_html(lang):
 def build(src, path, lang):
     p, hl, loc, _ = LANGS[lang]
     s = src
+    s = ensure_font_links(s)
     s = re.sub(r'(<nav class="compact" aria-label="[^"]*">).*?</nav>', r'\1@@NAV@@</nav>', s, count=1, flags=re.S)
     s = re.sub(r'(<nav class="footer-nav" aria-label="[^"]*">).*?</nav>', r'\1@@FNAV@@</nav>', s, count=1, flags=re.S)
     if lang != "zh":
