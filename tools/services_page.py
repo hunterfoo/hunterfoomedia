@@ -32,6 +32,7 @@ P["en"] = dict(
  desc="AI agency in Malaysia: AI consulting (Forward Deployed Engineer style), website building, website and Google Business Profile management, social media management and customized AI systems. Hunter Foo Media, Kuala Lumpur. WhatsApp +60196273143.",
  eyebrow="SERVICES · KUALA LUMPUR", h1='AI Agency in <span class="orange">Malaysia</span>',
  lede="Five services, from AI consulting to building a system made for your company.",
+ lede2="We deliver them by working inside your company as a Forward Deployed Engineer (FDE, <span lang=\"zh-Hans\">驻场 AI 工程师</span>).",
  cta="WhatsApp +60 19-627 3143", wamsg="Hi Hunter, I read your services page. My business: __\nI'd like to talk about service no.: __",
  sve="OUR SERVICES", svh="Five services",
  price_l="Quote", quote="Contact us on WhatsApp for a quote", see_web="See the website design page", more_web="Website design page →",
@@ -75,6 +76,7 @@ P["zh"] = dict(
  desc="马来西亚 AI Agency：AI 顾问（FDE 驻场式陪跑）、制作网站、管理网站和 Google Business Profile、社交媒体管理、定制 AI 系统。Hunter Foo Media，吉隆坡。WhatsApp +60196273143。",
  eyebrow="服务 · 吉隆坡", h1='马来西亚 <span class="orange">AI Agency</span>',
  lede="五项服务：从 AI 顾问陪跑，到做一个为你公司量身定做的系统。",
+ lede2="我们以驻场 AI 工程师（Forward Deployed Engineer，FDE）的方式进到企业里，再按需要选用下面这些服务。",
  cta="WhatsApp +60 19-627 3143", wamsg="你好 Hunter，我看了你们的服务页。我做的是：＿＿\n想聊的服务编号：＿＿",
  sve="我们的服务", svh="五项服务",
  price_l="报价", quote="欢迎 WhatsApp 咨询报价", see_web="看制作网站页", more_web="制作网站页 →",
@@ -118,6 +120,7 @@ P["ms"] = dict(
  desc="Agensi AI (AI agency) di Malaysia: perundingan AI (gaya Forward Deployed Engineer), pembinaan laman web, pengurusan laman web dan Google Business Profile, pengurusan media sosial dan sistem AI tersuai. Hunter Foo Media, Kuala Lumpur. WhatsApp +60196273143.",
  eyebrow="PERKHIDMATAN · KUALA LUMPUR", h1='Agensi AI <span class="orange">(AI Agency)</span> di Malaysia',
  lede="Lima perkhidmatan, daripada perundingan AI hingga membina sistem yang dibuat khas untuk syarikat anda.",
+ lede2="Kami menyampaikannya dengan bekerja di dalam syarikat anda sebagai jurutera AI yang ditempatkan di tapak (Forward Deployed Engineer, FDE).",
  cta="WhatsApp +60 19-627 3143", wamsg="Hai Hunter, saya baca halaman perkhidmatan anda. Perniagaan saya: __\nNombor perkhidmatan yang saya nak bincang: __",
  sve="PERKHIDMATAN KAMI", svh="Lima perkhidmatan",
  price_l="Sebut harga", quote="Hubungi kami di WhatsApp untuk sebut harga", see_web="Lihat halaman reka bentuk laman web", more_web="Halaman laman web →",
@@ -169,9 +172,9 @@ def _main(k):
     h = P[k]
     wa = WA + "?text=" + urllib.parse.quote(h["wamsg"], safe="")
     o = []
-    o.append('<section class="wrap hm-hero wd-hero"><p class="eyebrow"><i></i>%s</p><h1>%s</h1><p class="lede">%s</p>'
+    o.append('<section class="wrap hm-hero wd-hero"><p class="eyebrow"><i></i>%s</p><h1>%s</h1><p class="lede">%s</p><p class="lede" style="margin-top:14px">%s</p>'
              '<div class="hm-ctas"><a class="button" href="%s" target="_blank" rel="noopener noreferrer">%s <span aria-hidden="true">↗</span></a></div></section>\n'
-             % (h["eyebrow"], h["h1"], h["lede"], wa, h["cta"]))
+             % (h["eyebrow"], h["h1"], h["lede"], h["lede2"], wa, h["cta"]))
     blocks = []
     for i, (sid, name, desc, price, link) in enumerate(h["services"]):
         more = '<p class="sv-more"><a class="hm-link" href="%s">%s</a></p>' % (link, h["more_web"]) if link else ""

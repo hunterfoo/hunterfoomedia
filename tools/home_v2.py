@@ -77,12 +77,12 @@ def _main(k):
     h = H[k]; x = X[k]; s = SP[k]
     wa = WA + "?text=" + urllib.parse.quote(h["wamsg"], safe="")
     o = []
-    o.append('<section class="wrap hm-hero"><p class="eyebrow"><i></i>%s</p><h1>%s</h1><p class="hm-pos">%s</p>'
+    o.append('<section class="wrap hm-hero"><p class="eyebrow"><i></i>%s</p><h1>%s</h1><p class="hm-pos">%s</p><p class="hm-fde">%s</p>'
              '<figure class="hm-3d"><picture><source type="image/webp" srcset="/assets/hfm-ai-company-3d.webp">'
              '<img src="/assets/hfm-ai-company-3d.jpg" width="1280" height="720" alt="%s" decoding="async" fetchpriority="high"></picture></figure>'
              '<div class="hm-ctas"><a class="button" href="%s" target="_blank" rel="noopener noreferrer">%s <span aria-hidden="true">↗</span></a>'
              '<a class="button ghost" href="/services/">%s <span aria-hidden="true">→</span></a></div></section>\n'
-             % (h["eyebrow"], h["h1"], h["pos"], html.escape(h["img_alt"], quote=True), wa, h["cta_wa"], x["see"]))
+             % (h["eyebrow"], h["h1"], h["pos"], h["fde_in"], html.escape(h["img_alt"], quote=True), wa, h["cta_wa"], x["see"]))
     short = lambda n: re.split(r"\s*[｜|]\s*", n, maxsplit=1)[0]
     qlink = '<a href="%s" target="_blank" rel="noopener noreferrer">%s <span aria-hidden="true">↗</span></a>' % (wa, x["tags"][0])
     cards = "".join('<li><a href="/services/#%s"><span class="hm-n">%d</span><h3>%s</h3><p>%s</p></a><p class="hm-price">%s</p></li>' % (sid, i + 1, short(name), x["lines"][i], qlink)
