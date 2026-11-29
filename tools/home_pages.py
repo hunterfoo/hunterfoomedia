@@ -16,7 +16,7 @@ H["en"] = dict(
  part_out_k="Outside", part_out="serving customers",
  part_in_k="Inside", part_in="supporting your team",
  pos="We ease your company's anxiety about AI and help you keep pace with AI",
- fde_in="We work inside companies as a Forward Deployed Engineer (FDE, <span lang=\"zh-Hans\">驻场 AI 工程师</span>), joining teams in Malaysia and Singapore.",
+ fde_in="We work inside companies as a Forward Deployed Engineer (FDE), joining teams in Malaysia and Singapore.",
  fde="We join the outside and inside pieces: serving customers, and helping your team.",
  img_alt="3D company cutaway: HFM AI linking outward Website, Marketing, Customer Service and inward Manager, Clerk, PA",
  cta1="See how we help the team", cta_wa="WhatsApp us", cta2="WhatsApp +60 19-627 3143",
@@ -49,7 +49,7 @@ H["en"] = dict(
  fp=["I started as a CNC programmer in precision engineering in Singapore, then worked in sales, business development and operations across Malaysia and Singapore, including leading teams. Those years showed me how businesses actually run: they don't scale on effort alone, but on clear day-to-day systems.",
      "Since 2025 I've used AI to run my own company's daily work, and now I sit with teams as a forward deployed engineer (FDE). I only offer companies in Malaysia and Singapore what I have already tested myself — to ease their anxiety about AI and help them keep pace with it."],
  falt="Portrait of Hunter Foo", fmore="More about us →",
- ce="NEXT STEP", ch="Tell us about your business", cnote="Malaysian number +60196273143. English, <span lang=\"zh-Hans\">中文</span> or BM. Contact us on WhatsApp for a quote.",
+ ce="NEXT STEP", ch="Tell us about your business", cnote="Malaysian number +60196273143. English, Chinese or BM. Contact us on WhatsApp for a quote.",
  wamsg="Hi Hunter, I'd like to ask about a website / AI for my business.\nMy business: __\nWebsite now (link or none): __",
 
 
@@ -288,7 +288,7 @@ HFAQ["en"] = dict(kicker="FAQ", h="Common questions", qa=[
  ("How do you work with a company?",
   "We work in an embedded, advisory style. We learn how your business and team work, then recommend where AI fits and what to do first. Hands-on implementation is optional; you can start with advice only. There is one consulting meeting a month."),
  ('What is a Forward Deployed Engineer (FDE)?',
-  'A Forward Deployed Engineer (FDE, <span lang="zh-Hans">驻场 AI 工程师</span>) works inside the company, rather than selling a software package from the outside. We first learn how your business and team actually run, then advise where AI fits, what to do first and how to do it. That is how Hunter Foo Media works with businesses in Malaysia and Singapore: you can start with advice only, and hands-on implementation is optional.'),
+  'A Forward Deployed Engineer (FDE) works inside the company, rather than selling a software package from the outside. We first learn how your business and team actually run, then advise where AI fits, what to do first and how to do it. That is how Hunter Foo Media works with businesses in Malaysia and Singapore: you can start with advice only, and hands-on implementation is optional.'),
  ("How much does it cost?",
   "It depends on the scope. <a class=\"hm-link\" href=\"https://wa.me/60196273143\" target=\"_blank\" rel=\"noopener noreferrer\">Contact us on WhatsApp for a quote</a>."),
  ("Will AI send messages to my customers without my approval?",

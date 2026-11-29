@@ -32,7 +32,7 @@ P["en"] = dict(
  desc="Forward Deployed Engineer (FDE) for Malaysia and Singapore businesses: AI consulting, websites, maintenance, social media and custom AI. WhatsApp +60196273143.",
  eyebrow="SERVICES · KUALA LUMPUR", h1='AI Agency in <span class="orange">Malaysia</span>',
  lede="Five services, from AI consulting to building a system made for your company.",
- lede2="We deliver them by working inside your company as a Forward Deployed Engineer (FDE, <span lang=\"zh-Hans\">驻场 AI 工程师</span>).",
+ lede2="We deliver them by working inside your company as a Forward Deployed Engineer (FDE).",
  cta="WhatsApp +60 19-627 3143", wamsg="Hi Hunter, I read your services page. My business: __\nI'd like to talk about service no.: __",
  sve="OUR SERVICES", svh="Five services",
  price_l="Quote", quote="Contact us on WhatsApp for a quote", see_web="See the website design page", more_web="Website design page →",
@@ -53,7 +53,7 @@ P["en"] = dict(
       ("PA AI", "Manages the boss's schedule, reminds you to follow up, and drafts replies that are sent only after you confirm.")],
  fqe="FAQ", fqh="Common questions",
  faq=[("What is an AI agency?", "An AI agency is a company that helps businesses put AI to work in their daily operations: setting it up, connecting it to how the business already runs, and keeping it working. It is different from only selling a software subscription."),
-      ("How does FDE work with these five services?", "A Forward Deployed Engineer (FDE, <span lang=\"zh-Hans\">驻场 AI 工程师</span>) is how we deliver these five services, not a sixth service. An engagement starts with us learning how your business and team run; we then choose which services you need. You can begin with consulting, and add a website, maintenance, social media or a customized AI system only if they fit. You do not have to take all five."),
+      ("How does FDE work with these five services?", "A Forward Deployed Engineer (FDE) is how we deliver these five services, not a sixth service. An engagement starts with us learning how your business and team run; we then choose which services you need. You can begin with consulting, and add a website, maintenance, social media or a customized AI system only if they fit. You do not have to take all five."),
       ("How much does an AI agency cost in Malaysia?", "It depends on the scope. <a class=\"hm-link\" href=\"https://wa.me/60196273143\" target=\"_blank\" rel=\"noopener noreferrer\">Contact us on WhatsApp for a quote</a>."),
       ("Will the AI send things to my customers without my approval?", "No. Marketing AI publishes only after you approve, Customer Service AI hands complex cases to a person, and PA AI's drafted replies are sent only after you confirm."),
       RANKING_QA["en"],
@@ -69,7 +69,7 @@ P["en"] = dict(
          "How a business can keep pace with AI: start with trust and a website, then a funnel to WhatsApp."),
         ("/notes/meta-hiring-ads-singapore-sme/", "What Singapore businesses should know before running Meta hiring ads",
          "Practical points on Meta's employment ads, fair wording, and WhatsApp follow-up.")],
- ce="NEXT STEP", ch="Tell us about your business", cnote="Malaysian number +60196273143. English, <span lang=\"zh-Hans\">中文</span> or BM.",
+ ce="NEXT STEP", ch="Tell us about your business", cnote="Malaysian number +60196273143. English, Chinese or BM.",
  crumb="Home", crumbp="Services", svcname="AI agency services for businesses in Malaysia and Singapore",
 )
 P["zh"] = dict(
@@ -208,6 +208,16 @@ def _plain(s):
     s = re.sub(r"<[^>]+>", "", s)
     return re.sub(r"\s+", " ", s).strip().rstrip(";").strip()
 
+
+# Visible FAQ on EN may drop the Chinese FDE gloss; keep previous JSON-LD wording
+# until Hunter approves a schema update.
+_FAQ_LD_LOCK = {
+    "en": {
+        "How does FDE work with these five services?":
+            "A Forward Deployed Engineer (FDE, 驻场 AI 工程师) is how we deliver these five services, not a sixth service. An engagement starts with us learning how your business and team run; we then choose which services you need. You can begin with consulting, and add a website, maintenance, social media or a customized AI system only if they fit. You do not have to take all five.",
+    },
+}
+
 def _ld(k):
     h = P[k]; u = D + PATH
     area = [{"@type": "Country", "name": "Malaysia"}, {"@type": "Country", "name": "Singapore"}]
@@ -218,7 +228,7 @@ def _ld(k):
          "provider": {"@id": D + "/#organization"}, "areaServed": area, "url": u + "#" + sid}
         for sid, name, desc, price, link in h["services"]] + [
         {"@type": "FAQPage", "@id": u + "#faq", "url": u + "#faq", "isPartOf": {"@id": u + "#webpage"},
-         "mainEntity": [{"@type": "Question", "name": _plain(q), "acceptedAnswer": {"@type": "Answer", "text": _plain(a)}} for q, a in h["faq"]]},
+         "mainEntity": [{"@type": "Question", "name": _plain(q), "acceptedAnswer": {"@type": "Answer", "text": _plain(_FAQ_LD_LOCK.get(k, {}).get(q, a))}} for q, a in h["faq"]]},
         {"@type": "BreadcrumbList", "@id": u + "#breadcrumb", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": h["crumb"], "item": D + "/"},
             {"@type": "ListItem", "position": 2, "name": h["crumbp"], "item": u}]}]}

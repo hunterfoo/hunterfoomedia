@@ -220,7 +220,7 @@ WB["en"] = dict(
  t1=["A company website with Home, About, Services and Contact pages",
      "A WhatsApp button on every page",
      "Mobile-friendly design",
-     'One language included: English, <span lang="zh-Hans">中文</span> or BM',
+     'One language included: English, Chinese or BM',
      "Domain included for the first year, with HTTPS setup",
      "llms.txt: a plain-text summary of your business that AI tools can read"],
  t2tag="Package 2", t2h="SEO + AEO/GEO", t2sub="Everything in Basic, plus:",
@@ -236,7 +236,7 @@ WB["en"] = dict(
  wa1="I'd like to build my Basic website", wa2="I'd like to build my website with SEO + AEO/GEO",
  cta="Ask about a website on WhatsApp",
  fine="The packages above are as listed. More languages, extra pages or other custom scope are confirmed by written quote. Contact us on WhatsApp for a quote. We don't promise rankings, or that Google or any AI tool will show or recommend your site. We tell you exactly what we build and set up; how search engines and AI tools rank and cite sites is up to them.",
- wamsg="Hi Hunter, I'd like to ask about a company website.\nMy business: __\nDo I have a website now? (yes/no, link): __\nBasic or SEO + AEO/GEO: __\nLanguages needed (EN / 中文 / BM): __",
+ wamsg="Hi Hunter, I'd like to ask about a company website.\nMy business: __\nDo I have a website now? (yes/no, link): __\nBasic or SEO + AEO/GEO: __\nLanguages needed (EN / Chinese / BM): __",
  ld=("Website building", "Company websites for service businesses in Malaysia and Singapore. Basic: Home, About, Services and Contact pages, a WhatsApp button, mobile-friendly design, one language included (English, Chinese or Malay), the domain for the first year (renewal from the second year billed separately) with HTTPS setup, and an llms.txt AI-readable summary. SEO + AEO/GEO (one-time setup): everything in Basic plus page titles and meta descriptions, a sitemap, submission to Google and Bing for indexing, page speed work, clear Q&A/FAQ content, structured data (schema), an FAQ page, consistent company details, an llms.txt file and an indexing check report. Optional website maintenance + Google Business Profile management is available. Custom scope (more languages, extra pages) is confirmed by written quote. Contact us on WhatsApp for a quote. No rankings are promised."),
 )
 WB["zh"] = dict(
@@ -288,7 +288,7 @@ WB["ms"] = dict(
  t1=["Laman web syarikat dengan halaman Utama, Tentang Kami, Perkhidmatan dan Hubungi",
      "Butang WhatsApp di setiap halaman",
      "Reka bentuk mesra telefon",
-     'Satu bahasa termasuk: EN, <span lang="zh-Hans">中文</span> atau BM',
+     'Satu bahasa termasuk: EN, Cina atau BM',
      "Domain untuk tahun pertama, dengan persediaan HTTPS",
      "llms.txt: ringkasan perniagaan anda dalam teks biasa yang boleh dibaca alat AI"],
  t2tag="Pakej 2", t2h="SEO + AEO/GEO", t2sub="Semua dalam pakej Asas, serta:",
@@ -304,7 +304,7 @@ WB["ms"] = dict(
  wa1="Saya mahu bina laman web Basic saya", wa2="Saya mahu bina laman web saya dengan SEO + AEO/GEO",
  cta="Tanya tentang laman web di WhatsApp",
  fine="Pakej di atas adalah seperti yang disenaraikan. Bahasa tambahan, halaman tambahan atau skop khas lain disahkan melalui sebut harga bertulis. Hubungi kami di WhatsApp untuk sebut harga. Kami tidak menjanjikan kedudukan carian, atau bahawa Google atau mana-mana alat AI akan memaparkan atau mengesyorkan laman anda. Kami nyatakan dengan jelas apa yang kami bina dan sediakan; cara enjin carian dan alat AI menyusun dan memetik laman ditentukan oleh mereka.",
- wamsg="Hai Hunter, saya nak tanya tentang laman web syarikat.\nBisnes saya: __\nAda laman web sekarang? (ya/tidak, pautan): __\nAsas atau SEO + AEO/GEO: __\nBahasa diperlukan (EN / 中文 / BM): __",
+ wamsg="Hai Hunter, saya nak tanya tentang laman web syarikat.\nBisnes saya: __\nAda laman web sekarang? (ya/tidak, pautan): __\nAsas atau SEO + AEO/GEO: __\nBahasa diperlukan (EN / Cina / BM): __",
  ld=("Pembinaan laman web", "Laman web syarikat untuk perniagaan perkhidmatan di Malaysia dan Singapura. Asas: halaman Utama, Tentang Kami, Perkhidmatan dan Hubungi, butang WhatsApp, reka bentuk mesra telefon, satu bahasa termasuk (EN, Cina atau BM), domain untuk tahun pertama (pembaharuan mulai tahun kedua dikenakan berasingan) dengan persediaan HTTPS, serta ringkasan llms.txt yang boleh dibaca AI. SEO + AEO/GEO (persediaan sekali sahaja): semua dalam pakej Asas serta tajuk halaman dan meta description, sitemap, penghantaran kepada Google dan Bing untuk pengindeksan, kelajuan halaman, kandungan soal jawab / FAQ yang jelas, data berstruktur (schema), halaman FAQ, maklumat syarikat yang konsisten, fail llms.txt dan laporan semakan pengindeksan. Pilihan penyelenggaraan laman web + pengurusan Google Business Profile turut ditawarkan. Skop khas (bahasa atau halaman tambahan) disahkan melalui sebut harga bertulis. Hubungi kami di WhatsApp untuk sebut harga. Kedudukan carian tidak dijanjikan."),
 )
 

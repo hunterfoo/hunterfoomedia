@@ -7,6 +7,8 @@ from products_pages import WB, CHECK, ICON, fee_btn, founding_note
 WA = "https://wa.me/60196273143"
 D = "https://www.hunterfoomedia.com"
 ZH = '<span lang="zh-Hans">中文</span>'
+ZH_EN = "Chinese"
+ZH_MS = "Cina"
 
 P = {}
 P["en"] = dict(
@@ -45,16 +47,16 @@ P["en"] = dict(
       ("What happens with the domain after the first year?",
        "The first year of your domain is included. From the second year, domain renewal is billed separately. Your domain and website are registered in your name."),
       ("Can I add more languages?",
-       "Each package includes one language: English, " + ZH + " or BM. More languages can be added, by <b>written quote</b>."),
+       "Each package includes one language: English, " + ZH_EN + " or BM. More languages can be added, by <b>written quote</b>."),
       ("Do you guarantee the first page of Google?",
        "No. Nobody controls how Google or AI tools rank websites. We build and set up exactly what's listed; ranking also depends on things like other sites linking to you, your Google Business Profile and customer reviews."),
       ("What's the difference between Basic and SEO + AEO/GEO?",
        "Basic gives you a clean company website. SEO + AEO/GEO adds what search engines and AI tools read: page titles and descriptions, a sitemap, submission to Google and Bing, FAQ content, structured data and an indexing check report. It's a one-time setup. Optional website maintenance + Google Business Profile management is also available.")],
  pfe="PROOF YOU CAN CHECK", pfh="Our own work, in the open",
- pf=["You can check hunterfoomedia.com itself: built by us in English, " + ZH + " and BM, with llms.txt, structured data and a sitemap.",
+ pf=["You can check hunterfoomedia.com itself: built by us in English, " + ZH_EN + " and BM, with llms.txt, structured data and a sitemap.",
      "We also build and run AI automation every day for a Singapore business client."],
  pfl=[("/", "This website →"), ("/llms.txt", "Our llms.txt →")],
- ce="NEXT STEP", ch="Ready to build your website?", cnote="Malaysian number +60196273143. English, " + ZH + " or BM. Contact us on WhatsApp for a quote.",
+ ce="NEXT STEP", ch="Ready to build your website?", cnote="Malaysian number +60196273143. English, " + ZH_EN + " or BM. Contact us on WhatsApp for a quote.",
  crumb="Home", maint="Website maintenance + Google Business Profile management (optional, per month)",
 )
 P["zh"] = dict(
@@ -141,13 +143,13 @@ P["ms"] = dict(
       ("Bagaimana dengan domain selepas tahun pertama?",
        "Domain untuk tahun pertama termasuk. Mulai tahun kedua, pembaharuan domain dikenakan berasingan. Domain dan laman web didaftarkan atas nama anda."),
       ("Boleh tambah bahasa?",
-       "Setiap pakej termasuk satu bahasa: EN, " + ZH + " atau BM. Bahasa tambahan boleh ditambah, melalui <b>sebut harga bertulis</b>."),
+       "Setiap pakej termasuk satu bahasa: EN, " + ZH_MS + " atau BM. Bahasa tambahan boleh ditambah, melalui <b>sebut harga bertulis</b>."),
       ("Adakah anda jamin halaman pertama Google?",
        "Tidak. Tiada siapa boleh mengawal cara Google atau alat AI menyusun laman web. Kami bina dan sediakan apa yang disenaraikan; kedudukan juga bergantung pada perkara seperti laman lain yang memaut kepada anda, Google Business Profile dan ulasan pelanggan."),
       ("Apa beza pakej Asas dan SEO + AEO/GEO?",
        "Pakej Asas memberi anda laman web syarikat yang kemas. SEO + AEO/GEO menambah apa yang dibaca oleh enjin carian dan alat AI: tajuk dan meta description, sitemap, penghantaran kepada Google dan Bing, kandungan FAQ, data berstruktur dan laporan semakan pengindeksan. Ia persediaan sekali sahaja. Pilihan penyelenggaraan laman web + pengurusan Google Business Profile juga ditawarkan.")],
  pfe="BUKTI YANG BOLEH DISEMAK", pfh="Kerja kami sendiri, terbuka untuk disemak",
- pf=["Anda boleh semak hunterfoomedia.com sendiri: kami bina dalam EN, " + ZH + " dan BM, dengan llms.txt, data berstruktur dan sitemap.",
+ pf=["Anda boleh semak hunterfoomedia.com sendiri: kami bina dalam EN, " + ZH_MS + " dan BM, dengan llms.txt, data berstruktur dan sitemap.",
      "Kami juga membina dan menjalankan automasi AI setiap hari untuk seorang pelanggan perniagaan di Singapura."],
  pfl=[("/", "Laman web ini →"), ("/llms.txt", "llms.txt kami →")],
  ce="LANGKAH SETERUSNYA", ch="Sedia untuk buat website?", cnote="Nombor Malaysia +60196273143. Bahasa Inggeris, Cina atau BM. Hubungi kami di WhatsApp untuk sebut harga.",
@@ -197,6 +199,20 @@ def _plain(s):
     import re
     return re.sub(r"<[^>]+>", "", s)
 
+
+# Visible FAQ on EN/MS may use "Chinese"/"Cina"; keep previous JSON-LD wording
+# until Hunter approves a schema update.
+_FAQ_LD_LOCK = {
+    "en": {
+        "Can I add more languages?":
+            "Each package includes one language: English, 中文 or BM. More languages can be added, by written quote.",
+    },
+    "ms": {
+        "Boleh tambah bahasa?":
+            "Setiap pakej termasuk satu bahasa: EN, 中文 atau BM. Bahasa tambahan boleh ditambah, melalui sebut harga bertulis.",
+    },
+}
+
 def _ld(k):
     h = P[k]; w = WB[k]; u = D + "/website-design/"
     area = [{"@type": "Country", "name": "Malaysia"}, {"@type": "Country", "name": "Singapore"}]
@@ -206,7 +222,7 @@ def _ld(k):
         {"@type": "Service", "@id": u + "#service", "name": w["ld"][0], "serviceType": "Website design", "description": w["ld"][1],
          "provider": {"@id": D + "/#organization"}, "areaServed": area, "url": u},
         {"@type": "FAQPage", "@id": u + "#faq", "url": u + "#faq", "isPartOf": {"@id": u + "#webpage"},
-         "mainEntity": [{"@type": "Question", "name": _plain(q), "acceptedAnswer": {"@type": "Answer", "text": _plain(a)}} for q, a in h["faq"]]},
+         "mainEntity": [{"@type": "Question", "name": _plain(q), "acceptedAnswer": {"@type": "Answer", "text": _plain(_FAQ_LD_LOCK.get(k, {}).get(q, a))}} for q, a in h["faq"]]},
         {"@type": "BreadcrumbList", "@id": u + "#breadcrumb", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": h["crumb"], "item": D + "/"},
             {"@type": "ListItem", "position": 2, "name": _plain(h["h1"]).split("：")[0].split(":")[0], "item": u}]}]}

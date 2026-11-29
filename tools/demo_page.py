@@ -24,7 +24,7 @@ P["en"] = dict(
  see_services="See the five services →",
  ce="NEXT STEP", ch="Want digital employees for your business?",
  wamsg="Hi Hunter, I tried your AI demo. My business: __\nI'd like to talk about: __", cta="WhatsApp +60 19-627 3143",
- cnote="Malaysian number +60196273143. English, <span lang=\"zh-Hans\">中文</span> or BM.",
+ cnote="Malaysian number +60196273143. English, Chinese or BM.",
  crumb="Home", crumbp="AI demo",
 )
 DATA["en"] = dict(

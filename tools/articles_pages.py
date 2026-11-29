@@ -291,7 +291,7 @@ ART3_EN = """
 
 <h2>Tools change. The bottleneck does not.</h2>
 <p>Look at these four updates together, and the same sentence appears: tools change every month; your bottleneck does not. The bottleneck is usually still this: people cannot find you, cannot understand you, or do not know how to reach you next.</p>
-<p>At Hunter Foo Media, we start with your business, then advise where AI fits and what to do first. Implementation is optional. What we set out to do is: 解决企业对 AI 的焦虑，帮你跟上 AI 的脚步.</p>
+<p>At Hunter Foo Media, we start with your business, then advise where AI fits and what to do first. Implementation is optional. What we set out to do is: we ease your company's anxiety about AI and help you keep pace with AI.</p>
 
 <h2>Where to start</h2>
 <p>If you are not sure what your first step should be, take a look at <a href="/website-design/">our website building service</a> and <a href="/services/">what we offer</a>, or message me on WhatsApp. Making your website, FAQ and Google Business Profile clear is already preparation for these new tools. You approve each step. We do not promise search rankings or recommendations from AI tools. Fees are by written quote.</p>
@@ -347,7 +347,7 @@ ART3_MS = """
 
 <h2>Alat berubah. Kekangan tidak.</h2>
 <p>Lihat keempat-empat kemas kini ini bersama-sama, dan ayat yang sama muncul: alat berubah setiap bulan; kekangan anda tidak. Kekangan biasanya masih ini: orang tidak dapat menemui anda, tidak faham anda, atau tidak tahu bagaimana hendak menghubungi anda seterusnya.</p>
-<p>Di Hunter Foo Media, kami bermula dengan perniagaan anda, kemudian menasihati di mana AI sesuai dan apa yang perlu dibuat dahulu. Pelaksanaan adalah pilihan. Apa yang kami ingin buat ialah: 解决企业对 AI 的焦虑，帮你跟上 AI 的脚步.</p>
+<p>Di Hunter Foo Media, kami bermula dengan perniagaan anda, kemudian menasihati di mana AI sesuai dan apa yang perlu dibuat dahulu. Pelaksanaan adalah pilihan. Apa yang kami ingin buat ialah: meredakan keresahan syarikat anda terhadap AI, dan membantu anda mengikuti rentak AI.</p>
 
 <h2>Di mana hendak bermula</h2>
 <p>Jika anda belum pasti apa langkah pertama, lihat <a href="/website-design/">servis pembinaan laman web</a> kami dan <a href="/services/">apa yang kami tawarkan</a>, atau WhatsApp saya terus. Menjadikan laman web, FAQ dan Google Business Profile anda jelas sudah pun persediaan untuk alat-alat baharu ini. Anda luluskan setiap langkah. Kami tidak menjanjikan kedudukan carian atau cadangan daripada alat AI. Yuran melalui sebut harga bertulis.</p>

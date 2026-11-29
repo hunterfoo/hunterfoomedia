@@ -105,7 +105,7 @@
   background:#f4f5f1; border:1px solid rgba(84,116,93,.35);
 }
 .hm-hero .hm-3d picture, .hm-hero .hm-3d img{
-  display:block; width:100%; height:auto;
+  display:block; width:100%; height:auto; aspect-ratio:1280/720;
 }
 @media (max-width:760px){
   .hm-hero .hm-pos{font-size:16.5px; margin-bottom:12px}

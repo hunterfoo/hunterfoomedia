@@ -37,7 +37,7 @@ X["en"] = dict(
          "ai-tools-keep-changing-your-bottleneck-does-not": "This week's AI updates, and why the work is still to make your website and Google Business Profile clear enough to be chosen.",
          "keeping-your-business-in-step-with-ai": "How a business can keep pace with AI: start with trust and a website, then a funnel from social media to WhatsApp.",
          "meta-hiring-ads-singapore-sme": "What to get right before running Meta hiring ads in Singapore: the rules, fair wording, and WhatsApp follow-up."},
- cnote="Malaysian number +60196273143. English, <span lang=\"zh-Hans\">中文</span> or BM.")
+ cnote="Malaysian number +60196273143. English, Chinese or BM.")
 X["zh"] = dict(
  see="看我们的服务", demo="试用 AI 演示", sve="我们做什么", svh="五项服务",
  lines=["每月一次顾问会议，告诉你哪里适合用 AI、先做什么、怎么做。",
@@ -110,6 +110,16 @@ def _main(k):
              % (h["ce"], h["ch"], html.escape(h["wamsg"]), wa, x["cnote"]))
     return "\n" + "".join(o)
 
+
+# Visible FAQ on EN/MS may drop Chinese glosses; keep the previous JSON-LD wording
+# until Hunter approves a schema update.
+_FAQ_LD_LOCK = {
+    "en": {
+        "What is a Forward Deployed Engineer (FDE)?":
+            "A Forward Deployed Engineer (FDE, 驻场 AI 工程师) works inside the company, rather than selling a software package from the outside. We first learn how your business and team actually run, then advise where AI fits, what to do first and how to do it. That is how Hunter Foo Media works with businesses in Malaysia and Singapore: you can start with advice only, and hands-on implementation is optional.",
+    },
+}
+
 def _ld(k):
     h = H[k]; u = D + "/"
     return {"@context": "https://schema.org", "@graph": [
@@ -118,6 +128,6 @@ def _ld(k):
         {"@type": "Person", "@id": D + "/#founder", "name": "Hunter Foo", "jobTitle": "Founder", "image": D + "/assets/hunter-foo-portrait.jpeg",
          "sameAs": ["https://www.linkedin.com/in/hunterfoo3143/"], "worksFor": {"@id": D + "/#organization"}},
         {"@type": "FAQPage", "@id": u + "#faq", "url": u + "#faq", "isPartOf": {"@id": u + "#webpage"},
-         "mainEntity": [{"@type": "Question", "name": _faq_plain(q), "acceptedAnswer": {"@type": "Answer", "text": _faq_plain(a)}} for q, a in HFAQ[k]["qa"]]}]}
+         "mainEntity": [{"@type": "Question", "name": _faq_plain(q), "acceptedAnswer": {"@type": "Answer", "text": _faq_plain(_FAQ_LD_LOCK.get(k, {}).get(q, a))}} for q, a in HFAQ[k]["qa"]]}]}
 
 HOME2 = {k: {"title": H[k]["title"], "desc": H[k]["desc"], "main": _main(k), "ld": _ld(k)} for k in H}
