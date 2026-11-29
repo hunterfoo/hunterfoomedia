@@ -209,15 +209,6 @@ def _plain(s):
     return re.sub(r"\s+", " ", s).strip().rstrip(";").strip()
 
 
-# Visible FAQ on EN may drop the Chinese FDE gloss; keep previous JSON-LD wording
-# until Hunter approves a schema update.
-_FAQ_LD_LOCK = {
-    "en": {
-        "How does FDE work with these five services?":
-            "A Forward Deployed Engineer (FDE, 驻场 AI 工程师) is how we deliver these five services, not a sixth service. An engagement starts with us learning how your business and team run; we then choose which services you need. You can begin with consulting, and add a website, maintenance, social media or a customized AI system only if they fit. You do not have to take all five.",
-    },
-}
-
 def _ld(k):
     h = P[k]; u = D + PATH
     area = [{"@type": "Country", "name": "Malaysia"}, {"@type": "Country", "name": "Singapore"}]
@@ -228,7 +219,7 @@ def _ld(k):
          "provider": {"@id": D + "/#organization"}, "areaServed": area, "url": u + "#" + sid}
         for sid, name, desc, price, link in h["services"]] + [
         {"@type": "FAQPage", "@id": u + "#faq", "url": u + "#faq", "isPartOf": {"@id": u + "#webpage"},
-         "mainEntity": [{"@type": "Question", "name": _plain(q), "acceptedAnswer": {"@type": "Answer", "text": _plain(_FAQ_LD_LOCK.get(k, {}).get(q, a))}} for q, a in h["faq"]]},
+         "mainEntity": [{"@type": "Question", "name": _plain(q), "acceptedAnswer": {"@type": "Answer", "text": _plain(a)}} for q, a in h["faq"]]},
         {"@type": "BreadcrumbList", "@id": u + "#breadcrumb", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": h["crumb"], "item": D + "/"},
             {"@type": "ListItem", "position": 2, "name": h["crumbp"], "item": u}]}]}

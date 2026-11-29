@@ -200,19 +200,6 @@ def _plain(s):
     return re.sub(r"<[^>]+>", "", s)
 
 
-# Visible FAQ on EN/MS may use "Chinese"/"Cina"; keep previous JSON-LD wording
-# until Hunter approves a schema update.
-_FAQ_LD_LOCK = {
-    "en": {
-        "Can I add more languages?":
-            "Each package includes one language: English, 中文 or BM. More languages can be added, by written quote.",
-    },
-    "ms": {
-        "Boleh tambah bahasa?":
-            "Setiap pakej termasuk satu bahasa: EN, 中文 atau BM. Bahasa tambahan boleh ditambah, melalui sebut harga bertulis.",
-    },
-}
-
 def _ld(k):
     h = P[k]; w = WB[k]; u = D + "/website-design/"
     area = [{"@type": "Country", "name": "Malaysia"}, {"@type": "Country", "name": "Singapore"}]
@@ -222,7 +209,7 @@ def _ld(k):
         {"@type": "Service", "@id": u + "#service", "name": w["ld"][0], "serviceType": "Website design", "description": w["ld"][1],
          "provider": {"@id": D + "/#organization"}, "areaServed": area, "url": u},
         {"@type": "FAQPage", "@id": u + "#faq", "url": u + "#faq", "isPartOf": {"@id": u + "#webpage"},
-         "mainEntity": [{"@type": "Question", "name": _plain(q), "acceptedAnswer": {"@type": "Answer", "text": _plain(_FAQ_LD_LOCK.get(k, {}).get(q, a))}} for q, a in h["faq"]]},
+         "mainEntity": [{"@type": "Question", "name": _plain(q), "acceptedAnswer": {"@type": "Answer", "text": _plain(a)}} for q, a in h["faq"]]},
         {"@type": "BreadcrumbList", "@id": u + "#breadcrumb", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": h["crumb"], "item": D + "/"},
             {"@type": "ListItem", "position": 2, "name": _plain(h["h1"]).split("：")[0].split(":")[0], "item": u}]}]}
