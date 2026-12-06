@@ -544,7 +544,141 @@ def faq_block(lang, a):
     return "\n".join(parts) + "\n"
 
 
+
+ART5_EN = """
+<p>Lately owners keep asking me the same thing: everyone is talking about AI, so should I hire an AI engineer? Or buy some software first and let the team figure it out? The tone is usually the same, half in a hurry, half afraid of spending money on something that does not work.</p>
+
+<h2>My view: bring someone in first, then decide what to buy or whom to hire</h2>
+<p>I will give my conclusion first. Until you know which job in your company is worth doing with AI first, hiring someone and buying software are both too early. The tools change every month. What is hot today may be forgotten next month. What stays is your own company's work: which tasks repeat every day, which eat the most time, and where things get stuck.</p>
+<p>So the first step I suggest is not choosing a tool. It is having someone who understands AI come inside your company and look at the work together with your team.</p>
+<figure class="note-figure">
+<img src="/assets/notes/what-is-a-forward-deployed-engineer-inline-1.jpg" width="1200" height="630" alt="A small-company team at everyday work: one person answering messages at a desk, one reviewing a whiteboard, and one filing documents" loading="lazy">
+</figure>
+
+<h2>What a Forward Deployed Engineer (FDE) is</h2>
+<p>FDE stands for Forward Deployed Engineer. The idea is simple: the engineer does not sell you a software package from the outside. They come into the company, work with the team, put AI into your real business, and adjust it to how things actually run.</p>
+<p>That is different from buying a tool and learning it yourself. The tool is off the shelf. Your business is not. Someone has to sit alongside you in the middle and match them up, one piece at a time.</p>
+
+<h2>What I look at first when I go into a company in Malaysia or Singapore</h2>
+<p>I do not start by asking which AI you want to use, and I do not start by handing you a new tool. I start by watching how your team already works.</p>
+<p>I like to look at a company in two halves. One half faces customers: the website, social media, replying to enquiries. The other half runs inside: organising documents, following up on progress, managing schedules. Once it is clear which tasks repeat every day and take the most time, we talk about where AI fits, what to do first, and how to do it.</p>
+<figure class="note-figure">
+<img src="/assets/notes/what-is-a-forward-deployed-engineer-inline-2.jpg" width="1200" height="630" alt="Someone sitting with a colleague at a desk, looking at a laptop and making notes on paper rather than presenting a slide deck" loading="lazy">
+</figure>
+<p>Quite often, the job that should come first is not the one the owner had in mind at the start.</p>
+
+<h2>You can start with advice only, and nothing goes out to customers without your approval</h2>
+<p>Many owners worry that once someone comes in, they have to change everything. You do not. You can start with advice only. We hold one consulting meeting a month, and go through where AI fits, what to do first and how. Whether to go on to hands-on implementation is your choice. It is optional.</p>
+<p>There is one rule I hold firmly: anything that goes out to your customers is approved by you first. AI drafts, a person confirms. That does not change.</p>
+
+<h2>How this differs from hiring a full-time AI person</h2>
+<p>I am not saying hiring someone full-time is wrong. If your company already knows exactly what it wants to build, and there is enough work to keep one person busy every day, hiring is reasonable.</p>
+<p>For many businesses, though, the problem is earlier than that: they have not yet worked out which job to do. At that stage, bringing someone in to build everything can mean finding out halfway that the direction was wrong. The FDE way is to clear up the direction first, and then decide whether to hire, and whom. With the order right, money and time are less likely to be wasted.</p>
+
+<h2>If you are asking the same question</h2>
+<p>If you are also wondering which job in your company to do first, talk to me. You can message me on WhatsApp, or take a look at our <a href="/services/#ai-consultant">AI consulting / FDE service</a>. We look at it together, and you approve each step.</p>
+<p>To be clear: we do not promise Google rankings, and we do not promise that AI tools will recommend you. Fees are by written quote.</p>
+"""
+
+ART5_ZH = """
+<p>最近常有老板这样问我：现在大家都在谈 AI，我是不是该请一个 AI 工程师进来？还是先买一套软件，让团队自己摸索？问的人语气都差不多，一半是着急，一半是怕花了钱没用。</p>
+
+<h2>我的看法：先让人进场，再决定买不买、请不请</h2>
+<p>我会先讲结论：在你还没弄清楚公司里哪一件事值得先用 AI 来做之前，请人和买软件都太早。工具每个月都在变，今天火的明天可能就没人用了。会一直在的，是你公司自己的工作：哪些天天重复、哪些最花时间、哪里卡住。</p>
+<p>所以我建议的第一步，不是选工具，而是让一个懂 AI 的人，进到你的公司里，跟你的团队一起看。</p>
+<figure class="note-figure">
+<img src="/assets/notes/what-is-a-forward-deployed-engineer-inline-1.jpg" width="1200" height="630" alt="一家小企业的团队在做日常工作：有人在桌前回复消息，有人看着白板，有人在整理文件" loading="lazy">
+</figure>
+
+<h2>驻场 AI 工程师（FDE）是什么</h2>
+<p>FDE 是 Forward Deployed Engineer 的缩写，我们叫它驻场 AI 工程师。意思很直白：工程师不是站在外面卖你一套软件，而是进到企业里面，跟团队一起做，把 AI 放进你真实的业务里，并按实际情况调整。</p>
+<p>这跟「买一个工具，然后自己学」是两回事。工具是现成的，你的业务不是。中间那一段，要有人坐在旁边，一件一件对上去。</p>
+
+<h2>我进一家新马企业，会先看什么</h2>
+<p>我不会一上来就问你要用哪个 AI，也不会先塞一个新工具给你。我会先看你们平时怎么做事。</p>
+<p>我习惯把一家企业分成两边来看：一边是对着客户的，比如网站、社交媒体、回复客户；另一边是对内的，比如整理文件、跟进进度、安排日程。先看清楚哪几件事天天在重复、最花时间，再谈哪里适合用 AI、先做什么、怎么做。</p>
+<figure class="note-figure">
+<img src="/assets/notes/what-is-a-forward-deployed-engineer-inline-2.jpg" width="1200" height="630" alt="有人坐在同事旁边，一起看着笔记本电脑，在纸上做笔记，而不是在放简报" loading="lazy">
+</figure>
+<p>很多时候，最该先做的那件事，跟老板一开始想的不一样。</p>
+
+<h2>可以先只做顾问，发出去的内容要你批准</h2>
+<p>很多老板担心的是：一请人进来，就得整套换。其实不用。你可以先只做顾问：我们每月开一次顾问会议，把哪里适合用 AI、先做什么、怎么做讲清楚。要不要落地执行，是你的选择，可选的。</p>
+<p>另外有一条我很坚持：任何会发给客户的内容，都要先经你批准才发出去。AI 起草，人确认，这一点不会变。</p>
+
+<h2>和请一个全职 AI 人员有什么不一样</h2>
+<p>我不是说请全职的人不好。如果你的企业已经很清楚自己要做什么，而且有足够的事让一个人天天做，那请一个人是合理的。</p>
+<p>但是对不少企业来说，问题出在更前面：还没弄清楚要做哪一件事。这个阶段，先请一个人进来做完整套，容易做到一半发现方向不对。驻场的做法，是先把方向理清楚，再决定要不要请人、请什么样的人。顺序对了，钱和时间都比较不容易白花。</p>
+
+<h2>如果你也在问这件事</h2>
+<p>如果你也在想，公司到底该先做哪一件事，可以先跟我聊聊。你可以直接 WhatsApp 我，也可以先看看我们的 <a href="/services/#ai-consultant">AI 顾问｜FDE 驻场式陪跑</a>。我们一起看，每一步都由你确认。</p>
+<p>先说清楚：我们不保证 Google 排名，也不保证 AI 工具一定会推荐你。费用以书面报价为准。</p>
+"""
+
+ART5_MS = """
+<p>Kebelakangan ini ramai boss tanya saya soalan yang sama: semua orang bercakap tentang AI, jadi patut ke saya upah jurutera AI? Atau beli perisian dahulu dan biar pasukan cuba sendiri? Nada mereka biasanya sama, separuh gelisah, separuh takut membazir duit untuk sesuatu yang tak menjadi.</p>
+
+<h2>Pandangan saya: bawa orang masuk dahulu, baru putuskan nak beli atau upah</h2>
+<p>Saya beri kesimpulan dahulu. Selagi anda belum pasti kerja mana dalam syarikat yang patut dibuat dengan AI dahulu, upah orang dan beli perisian kedua-duanya terlalu awal. Alat berubah setiap bulan. Yang hangat hari ini mungkin dilupakan bulan depan. Yang kekal ialah kerja syarikat anda sendiri: tugas mana yang berulang setiap hari, mana yang paling memakan masa, dan di mana ia tersekat.</p>
+<p>Jadi langkah pertama yang saya cadangkan bukan memilih alat. Ia ialah membawa seseorang yang faham AI masuk ke dalam syarikat anda dan melihat kerja itu bersama pasukan anda.</p>
+<figure class="note-figure">
+<img src="/assets/notes/what-is-a-forward-deployed-engineer-inline-1.jpg" width="1200" height="630" alt="Pasukan sebuah syarikat kecil sedang buat kerja harian: seorang membalas mesej di meja, seorang melihat papan putih, dan seorang menyusun dokumen" loading="lazy">
+</figure>
+
+<h2>Apa itu Forward Deployed Engineer (FDE)</h2>
+<p>FDE bermaksud Forward Deployed Engineer, iaitu jurutera AI yang ditempatkan di tapak. Maksudnya mudah: jurutera itu tidak menjual pakej perisian dari luar. Dia masuk ke dalam syarikat, bekerja bersama pasukan, meletakkan AI dalam perniagaan sebenar anda, dan melaraskannya mengikut cara kerja yang sebenar.</p>
+<p>Ini lain daripada beli alat dan belajar sendiri. Alat itu sedia ada. Perniagaan anda tidak. Di tengah-tengah itu, perlu ada orang duduk di sebelah anda dan padankan keduanya, sekeping demi sekeping.</p>
+
+<h2>Apa yang saya tengok dahulu bila masuk syarikat di Malaysia atau Singapura</h2>
+<p>Saya tidak mulakan dengan tanya AI mana yang anda mahu guna, dan saya tidak mulakan dengan hulur alat baharu. Saya mulakan dengan melihat bagaimana pasukan anda sudah bekerja.</p>
+<p>Saya suka lihat sebuah syarikat dalam dua bahagian. Satu bahagian menghadap pelanggan: laman web, media sosial, membalas pertanyaan. Satu lagi berjalan di dalam: menyusun dokumen, menyusul perkembangan, mengurus jadual. Bila sudah jelas tugas mana yang berulang setiap hari dan paling memakan masa, barulah kita bincang di mana AI sesuai, apa dibuat dahulu, dan bagaimana.</p>
+<figure class="note-figure">
+<img src="/assets/notes/what-is-a-forward-deployed-engineer-inline-2.jpg" width="1200" height="630" alt="Seseorang duduk bersama rakan sekerja di meja, melihat komputer riba dan membuat nota di atas kertas, bukan membentang slaid" loading="lazy">
+</figure>
+<p>Selalunya, kerja yang patut dibuat dahulu bukan yang boss fikirkan pada mulanya.</p>
+
+<h2>Anda boleh bermula dengan nasihat sahaja, dan tiada apa dihantar kepada pelanggan tanpa kelulusan anda</h2>
+<p>Ramai boss risau bila orang masuk, semua kena ditukar. Tak perlu. Anda boleh bermula dengan nasihat sahaja. Kami adakan satu mesyuarat perunding sebulan dan bincang di mana AI sesuai, apa dibuat dahulu dan bagaimana. Sama ada mahu teruskan dengan pelaksanaan secara langsung, itu pilihan anda. Ia pilihan, bukan kewajipan.</p>
+<p>Ada satu peraturan yang saya pegang kuat: apa-apa yang dihantar kepada pelanggan anda, anda luluskan dahulu. AI merangka, manusia mengesahkan. Itu tidak berubah.</p>
+
+<h2>Apa bezanya dengan upah seorang pekerja AI sepenuh masa</h2>
+<p>Saya tidak kata upah orang sepenuh masa itu salah. Kalau syarikat anda sudah tahu dengan jelas apa yang mahu dibina, dan ada cukup kerja untuk sibukkan seorang setiap hari, upah memang munasabah.</p>
+<p>Tetapi bagi banyak perniagaan, masalahnya lebih awal: belum tahu kerja mana yang patut dibuat. Pada peringkat itu, membawa orang masuk untuk bina semuanya boleh bermakna tersedar separuh jalan yang arahnya salah. Cara FDE ialah jelaskan arah dahulu, kemudian putuskan sama ada nak upah, dan siapa. Bila urutannya betul, duit dan masa kurang kemungkinan terbazir.</p>
+
+<h2>Kalau anda juga tanya soalan yang sama</h2>
+<p>Kalau anda juga sedang fikir kerja mana dalam syarikat patut dibuat dahulu, bincanglah dengan saya. Anda boleh mesej saya di WhatsApp, atau lihat <a href="/services/#ai-consultant">perkhidmatan perundingan AI / FDE</a> kami. Kita lihat bersama, dan anda luluskan setiap langkah.</p>
+<p>Supaya jelas: kami tidak janji kedudukan Google, dan kami tidak janji alat AI akan mencadangkan anda. Yuran melalui sebut harga bertulis.</p>
+"""
+
+ART5 = {"slug": "what-is-a-forward-deployed-engineer", "date": "2026-12-06",
+  "cover": {
+    "src": "/assets/notes/what-is-a-forward-deployed-engineer-cover.jpg",
+    "en": {"alt": "Three colleagues sit around a desk with a laptop facing them, looking together at process diagrams on paper"},
+    "zh": {"alt": "三位同事围坐在办公桌前，笔记本电脑朝向他们，一起看着纸上的流程图"},
+    "ms": {"alt": "Tiga rakan sekerja duduk di sekeliling meja dengan komputer riba menghadap mereka, bersama-sama melihat carta proses di atas kertas"},
+  },
+  "en": {"title": "Bosses ask if they should hire an AI engineer. My take: start with an FDE | Hunter Foo Media",
+         "h1": "Bosses ask if they should hire an AI engineer",
+         "desc": "Many owners ask whether they should hire an AI engineer or buy software first. Hunter Foo on the Forward Deployed Engineer (FDE): someone who works inside your company, finds the one job worth doing first, and only then talks tools.",
+         "lede": "Lately owners keep asking me: to keep up with AI, should I hire an AI engineer, or buy a piece of software first? My view is to bring someone inside the company first, work out which one job to do, and only then decide what to buy and who to hire.",
+         "eyebrow": "AI · BUSINESS", "body": ART5_EN, "next": "NEXT STEP", "cta": "Wondering what to automate first?",
+         "wa": "Hi Hunter, I read your note on whether to hire an AI engineer. Our business is: ____", "cta_note": "Malaysian number +60196273143. English or Chinese. Fees by written quote."},
+  "zh": {"title": "老板问我要不要请一个 AI 工程师：先让驻场的人进场一起做｜Hunter Foo Media",
+         "h1": "老板问我要不要请一个 AI 工程师",
+         "desc": "不少老板问我，要跟上 AI，该请一个 AI 工程师，还是先买一套软件。Hunter Foo 谈驻场 AI 工程师（FDE）：进到企业里一起做，先看哪件事值得做，再谈工具。",
+         "lede": "最近常有老板问我：要跟上 AI，是不是该请一个 AI 工程师，或者先买一套软件？我的看法是，先让一个人进到公司里，看清楚该做哪一件事，再决定买什么、请谁。",
+         "eyebrow": "AI · 企业", "body": ART5_ZH, "next": "下一步", "cta": "也在想公司该先做哪一件事？",
+         "wa": "你好 Hunter，我看了你写的「要不要请一个 AI 工程师」。我们的业务是：＿＿", "cta_note": "马来西亚号码 +60196273143。简体中文或英文都行。费用以书面报价为准。"},
+  "ms": {"title": "Boss tanya, patut ke upah jurutera AI? Pendapat saya: mula dengan FDE | Hunter Foo Media",
+         "h1": "Boss tanya saya, patut ke upah jurutera AI?",
+         "desc": "Ramai pemilik tanya sama ada patut upah jurutera AI atau beli perisian dahulu. Hunter Foo tentang Forward Deployed Engineer (FDE): orang yang bekerja di dalam syarikat anda, cari satu kerja yang patut dibuat dahulu, barulah bincang alat.",
+         "lede": "Kebelakangan ini ramai boss tanya saya: untuk kekal seiring dengan AI, patut ke upah jurutera AI, atau beli perisian dahulu? Pandangan saya, bawa seseorang masuk ke dalam syarikat dahulu, cari satu kerja yang patut dibuat, kemudian barulah putuskan nak beli apa dan upah siapa.",
+         "eyebrow": "AI · PERNIAGAAN", "body": ART5_MS, "next": "LANGKAH SETERUSNYA", "cta": "Sedang fikir kerja mana yang patut diautomasikan dahulu?",
+         "wa": "Hai Hunter, saya baca catatan anda tentang patut ke upah jurutera AI. Perniagaan kami: ____", "cta_note": "Nombor Malaysia +60196273143. Bahasa Inggeris atau Cina. Yuran melalui sebut harga bertulis."}}
+
+
 ARTICLES = [
+ ART5,
  ART4,
  ART3,
  ART2,
