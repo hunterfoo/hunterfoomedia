@@ -42,7 +42,6 @@ X["en"] = dict(
  cnote="Malaysian number +60196273143. English, Chinese or BM.",
  stage_k="FOUR STAGES", stage_h="Which stage is your company at?",
  stage_p1="The same Malaysian company handles 100 customer enquiries a day at four stages, from no AI (12 hours) to a digital employee plus an AI system with an FDE (1 hour).",
- stage_p2="The video is 1 minute 36 seconds, with a voiceover.",
  stage_label="Video, 1 minute 36 seconds, English voiceover. The same Malaysian company handles 100 customer enquiries a day at four stages, from no AI to a digital employee plus an AI system with a Forward Deployed Engineer.",
  stage_jump="See the four stages →", vid="en")
 X["zh"] = dict(
@@ -66,7 +65,6 @@ X["zh"] = dict(
  cnote="马来西亚号码 +60196273143。中文、英文或马来文都可以。",
  stage_k="四个阶段", stage_h="你的公司在哪个阶段？",
  stage_p1="同一家马来西亚公司，一天 100 个客户询问，四个阶段：从没有 AI（12 小时），到数字员工加 AI 系统、再加驻场工程师（1 小时）。",
- stage_p2="片长 1 分 36 秒，有旁白。",
  stage_label="短片，1 分 36 秒，普通话旁白，简体中文字幕。同一家公司一天 100 个客户询问，四个阶段，从没有 AI 到数字员工加 AI 系统，并有驻场 AI 工程师。",
  stage_jump="看四个阶段 →", vid="zh")
 X["ms"] = dict(
@@ -90,7 +88,6 @@ X["ms"] = dict(
  cnote="Nombor Malaysia +60196273143. Bahasa Inggeris, Cina atau BM.",
  stage_k="EMPAT PERINGKAT", stage_h="Di peringkat mana syarikat anda?",
  stage_p1="Syarikat Malaysia yang sama mengendalikan 100 pertanyaan pelanggan sehari pada empat peringkat, daripada tanpa AI (12 jam) hingga pekerja digital bersama sistem AI dengan FDE (1 jam).",
- stage_p2="Video ini 1 minit 36 saat, dengan suara bahasa Inggeris.",
  stage_label="Video, 1 minit 36 saat, suara bahasa Inggeris. Syarikat Malaysia yang sama mengendalikan 100 pertanyaan pelanggan sehari pada empat peringkat, daripada tanpa AI hingga pekerja digital bersama sistem AI dengan Forward Deployed Engineer.",
  stage_jump="Lihat empat peringkat →", vid="en")
 
@@ -104,8 +101,8 @@ def _stage(k):
             'poster="/assets/video/hfm-ai-stages-%s.jpg" width="1080" height="1920" aria-label="%s" title="%s" '
             'src="/assets/video/hfm-ai-stages-%s.mp4"></video></figure>'
             '<div class="hm-stages-copy"><p class="pd-kicker">%s</p><h2 class="hm-h2" id="hm-stages-h">%s</h2>'
-            '<p class="hm-p">%s</p><p class="hm-p">%s</p></div></div></section>\n'
-            % (lang, label, label, lang, x["stage_k"], x["stage_h"], x["stage_p1"], x["stage_p2"]))
+            '<p class="hm-p">%s</p></div></div></section>\n'
+            % (lang, label, label, lang, x["stage_k"], x["stage_h"], x["stage_p1"]))
 
 def _main(k):
     h = H[k]; x = X[k]; s = SP[k]
@@ -157,7 +154,7 @@ def _ld(k):
         {"@type": "Person", "@id": D + "/#founder", "name": "Hunter Foo", "jobTitle": "Founder", "image": D + "/assets/hunter-foo-portrait.jpeg",
          "sameAs": ["https://www.linkedin.com/in/hunterfoo3143/"], "worksFor": {"@id": D + "/#organization"}},
         {"@type": "VideoObject", "@id": u + "#stages-video", "name": x["stage_h"],
-         "description": x["stage_p1"] + " " + x["stage_p2"],
+         "description": x["stage_p1"],
          "thumbnailUrl": D + "/assets/video/hfm-ai-stages-%s.jpg" % vid,
          "contentUrl": D + "/assets/video/hfm-ai-stages-%s.mp4" % vid,
          "uploadDate": "2026-12-07", "duration": "PT1M36S",
