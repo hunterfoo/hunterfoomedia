@@ -677,7 +677,108 @@ ART5 = {"slug": "what-is-a-forward-deployed-engineer", "date": "2026-12-06",
          "wa": "Hai Hunter, saya baca catatan anda tentang patut ke upah jurutera AI. Perniagaan kami: ____", "cta_note": "Nombor Malaysia +60196273143. Bahasa Inggeris atau Cina. Yuran melalui sebut harga bertulis."}}
 
 
+
+ART6_EN = """
+<p>A few more AI updates were forwarded to me this week. I will not start with which tool a Malaysian business should buy. These are checks an owner can run today.</p>
+
+<h2>Who approves a quote before it goes out</h2>
+<p>In many Malaysian businesses, the same details from a WhatsApp price request are typed into another form. Covera, a US YC F26 company, fills in insurers' websites for brokers; the founder self-reports US$650,000 in annual recurring revenue in four months. The open-source CRM Kylon lets AI agents run follow-ups, but nothing goes out until a person presses Send; the company says the share of decisions people had to step in on fell from 69% to 13%. You can do two things today: take one quote you just sent and see whether the same details were typed in again; then ask the vendor whether automatic sending can be switched off, so a person must confirm. I hold the same rule when I work with a business.</p>
+
+<h2>Whether a promise on the call was followed up</h2>
+<p>Customer calls in Malaysia often mix Mandarin, Malay and English. A third party measured a 1.95% word error rate for MAI-Transcribe-2.5 at US$0.10 per hour of audio; Vercel says it supports more than 60 languages and transcribes one hour in under six seconds. Those figures do not state accuracy for these languages separately. To use it in Malaysia, test it on a recording of your own call: can it surface a promise made in the morning that nobody followed up? If the transcript looks complete but does not match, don't use it yet.</p>
+
+<h2>If a file is edited, can you see the change?</h2>
+<p>AWS's Quick Docs preview lets people and agents finish a document together. AWS itself says each change shows who made it and where the information came from. One question for the vendor is enough: if an agent edits a file, can I see every change? If they cannot show you, don't use it.</p>
+
+<h2>If a new feature lands in the group chat, don't switch it on yet</h2>
+<p>OpenAI says Dots will be included in the Plus, Pro, Business and Enterprise plans and is rolling out globally, but the original post does not say what it does. Read the official description first, and decide what company data it may touch, before you turn it on.</p>
+
+<h2>Will regular customers still find you in an AI answer?</h2>
+<p>Google has merged Preferred Sources and Discover follows into Favorites. Officially, saving a site once applies across Top Stories, AI Overviews, AI Mode and Discover. Google says people are about twice as likely to click sites they picked, and that Preferred Sources usage grew more than sevenfold this year. What a Malaysian business can do today is not add a button first. Ask one regular customer whether they would save your site. If they would not, write content worth saving.</p>
+<p>At Hunter Foo Media, we start with your business, then advise where AI fits. Implementation is optional. What we set out to do is: we ease your company's anxiety about AI and help you keep pace with AI.</p>
+
+<h2>Where to start</h2>
+<p>If you want to run through these checks, look at <a href="/services/">what we offer</a>, or message me on WhatsApp. If you are in Singapore and the situation is close, you can also talk to me. You approve each step. We do not promise search rankings or recommendations from AI tools. Fees are by written quote.</p>
+
+<h2>Notes on availability</h2>
+<p>Covera is confirmed for the US market only, not yet in Malaysia or Singapore. Kylon is open source; it is untested on a firm's own inbox and process in both countries. MAI does not state accuracy separately for Mandarin, Malay or mixed Chinese-English. AWS Quick preview regions include the United States, Europe and Sydney, not Malaysia or Singapore; pricing from US$3 per user per month is from a third-party summary, and pricing in both countries is unconfirmed. Whether Dots is already available in Malaysia or Singapore has not been confirmed country by country. Google's developer documentation says Favorites in Top Stories is available globally in languages where Google Search is offered, and in AI Overviews and AI Mode only where those features exist; I have not clicked through a Malaysian or Singapore account item by item. The revenue, intervention and measurement figures above are relayed from the sources named next to them.</p>
+"""
+
+ART6_ZH = """
+<p>这周又转来几条 AI 更新。我先不谈马来西亚企业该买哪一个，而是这几件老板今天就能核对的事。</p>
+
+<h2>报价发出去之前，谁点头</h2>
+<p>马来西亚很多企业还在把 WhatsApp 里的同一份资料，再打进另一份表格。美国 YC F26 的 Covera 做的是代填各家保险公司的网站，创始人自报四个月 65 万美元年经常性收入；开源 CRM Kylon 则是销售跟进可以让 AI 跑，但要等人按了发送才出去，公司自报要人插手的决定从 69% 降到 13%。你今天就可以做两件事：拿出一封刚发出去的报价，看同样的资料有没有再打一遍；再问卖方，发出去之前能不能关掉自动发送，必须由人确认。我跟企业一起做，也守这一条。</p>
+
+<h2>电话里答应过的事，下午有没有人跟</h2>
+<p>马来西亚的客户电话常常是华文、马来文、英语夹在一起。第三方测 MAI-Transcribe-2.5 词错误率 1.95%，每小时音频 0.10 美元；Vercel 称支持 60 多种语言，一小时不到 6 秒能转完。这些数字没有单独说明这几种语言的准确度。要在马来西亚用，先拿自己的通话录音试一段：能不能把早上答应过、还没人跟的事找出来。稿子看起来完整但对不上，就先别用。</p>
+
+<h2>文件被改了，能不能看见</h2>
+<p>AWS 的 Quick Docs 预览让人和 agent 一起改文件，AWS 自己写了：每一处改动会标出是谁改的、资料从哪来。问卖方一句就够：agent 改了文件，我能不能看见每一笔改动？不能看见，就不要用。</p>
+
+<h2>群里转发的新功能，先别急着开</h2>
+<p>OpenAI 说 Dots 会进 Plus、Pro、Business 和 Enterprise，并称全球陆续开放，但原帖没说它具体做什么。先把官方说明读完，想清楚它会碰到公司哪些资料，再决定开不开。</p>
+
+<h2>常来的客户，在 AI 里还找不找得到你</h2>
+<p>Google 把 Preferred Sources 和 Discover 的关注合并成 Favorites，官方说收藏一次会在 Top Stories、AI Overviews、AI Mode 和 Discover 里生效。Google 称用户对自己选过的网站，点击意愿大约高一倍，Preferred Sources 今年使用量增长超过七倍。马来西亚企业今天能做的，不是先加一个按钮，而是问一位常来的客户：他愿不愿意收藏你的网站。若他觉得没什么可收藏的，先把内容写到值得收藏。</p>
+<p>我们在 Hunter Foo Media 做的，是先看你的业务，再建议哪里适合用 AI；落地执行是可选的。我们要做的是：解决企业对 AI 的焦虑，帮你跟上 AI 的脚步。</p>
+
+<h2>从哪里开始</h2>
+<p>如果你也想核对这些事，可以先看我们的<a href="/services/">服务介绍</a>，或直接 WhatsApp 我。新加坡的企业如果情况接近，也可以找我聊。每一步都由你确认。我们不保证搜索排名，也不保证会被 AI 工具推荐。费用以书面报价为准。</p>
+
+<h2>核对说明</h2>
+<p>Covera 目前只确认在美国，马来西亚和新加坡都还未确认可用。Kylon 是开源的，放到两边企业自己的邮箱和流程里好不好用，都还未验证。MAI 对华文、马来文和中英夹杂的准确度没有单独说明。AWS Quick 预览列出的区域有美国、欧洲和悉尼，没有马来西亚和新加坡；每用户每月 3 美元起是第三方整理，两边售价都未确认。Dots 是否已在马来西亚或新加坡可用，尚未逐国确认。Google 开发者文档写，Top Stories 里的 Favorites 在 Google 搜索有提供的语言里全球可用，AI Overviews 和 AI Mode 只在这些功能本身开放的地方出现；我还没有在马来西亚或新加坡账号里逐项点开确认。上面的收入、降幅和测量数字，都按旁边标注的来源转述。</p>
+"""
+
+ART6_MS = """
+<p>Beberapa kemas kini AI dihantar kepada saya lagi minggu ini. Saya tidak mula dengan alat mana yang patut dibeli oleh perniagaan di Malaysia. Ini semakan yang boss boleh buat hari ini.</p>
+
+<h2>Siapa lulus sebut harga sebelum ia dihantar</h2>
+<p>Dalam banyak perniagaan di Malaysia, butiran yang sama daripada permintaan harga di WhatsApp ditaip ke dalam borang lain. Covera, syarikat YC F26 di Amerika Syarikat, mengisi laman web syarikat insurans untuk broker; pengasas sendiri laporkan hasil berulang tahunan 650,000 dolar AS dalam empat bulan. CRM sumber terbuka Kylon membiarkan agent AI jalankan susulan, tetapi tiada apa dihantar sehingga seseorang tekan Hantar; syarikat itu kata bahagian keputusan yang orang terpaksa campur tangan merosot daripada 69% kepada 13%. Anda boleh buat dua perkara hari ini: ambil satu sebut harga yang baru dihantar, tengok data yang sama ditaip sekali lagi atau tidak; kemudian tanya penjual, hantaran automatik boleh dimatikan atau tidak, supaya orang mesti sahkan. Saya pegang peraturan yang sama bila bekerja dengan perniagaan.</p>
+
+<h2>Janji dalam panggilan, petang tadi ada siapa susul atau tidak</h2>
+<p>Panggilan pelanggan di Malaysia kerap campur Mandarin, bahasa Melayu dan Inggeris. Pihak ketiga ukur kadar ralat perkataan 1.95% untuk MAI-Transcribe-2.5 pada 0.10 dolar AS sejam audio; Vercel kata ia menyokong lebih 60 bahasa dan mentranskripsi satu jam dalam masa kurang enam saat. Angka itu tidak nyatakan ketepatan bahasa-bahasa ini secara berasingan. Nak guna di Malaysia, cuba dahulu pada rakaman panggilan anda sendiri: boleh ke ia paparkan janji pagi tadi yang belum ada siapa susul? Jika transkrip nampak lengkap tetapi tak sepadan, jangan guna lagi.</p>
+
+<h2>Jika fail disunting, boleh ke anda nampak perubahan?</h2>
+<p>Pratonton Quick Docs AWS membiarkan orang dan agent siapkan dokumen bersama. AWS sendiri tulis setiap perubahan tunjukkan siapa yang membuatnya dan dari mana maklumat itu datang. Satu soalan kepada penjual sudah cukup: jika agent sunting fail, boleh ke saya nampak setiap perubahan? Jika mereka tak dapat tunjukkan, jangan guna.</p>
+
+<h2>Jika ciri baharu masuk grup, jangan buru-buru hidupakan</h2>
+<p>OpenAI kata Dots akan dimasukkan dalam pelan Plus, Pro, Business dan Enterprise dan sedang dilancarkan di seluruh dunia, tetapi kiriman asal tidak nyatakan apa yang ia lakukan. Baca penerangan rasmi dahulu, dan putuskan data syarikat mana yang mungkin terjejas, sebelum anda menghidupkannya.</p>
+
+<h2>Pelanggan tetap, masih ke mereka jumpa anda dalam jawapan AI?</h2>
+<p>Google telah gabungkan Preferred Sources dan follow Discover menjadi Favorites. Secara rasmi, simpan laman sekali, ia terpakai merentas Top Stories, AI Overviews, AI Mode dan Discover. Google kata orang kira-kira dua kali lebih berkemungkinan klik laman yang mereka pilih, dan penggunaan Preferred Sources tahun ini meningkat lebih tujuh kali ganda. Apa yang perniagaan di Malaysia boleh buat hari ini bukan tambah butang dahulu. Tanya seorang pelanggan tetap, dia mahu simpan laman anda atau tidak. Jika tidak, tulis kandungan yang berbaloi disimpan.</p>
+<p>Di Hunter Foo Media, kami bermula dengan perniagaan anda, kemudian nasihat di mana AI sesuai. Pelaksanaan adalah pilihan. Apa yang kami ingin buat ialah: meredakan keresahan syarikat anda terhadap AI, dan membantu anda mengikuti rentak AI.</p>
+
+<h2>Di mana hendak bermula</h2>
+<p>Jika anda juga nak buat semakan ini, lihat <a href="/services/">apa yang kami tawarkan</a>, atau mesej saya di WhatsApp. Jika anda di Singapura dan keadaannya dekat, anda juga boleh berbincang dengan saya. Anda luluskan setiap langkah. Kami tidak menjanjikan kedudukan carian atau cadangan daripada alat AI. Yuran melalui sebut harga bertulis.</p>
+
+<h2>Nota ketersediaan</h2>
+<p>Covera hanya disahkan untuk pasaran Amerika Syarikat, belum di Malaysia atau Singapura. Kylon sumber terbuka; ia belum diuji pada peti masuk dan proses syarikat di kedua-dua negara. MAI tidak nyatakan ketepatan secara berasingan untuk Mandarin, bahasa Melayu atau campur Cina-Inggeris. Wilayah pratonton AWS Quick merangkumi Amerika Syarikat, Eropah dan Sydney, bukan Malaysia atau Singapura; harga mulai 3 dolar AS setiap pengguna sebulan datang daripada ringkasan pihak ketiga, dan harga di kedua-dua negara belum disahkan. Sama ada Dots sudah tersedia di Malaysia atau Singapura belum disahkan negara demi negara. Dokumentasi pembangun Google menyatakan Favorites dalam Top Stories tersedia di seluruh dunia dalam bahasa di mana Google Search ditawarkan, dan dalam AI Overviews serta AI Mode hanya di tempat ciri-ciri itu wujud; saya belum buka akaun Malaysia atau Singapura satu per satu untuk mengesahkannya. Angka hasil, campur tangan dan pengukuran di atas disampaikan daripada sumber yang dinyatakan di sebelahnya.</p>
+"""
+
+ART6 = {"slug": "decisions-a-malaysian-boss-already-makes", "date": "2026-12-07",
+  "en": {"title": "Checks a Malaysian Business Owner Can Run Today | Hunter Foo Media",
+         "h1": "Checks a Malaysian business owner can run today",
+         "desc": "Who approves a quote before it goes out, whether a promise on a call was followed up, and whether you can see what changed in a file. Checks a Malaysian owner can run today, without chasing a new tool first.",
+         "lede": "A few more AI updates were forwarded to me this week. I will not start with which tool a Malaysian business should buy. These are checks an owner can run today.",
+         "eyebrow": "AI · THIS WEEK", "body": ART6_EN, "next": "NEXT STEP", "cta": "Want to run through these checks?",
+         "wa": "Hi Hunter, I read your note on checks a Malaysian business owner can run today. Our business is: ____", "cta_note": "Malaysian number +60196273143. English or Chinese. Fees by written quote."},
+  "zh": {"title": "马来西亚老板今天就能核对的几件事｜Hunter Foo Media",
+         "h1": "马来西亚老板今天就能核对的几件事",
+         "desc": "报价发出去之前谁点头、电话里答应过的事有没有人跟、文件改了能不能看见。马来西亚老板今天就能核对，不必先追新工具。",
+         "lede": "这周又转来几条 AI 更新。我先不谈马来西亚企业该买哪一个，而是这几件老板今天就能核对的事。",
+         "eyebrow": "AI · 本周观察", "body": ART6_ZH, "next": "下一步", "cta": "也想核对这些事？",
+         "wa": "你好 Hunter，我看了你写的「马来西亚老板今天就能核对的几件事」。我们的业务是：＿＿", "cta_note": "马来西亚号码 +60196273143。简体中文或英文都行。费用以书面报价为准。"},
+  "ms": {"title": "Semakan Yang Boss di Malaysia Boleh Buat Hari Ini | Hunter Foo Media",
+         "h1": "Semakan yang boss di Malaysia boleh buat hari ini",
+         "desc": "Siapa lulus sebut harga sebelum dihantar, janji dalam panggilan ada siapa susul atau tidak, dan perubahan dalam fail nampak atau tidak. Semakan yang boss di Malaysia boleh buat hari ini, tanpa kejar alat baharu dahulu.",
+         "lede": "Beberapa kemas kini AI dihantar kepada saya lagi minggu ini. Saya tidak mula dengan alat mana yang patut dibeli oleh perniagaan di Malaysia. Ini semakan yang boss boleh buat hari ini.",
+         "eyebrow": "AI · MINGGU INI", "body": ART6_MS, "next": "LANGKAH SETERUSNYA", "cta": "Nak buat semakan ini juga?",
+         "wa": "Hai Hunter, saya baca catatan anda tentang semakan yang boss di Malaysia boleh buat hari ini. Perniagaan kami: ____", "cta_note": "Nombor Malaysia +60196273143. Bahasa Inggeris atau Cina. Yuran melalui sebut harga bertulis."}}
+
+
 ARTICLES = [
+ ART6,
  ART5,
  ART4,
  ART3,
