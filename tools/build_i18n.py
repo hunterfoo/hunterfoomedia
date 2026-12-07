@@ -51,8 +51,13 @@ ORG = {"@type": ["Organization", "ProfessionalService"], "@id": D + "/#organizat
        "areaServed": [{"@type": "Country", "name": "Malaysia"}, {"@type": "Country", "name": "Singapore"}],
        # GBP: cid is int("0x7fc62cbd2152987d", 16) from Maps place id (verified).
        # geo from Hunter's official Maps embed pin (2026-11-16); do not guess coordinates.
-       "sameAs": ["https://web.facebook.com/hunterfooai/", "https://www.linkedin.com/in/hunterfoo3143/",
-                  "https://www.google.com/maps?cid=9207095679025059965"],
+       # sameAs: keep the Maps cid and the personal LinkedIn profile; Facebook is the
+       # www host (not web.facebook.com). Company LinkedIn and X are additional profiles.
+       "sameAs": ["https://www.facebook.com/hunterfooai/",
+                  "https://www.linkedin.com/in/hunterfoo3143/",
+                  "https://www.google.com/maps?cid=9207095679025059965",
+                  "https://www.linkedin.com/company/hf-media-solution/",
+                  "https://x.com/hunterfooai"],
        "hasMap": "https://www.google.com/maps?cid=9207095679025059965",
        "geo": {"@type": "GeoCoordinates", "latitude": 3.108995, "longitude": 101.702564},
        "founder": {"@id": D + "/#founder"},
@@ -125,6 +130,35 @@ NAV = {"en": [("services", "/services/", "Services"), ("website", "/website-desi
        "zh": [("services", "/services/", "服务"), ("website", "/website-design/", "网站"), ("notes", "/notes/", "笔记"), ("about", "/about/", "关于我们")],
        "ms": [("services", "/services/", "Perkhidmatan"), ("website", "/website-design/", "Laman Web"), ("notes", "/notes/", "Catatan"), ("about", "/about/", "Tentang Kami")]}
 FOOT_G = {"en": ("Services", "Contact"), "zh": ("服务", "联系"), "ms": ("Perkhidmatan", "Hubungi")}
+FOOT_SOCIAL_LABEL = {"en": "Social", "zh": "社交", "ms": "Sosial"}
+# Visible names stay in the brand's own spelling. aria-label says which profile it is.
+_SOC = {
+    "facebook": '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14.2 8.5V6.9c0-.7.4-1 .9-1H17V3.5h-2.1C12.2 3.5 11 4.9 11 7.1V8.5H9v2.7h2V20.5h3.1v-9.3h2.2l.3-2.7h-2.4z"/></svg>',
+    "linkedin": '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.7 9H3.2v11.3h2.5V9zM4.45 3.6a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM20.8 13.7c0-3.2-1.7-4.7-4-4.7-1.8 0-2.6 1-3.1 1.7V9H11v11.3h2.5v-6.3c0-.3 0-.7.1-1 .3-.7.9-1.5 2-1.5 1.4 0 2 1.1 2 2.7v6.1h2.5v-6.6z"/></svg>',
+    "x": '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.7 4h2.5l-5.5 6.3L20.4 20h-4.8l-3.7-4.9L8 20H5.5l5.9-6.8L4 4h4.9l3.3 4.4L16.7 4zm-.9 14.4h1.4L8.3 5.5H6.8l9 12.9z"/></svg>',
+}
+# hrefs are the canonical profiles. rel is noopener only (no nofollow): these are entity signals.
+SOCIAL_LINKS = [
+    ("facebook", "https://www.facebook.com/hunterfooai/",
+     {"en": "Facebook", "zh": "Facebook", "ms": "Facebook"},
+     {"en": "Hunter Foo Media on Facebook", "zh": "Hunter Foo Media 的 Facebook", "ms": "Hunter Foo Media di Facebook"}),
+    ("linkedin", "https://www.linkedin.com/company/hf-media-solution/",
+     {"en": "HF Media", "zh": "HF Media", "ms": "HF Media"},
+     {"en": "HF Media Solution on LinkedIn", "zh": "HF Media Solution 的 LinkedIn", "ms": "HF Media Solution di LinkedIn"}),
+    ("linkedin", "https://www.linkedin.com/in/hunterfoo3143/",
+     {"en": "Hunter Foo", "zh": "Hunter Foo", "ms": "Hunter Foo"},
+     {"en": "Hunter Foo on LinkedIn", "zh": "Hunter Foo 的 LinkedIn", "ms": "Hunter Foo di LinkedIn"}),
+    ("x", "https://x.com/hunterfooai",
+     {"en": "X", "zh": "X", "ms": "X"},
+     {"en": "Hunter Foo Media on X", "zh": "Hunter Foo Media 的 X", "ms": "Hunter Foo Media di X"}),
+]
+def social_html(lang):
+    links = "".join(
+        '<a href="%s" target="_blank" rel="noopener" aria-label="%s">%s<span>%s</span></a>'
+        % (href, aria[lang], _SOC[icon], label[lang])
+        for icon, href, label, aria in SOCIAL_LINKS)
+    return '<nav class="footer-social" aria-label="%s"><strong>%s</strong>%s</nav>' % (
+        FOOT_SOCIAL_LABEL[lang], FOOT_SOCIAL_LABEL[lang], links)
 def _cur(path):
     if path == "/services/": return "services"
     if path == "/website-design/": return "website"
@@ -157,6 +191,7 @@ def build(src, path, lang):
     s = s.replace('href="/#about"', 'href="/about/"')
     s = rewrite_urls(s, p)
     s = s.replace('@@NAV@@', nav_html(lang, path)).replace('@@FNAV@@', foot_html(lang))
+    s = s.replace('<div class="footer-bottom">', social_html(lang) + '\n<div class="footer-bottom">', 1)
     s = re.sub(r'<html lang="[^"]*">', '<html lang="%s">' % hl, s, 1)
     s = s.replace('content="zh_MY"', 'content="%s"' % loc)
     s = re.sub(r'(<link rel="canonical" href="[^"]*">)', lambda m: m.group(1) + "\n" + alternates(path), s, 1)

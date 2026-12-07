@@ -75,7 +75,7 @@
 .hm-example li svg,
 .hm-mg-proof li svg{color:var(--muted)}
 .sv-six .sv-ico{background:#ece6dc;color:var(--green)}
-.fn-g strong{color:var(--muted)}
+.fn-g strong,.footer-social strong{color:var(--muted)}
 .pd-kicker,
 .wb-tag{color:#5a6152}
 .paper .wb-tag{color:#5a6152}

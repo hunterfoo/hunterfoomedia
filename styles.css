@@ -73,7 +73,12 @@ footer .legal{font-size:12px;color:var(--muted);padding:0 0 22px;margin:0}footer
 /* grouped footer navigation (2026-11-13) */
 .footer-nav{align-items:flex-start;gap:14px 40px}.fn-g{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;max-width:640px}
 .fn-g strong{flex:0 0 100%;color:var(--orange);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
-@media(max-width:760px){.footer-nav{flex-direction:column}}
+.footer-social{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px;padding:2px 0 18px}
+.footer-social strong{flex:0 0 100%;color:var(--orange);font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
+.footer-social a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:14px}
+.footer-social a:hover{color:var(--orange)}
+.footer-social svg{display:block;width:18px;height:18px;flex:none}
+@media(max-width:760px){.footer-nav{flex-direction:column}.footer-social{gap:2px 10px}.footer-social a{gap:6px}}
 
 /* Notes article figures (cover under title + inline images). 1200x630, same as og-image. */
 .note-figure{margin:22px 0 8px;max-width:900px}
