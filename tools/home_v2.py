@@ -39,7 +39,11 @@ X["en"] = dict(
          "ai-tools-keep-changing-your-bottleneck-does-not": "This week's AI updates, and why the work is still to make your website and Google Business Profile clear enough to be chosen.",
          "keeping-your-business-in-step-with-ai": "How a business can keep pace with AI: start with trust and a website, then a funnel from social media to WhatsApp.",
          "meta-hiring-ads-singapore-sme": "What to get right before running Meta hiring ads in Singapore: the rules, fair wording, and WhatsApp follow-up."},
- cnote="Malaysian number +60196273143. English, Chinese or BM.")
+ cnote="Malaysian number +60196273143. English, Chinese or BM.",
+ stage_k="FOUR STAGES", stage_h="Which stage is your company at?",
+ stage_p1="The same Malaysian company handles 100 customer enquiries a day at four stages, from no AI (12 hours) to a digital employee plus an AI system with an FDE (1 hour).",
+ stage_label="Video, 1 minute 36 seconds, English voiceover. The same Malaysian company handles 100 customer enquiries a day at four stages, from no AI to a digital employee plus an AI system with a Forward Deployed Engineer.",
+ stage_jump="See the four stages →", vid="en")
 X["zh"] = dict(
  see="看我们的服务", demo="试用 AI 演示", sve="我们做什么", svh="五项服务",
  lines=["每月一次顾问会议，告诉你哪里适合用 AI、先做什么、怎么做。",
@@ -58,7 +62,11 @@ X["zh"] = dict(
          "ai-tools-keep-changing-your-bottleneck-does-not": "本周 AI 更新，以及为什么该先做的事没变：把网站和 Google Business Profile 写清楚。",
          "keeping-your-business-in-step-with-ai": "企业怎样跟上 AI：先建立信任、从网站开始，再做从社交媒体到 WhatsApp 的销售漏斗。",
          "meta-hiring-ads-singapore-sme": "在新加坡投 Meta 招聘广告前要先做对的事：规则、公平的写法，以及用 WhatsApp 跟进。"},
- cnote="马来西亚号码 +60196273143。中文、英文或马来文都可以。")
+ cnote="马来西亚号码 +60196273143。中文、英文或马来文都可以。",
+ stage_k="四个阶段", stage_h="你的公司在哪个阶段？",
+ stage_p1="同一家马来西亚公司，一天 100 个客户询问，四个阶段：从没有 AI（12 小时），到数字员工加 AI 系统、再加驻场工程师（1 小时）。",
+ stage_label="短片，1 分 36 秒，普通话旁白，简体中文字幕。同一家公司一天 100 个客户询问，四个阶段，从没有 AI 到数字员工加 AI 系统，并有驻场 AI 工程师。",
+ stage_jump="看四个阶段 →", vid="zh")
 X["ms"] = dict(
  see="Lihat perkhidmatan kami", demo="Cuba Demo AI", sve="APA KAMI BUAT", svh="Lima perkhidmatan",
  lines=["Mesyuarat perunding sebulan sekali: di mana AI sesuai, apa dibuat dahulu dan bagaimana.",
@@ -77,7 +85,24 @@ X["ms"] = dict(
          "ai-tools-keep-changing-your-bottleneck-does-not": "Kemas kini AI minggu ini, dan kenapa kerja yang perlu dibuat masih sama: pastikan laman web dan Google Business Profile cukup jelas untuk dipilih.",
          "keeping-your-business-in-step-with-ai": "Cara perniagaan kekal seiring dengan AI: mula dengan kepercayaan dan laman web, kemudian corong dari media sosial ke WhatsApp.",
          "meta-hiring-ads-singapore-sme": "Apa yang perlu dibetulkan sebelum iklan pengambilan pekerja Meta di Singapura: peraturan, ayat yang adil, dan susulan WhatsApp."},
- cnote="Nombor Malaysia +60196273143. Bahasa Inggeris, Cina atau BM.")
+ cnote="Nombor Malaysia +60196273143. Bahasa Inggeris, Cina atau BM.",
+ stage_k="EMPAT PERINGKAT", stage_h="Di peringkat mana syarikat anda?",
+ stage_p1="Syarikat Malaysia yang sama mengendalikan 100 pertanyaan pelanggan sehari pada empat peringkat, daripada tanpa AI (12 jam) hingga pekerja digital bersama sistem AI dengan FDE (1 jam).",
+ stage_label="Video, 1 minit 36 saat, suara bahasa Inggeris. Syarikat Malaysia yang sama mengendalikan 100 pertanyaan pelanggan sehari pada empat peringkat, daripada tanpa AI hingga pekerja digital bersama sistem AI dengan Forward Deployed Engineer.",
+ stage_jump="Lihat empat peringkat →", vid="en")
+
+def _stage(k):
+    x = X[k]
+    lang = x["vid"]
+    label = html.escape(x["stage_label"], quote=True)
+    # preload=none: the mp4 is not fetched until the visitor presses play. No autoplay (voiceover).
+    return ('<section class="paper hm-sec" id="stages" aria-labelledby="hm-stages-h"><div class="wrap section hm-stages">'
+            '<figure class="hm-stages-media"><video class="hm-stages-video" controls playsinline preload="none" '
+            'poster="/assets/video/hfm-ai-stages-%s.jpg" width="1080" height="1920" aria-label="%s" title="%s" '
+            'src="/assets/video/hfm-ai-stages-%s.mp4"></video></figure>'
+            '<div class="hm-stages-copy"><p class="pd-kicker">%s</p><h2 class="hm-h2" id="hm-stages-h">%s</h2>'
+            '<p class="hm-p">%s</p></div></div></section>\n'
+            % (lang, label, label, lang, x["stage_k"], x["stage_h"], x["stage_p1"]))
 
 def _main(k):
     h = H[k]; x = X[k]; s = SP[k]
@@ -87,15 +112,16 @@ def _main(k):
              '<p class="hm-parts"><span class="hm-part"><b>%s</b> %s</span><span class="hm-part"><b>%s</b> %s</span></p>'
              '<p class="hm-pos">%s</p><p class="hm-fde">%s</p>'
              '<div class="hm-ctas"><a class="button" href="%s" target="_blank" rel="noopener noreferrer">%s <span aria-hidden="true">↗</span></a>'
-             '<a class="button ghost" href="/services/">%s <span aria-hidden="true">→</span></a></div>'
-             '<figure class="hm-3d"><picture><source type="image/webp" srcset="/assets/hfm-ai-company-3d.webp">'
-             '<img src="/assets/hfm-ai-company-3d.jpg" width="1280" height="720" alt="%s" decoding="async" fetchpriority="high"></picture></figure></section>\n'
+             '<a class="button ghost" href="/services/">%s <span aria-hidden="true">→</span></a></div></section>\n'
              % (h["eyebrow"], h["h1"], h["part_out_k"], h["part_out"], h["part_in_k"], h["part_in"],
-                h["pos"], h["fde_in"], wa, h["cta_wa"], x["see"], html.escape(h["img_alt"], quote=True)))
+                h["pos"], h["fde_in"], wa, h["cta_wa"], x["see"]))
+    o.append(_stage(k))
     short = lambda n: re.split(r"\s*[｜|]\s*", n, maxsplit=1)[0]
     qlink = '<a href="%s" target="_blank" rel="noopener noreferrer">%s <span aria-hidden="true">↗</span></a>' % (wa, x["tags"][0])
-    cards = "".join('<li><a href="/services/#%s"><span class="hm-n">%d</span><h3>%s</h3><p>%s</p></a><p class="hm-price">%s</p></li>' % (sid, i + 1, short(name), x["lines"][i], qlink)
-                    for i, (sid, name, d_, p_, l_) in enumerate(s["services"]))
+    def one_card(i, sid, name):
+        jump = '<p class="hm-stage-jump"><a class="hm-link" href="#stages">%s</a></p>' % x["stage_jump"] if sid == "custom-ai" else ""
+        return '<li><a href="/services/#%s"><span class="hm-n">%d</span><h3>%s</h3><p>%s</p></a><p class="hm-price">%s</p>%s</li>' % (sid, i + 1, short(name), x["lines"][i], qlink, jump)
+    cards = "".join(one_card(i, sid, name) for i, (sid, name, d_, p_, l_) in enumerate(s["services"]))
     o.append('<section class="paper hm-sec" id="services"><div class="wrap section"><p class="pd-kicker">%s</p><h2 class="hm-h2">%s</h2>'
              '<ol class="hm-cards hm-cards-light hm-cards-5 hm-svc">%s</ol>'
              '<p class="hm-demo"><a class="button" href="/demo/">%s <span aria-hidden="true">→</span></a></p></div></section>\n' % (x["sve"], x["svh"], cards, x["demo"]))
@@ -118,12 +144,20 @@ def _main(k):
 
 
 def _ld(k):
-    h = H[k]; u = D + "/"
+    h = H[k]; x = X[k]; u = D + "/"
+    vid = x["vid"]
     return {"@context": "https://schema.org", "@graph": [
         {"@type": "WebSite", "@id": D + "/#website", "url": u, "name": "Hunter Foo Media", "publisher": {"@id": D + "/#organization"}},
         {"@type": "WebPage", "@id": u + "#webpage", "url": u, "name": h["title"], "description": h["desc"], "about": {"@id": D + "/#organization"}, "isPartOf": {"@id": D + "/#website"}},
         {"@type": "Person", "@id": D + "/#founder", "name": "Hunter Foo", "jobTitle": "Founder", "image": D + "/assets/hunter-foo-portrait.jpeg",
          "sameAs": ["https://www.linkedin.com/in/hunterfoo3143/"], "worksFor": {"@id": D + "/#organization"}},
+        {"@type": "VideoObject", "@id": u + "#stages-video", "name": x["stage_h"],
+         "description": x["stage_p1"],
+         "thumbnailUrl": D + "/assets/video/hfm-ai-stages-%s.jpg" % vid,
+         "contentUrl": D + "/assets/video/hfm-ai-stages-%s.mp4" % vid,
+         "uploadDate": "2026-12-07", "duration": "PT1M36S",
+         "inLanguage": "zh-Hans" if vid == "zh" else "en",
+         "publisher": {"@id": D + "/#organization"}},
         {"@type": "FAQPage", "@id": u + "#faq", "url": u + "#faq", "isPartOf": {"@id": u + "#webpage"},
          "mainEntity": [{"@type": "Question", "name": _faq_plain(q), "acceptedAnswer": {"@type": "Answer", "text": _faq_plain(a)}} for q, a in HFAQ[k]["qa"]]}]}
 

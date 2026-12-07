@@ -155,5 +155,18 @@
 .hm-six-l{margin:22px 0 8px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange,#ff7b45);font-weight:700}
 @media(max-width:760px){.sv-sec .sv-block{grid-template-columns:36px 1fr;gap:12px}.sv-block h3{font-size:19px}}
 .hm-svc .hm-price{margin-top:10px;font-size:13.5px;font-weight:700;color:#c2552a}
+.hm-stage-jump{margin:8px 0 0;font-size:13.5px;line-height:1.45}
 .hm-demo{margin:28px 0 0}
+/* Homepage stages video: vertical player, text beside it from 761px up */
+#stages{scroll-margin-top:120px}
+.hm-stages{display:grid;grid-template-columns:minmax(200px,420px) minmax(0,1fr);gap:28px 56px;align-items:center}
+.hm-stages-media{margin:0;width:100%;max-width:420px;line-height:0}
+.hm-stages-video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:16px;background:#132d25;border:1px solid #dfe4dc;object-fit:cover}
+.hm-stages-video:focus-visible{outline:3px solid var(--orange);outline-offset:4px}
+.hm-stages-copy .hm-h2{max-width:16em}
+.hm-stages-copy .hm-p:last-child{margin-bottom:0}
+@media(max-width:760px){
+ .hm-stages{grid-template-columns:1fr;gap:22px}
+ .hm-stages-media{max-width:420px;margin-inline:auto}
+}
 @media (max-width:600px){.hm-demo .button{width:100%}}
