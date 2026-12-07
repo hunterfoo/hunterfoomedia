@@ -112,11 +112,9 @@ def _main(k):
              '<p class="hm-parts"><span class="hm-part"><b>%s</b> %s</span><span class="hm-part"><b>%s</b> %s</span></p>'
              '<p class="hm-pos">%s</p><p class="hm-fde">%s</p>'
              '<div class="hm-ctas"><a class="button" href="%s" target="_blank" rel="noopener noreferrer">%s <span aria-hidden="true">↗</span></a>'
-             '<a class="button ghost" href="/services/">%s <span aria-hidden="true">→</span></a></div>'
-             '<figure class="hm-3d"><picture><source type="image/webp" srcset="/assets/hfm-ai-company-3d.webp">'
-             '<img src="/assets/hfm-ai-company-3d.jpg" width="1280" height="720" alt="%s" decoding="async" fetchpriority="high"></picture></figure></section>\n'
+             '<a class="button ghost" href="/services/">%s <span aria-hidden="true">→</span></a></div></section>\n'
              % (h["eyebrow"], h["h1"], h["part_out_k"], h["part_out"], h["part_in_k"], h["part_in"],
-                h["pos"], h["fde_in"], wa, h["cta_wa"], x["see"], html.escape(h["img_alt"], quote=True)))
+                h["pos"], h["fde_in"], wa, h["cta_wa"], x["see"]))
     o.append(_stage(k))
     short = lambda n: re.split(r"\s*[｜|]\s*", n, maxsplit=1)[0]
     qlink = '<a href="%s" target="_blank" rel="noopener noreferrer">%s <span aria-hidden="true">↗</span></a>' % (wa, x["tags"][0])
