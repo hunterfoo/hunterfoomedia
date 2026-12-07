@@ -117,7 +117,8 @@ def fix_jsonld(s, lang, path):
         g = data.get("@graph", [data])
         g = [n for n in g if n.get("@id") != ORG["@id"] and n.get("@type") not in ("Organization", ORG["@type"])]
         for n in g:
-            if "inLanguage" in n: n["inLanguage"] = hl
+            # VideoObject.inLanguage is the soundtrack (BM uses the English cut), not the page language.
+            if "inLanguage" in n and n.get("@type") != "VideoObject": n["inLanguage"] = hl
             if n.get("@type") in ("WebPage", "FAQPage", "AboutPage"): n["inLanguage"] = hl
             if n.get("@type") == "WebSite": n["url"] = D + "/"; n["inLanguage"] = ["en", "zh-Hans", "ms"]
             if n.get("@type") == "Person": n["url"] = D + p + "/about/"
