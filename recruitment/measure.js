@@ -6,7 +6,12 @@
       navigator.globalPrivacyControl || navigator.doNotTrack === '1' ||
       /bot\b|crawler|spider|prerender|preview|headless/i.test(navigator.userAgent)) return;
   const video = document.querySelector('#player video');
-  const key = 'hfm.recruitment.counts.v1';
+  // Keep attribution local to this tab. No raw query string or contact ID is sent.
+  const tags = new URLSearchParams(location.search).getAll('utm_campaign');
+  const tag = tags.length === 1 && ['agency01','agency02'].includes(tags[0]) ? tags[0] : '';
+  const key = 'hfm.recruitment.counts.v1' + (tag ? '.' + tag : '');
+  const headers = {'X-HFM-Stats':'1'};
+  if (tag) headers['X-HFM-Campaign'] = tag;
   const ttl = 30*60*1000;
   let state;
   try { state = JSON.parse(sessionStorage.getItem(key)); } catch {}
@@ -23,7 +28,7 @@
       state[name] = true;
       try {
         fetch('/recruitment/metrics', {
-          method:'POST', headers:{'X-HFM-Stats':'1'}, body:name,
+          method:'POST', headers, body:name,
           credentials:'omit', referrerPolicy:'no-referrer', mode:'same-origin',
           cache:'no-store', keepalive:true, redirect:'error'
         }).catch(()=>{});

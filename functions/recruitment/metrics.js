@@ -6,6 +6,12 @@ const fields = new Map([
 const digest = 'd48531b6dd7cb40acddda4f0061a113eb9a79a167069791522a0ce2a1b8829ce';
 const headers = {'Cache-Control':'private, no-store','X-Robots-Tag':'noindex'};
 const empty = status => new Response(null, {status, headers});
+const createCampaigns = `CREATE TABLE IF NOT EXISTS recruitment_campaign_daily (
+  sg_day TEXT NOT NULL, campaign TEXT NOT NULL CHECK(campaign IN ('agency01','agency02')),
+  visits INTEGER NOT NULL DEFAULT 0, plays INTEGER NOT NULL DEFAULT 0,
+  completions INTEGER NOT NULL DEFAULT 0, booking_clicks INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY(sg_day,campaign))`;
+const columns = 'sg_day,visits,plays,completions,booking_clicks';
 
 async function authorized(request) {
   const auth = request.headers.get('Authorization');
@@ -22,8 +28,13 @@ export async function onRequest({request,env}) {
     if (!live || !(await authorized(request))) return empty(404);
     if (!db) return empty(503);
     try {
-      const {results} = await db.prepare("SELECT sg_day,visits,plays,completions,booking_clicks FROM recruitment_daily WHERE sg_day GLOB '????-??-??' ORDER BY sg_day DESC").all();
-      return Response.json({days:results},{headers});
+      const qa = request.headers.get('X-HFM-QA') === '1';
+      const where = qa ? "sg_day='test'" : "sg_day GLOB '????-??-??'";
+      const [daily,byCampaign] = await db.batch([
+        db.prepare('SELECT '+columns+' FROM recruitment_daily WHERE '+where+' ORDER BY sg_day DESC'),
+        db.prepare('SELECT '+columns+',campaign FROM recruitment_campaign_daily WHERE '+where+' ORDER BY sg_day DESC,campaign')
+      ]);
+      return Response.json({days:daily.results,campaigns:byCampaign.results},{headers});
     } catch { return empty(503); }
   }
   if (request.method !== 'POST') return empty(405);
@@ -34,6 +45,8 @@ export async function onRequest({request,env}) {
   if (size < 4 || size > 6 || !Number.isInteger(size)) return empty(400);
   const field = fields.get(await request.text());
   if (!field) return empty(400);
+  const campaign = request.headers.get('X-HFM-Campaign');
+  if (campaign !== null && campaign !== 'agency01' && campaign !== 'agency02') return empty(400);
   if (!live) return empty(204); // Preview does not access the production database.
   if (!db) return empty(503);
   // Signed-in operator smoke checks are kept entirely outside the day series.
@@ -41,7 +54,13 @@ export async function onRequest({request,env}) {
   if (qa && !(await authorized(request))) return empty(403);
   const day = qa ? 'test' : new Date(Date.now()+28800000).toISOString().slice(0,10);
   try {
-    await db.prepare('INSERT INTO recruitment_daily(sg_day,'+field+') VALUES (?,1) ON CONFLICT(sg_day) DO UPDATE SET '+field+'='+field+'+1').bind(day).run();
+    const total = db.prepare('INSERT INTO recruitment_daily(sg_day,'+field+') VALUES (?,1) ON CONFLICT(sg_day) DO UPDATE SET '+field+'='+field+'+1').bind(day);
+    if (campaign) {
+      if (qa) await db.prepare(createCampaigns).run();
+      const detail = db.prepare('INSERT INTO recruitment_campaign_daily(sg_day,campaign,'+field+') VALUES (?,?,1) ON CONFLICT(sg_day,campaign) DO UPDATE SET '+field+'='+field+'+1').bind(day,campaign);
+      // D1 commits the daily and campaign counters in one transaction.
+      await db.batch([total,detail]);
+    } else await total.run();
     return empty(204);
   } catch { return empty(503); }
 }
