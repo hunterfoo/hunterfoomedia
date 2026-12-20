@@ -17,6 +17,19 @@
 - [AI demo](https://www.hunterfoomedia.com/demo/) ([中文](https://www.hunterfoomedia.com/zh/demo/) · [BM](https://www.hunterfoomedia.com/ms/demo/)): click-to-try demo of the six digital employees with made-up sample data; nothing is sent or published
 - [About](https://www.hunterfoomedia.com/about/): who we are, the full company definition, founder, business details
 
+## AI services and projects
+
+- [AI agency in Kuala Lumpur](https://www.hunterfoomedia.com/ai-agency-kuala-lumpur/)
+- [AI agency for Singapore SMEs](https://www.hunterfoomedia.com/ai-agency-singapore/)
+- [AI automation for Malaysian SMEs](https://www.hunterfoomedia.com/ai-automation-malaysia/)
+- [AI consulting in Malaysia](https://www.hunterfoomedia.com/ai-consulting-malaysia/)
+- [WhatsApp AI automation for SMEs](https://www.hunterfoomedia.com/whatsapp-ai-automation/)
+- [Custom AI development in Malaysia](https://www.hunterfoomedia.com/custom-ai-development/)
+- [AI for recruitment agencies](https://www.hunterfoomedia.com/ai-for-recruitment/)
+- [AI for clinic appointment enquiries](https://www.hunterfoomedia.com/ai-for-clinics/)
+- [AI for restaurant shift planning](https://www.hunterfoomedia.com/ai-for-restaurants/)
+- [AI and automation case studies](https://www.hunterfoomedia.com/case-studies/)
+
 ## Notes
 
 - [Notes index](https://www.hunterfoomedia.com/notes/) · [笔记](https://www.hunterfoomedia.com/zh/notes/) · [Catatan](https://www.hunterfoomedia.com/ms/notes/)

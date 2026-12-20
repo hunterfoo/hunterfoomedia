@@ -3,6 +3,7 @@
 import urllib.parse, html, re
 from home_pages import H, HFAQ, _home_faq, _faq_plain
 from services_page import P as SP
+from solutions import PAGES
 from articles_pages import ARTICLES, DATE_FMT
 
 WA = "https://wa.me/60196273143"
@@ -10,15 +11,27 @@ D = "https://www.hunterfoomedia.com"
 
 META = {
  "en": ("AI Agency in Malaysia | AI Automation | Hunter Foo Media",
-        "AI automation for businesses in Malaysia and Singapore. We ease your company's anxiety about AI and help you keep pace with AI. WhatsApp +60196273143."),
+        "Kuala Lumpur AI agency helping SMEs in Malaysia and Singapore manage WhatsApp enquiries, automate routine work and build custom AI systems."),
  "zh": ("马来西亚企业 AI 自动化｜AI Agency｜Hunter Foo Media",
-        "为马来西亚与新加坡企业提供 AI 自动化。解决企业对 AI 的焦虑，帮你跟上 AI 的脚步。顾问建议，落地可选。欢迎 WhatsApp 询价 +60196273143。"),
+        "Hunter Foo Media 位于吉隆坡，为马来西亚和新加坡中小企业提供 AI 顾问、WhatsApp 客户跟进、流程自动化与定制 AI 系统。"),
  "ms": ("Automasi AI & Agensi AI di Malaysia | Hunter Foo Media",
-        "Automasi AI untuk perniagaan di Malaysia dan Singapura. Kami meredakan keresahan syarikat anda terhadap AI, dan membantu anda mengikuti rentak AI."),
+        "Agensi AI di Kuala Lumpur yang membantu PKS Malaysia dan Singapura mengurus pertanyaan WhatsApp, mengautomasikan tugas rutin dan membina sistem AI."),
 }
 for _k, (_t, _d) in META.items():
-    assert H[_k]["pos"] in _d  # core line verbatim
     H[_k]["title"], H[_k]["desc"] = _t, _d
+
+H["en"].update(
+    h1='AI agency in Malaysia <span class="orange">for SMEs</span>',
+    pos="We help your team reply to WhatsApp enquiries, automate routine work and build custom AI systems.",
+    fde_in="Based in Kuala Lumpur, we work alongside your team as a Forward Deployed Engineer (FDE).")
+H["zh"].update(
+    h1='马来西亚中小企业的<span class="orange">AI 顾问团队</span>',
+    pos="我们帮你跟进 WhatsApp 咨询、自动处理重复工作，按业务需要定制 AI 系统。",
+    fde_in="团队位于吉隆坡，以驻场 AI 工程师（FDE）的方式和你的员工一起做。")
+H["ms"].update(
+    h1='Agensi AI di Malaysia <span class="orange">untuk PKS</span>',
+    pos="Kami membantu pasukan anda membalas pertanyaan WhatsApp, mengautomasikan kerja rutin dan membina sistem AI.",
+    fde_in="Berpangkalan di Kuala Lumpur, kami bekerja bersama pasukan anda sebagai Forward Deployed Engineer (FDE).")
 
 X = {}
 X["en"] = dict(
@@ -120,7 +133,9 @@ def _main(k):
     qlink = '<a href="%s" target="_blank" rel="noopener noreferrer">%s <span aria-hidden="true">↗</span></a>' % (wa, x["tags"][0])
     def one_card(i, sid, name):
         jump = '<p class="hm-stage-jump"><a class="hm-link" href="#stages">%s</a></p>' % x["stage_jump"] if sid == "custom-ai" else ""
-        return '<li><a href="/services/#%s"><span class="hm-n">%d</span><h3>%s</h3><p>%s</p></a><p class="hm-price">%s</p>%s</li>' % (sid, i + 1, short(name), x["lines"][i], qlink, jump)
+        target = {"ai-consultant": PAGES["consult"]["path"], "website-building": "/website-design/",
+                  "custom-ai": PAGES["custom"]["path"]}.get(sid, "/services/#" + sid)
+        return '<li><a href="%s"><span class="hm-n">%d</span><h3>%s</h3><p>%s</p></a><p class="hm-price">%s</p>%s</li>' % (target, i + 1, short(name), x["lines"][i], qlink, jump)
     cards = "".join(one_card(i, sid, name) for i, (sid, name, d_, p_, l_) in enumerate(s["services"]))
     o.append('<section class="paper hm-sec" id="services"><div class="wrap section"><p class="pd-kicker">%s</p><h2 class="hm-h2">%s</h2>'
              '<ol class="hm-cards hm-cards-light hm-cards-5 hm-svc">%s</ol>'

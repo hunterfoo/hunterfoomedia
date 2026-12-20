@@ -9,6 +9,7 @@ from products_pages import PRODUCTS
 from website_page import WD
 from services_page import SV, P as SP
 from home_v2 import HOME2
+import solutions
 from demo_page import DM, FOOT_DEMO
 from articles_pages import ARTICLES, INDEX as ART_INDEX, index_main, article_main
 import datetime
@@ -16,7 +17,7 @@ D = "https://www.hunterfoomedia.com"
 SRC = "tools/src_zh"
 PAGES = []
 ART_PATHS = ["/notes/"] + ["/notes/%s/" % a["slug"] for a in ARTICLES]
-ALL = ["/", "/services/", "/website-design/", "/about/", "/demo/"] + ART_PATHS
+ALL = ["/", "/services/", "/website-design/", "/about/", "/demo/"] + ART_PATHS + [item["path"] for item in solutions.PAGES.values()]
 LANGS = {"en": ("", "en", "en_MY", "EN"), "zh": ("/zh", "zh-Hans", "zh_MY", "中文"), "ms": ("/ms", "ms", "ms_MY", "BM")}
 IDX = {"en": 0, "ms": 1}
 C = r'[\u3000-\u9fff\uff00-\uffef]'
@@ -335,6 +336,13 @@ for lang in LANGS:
     hl = LANGS[lang][1]; p = LANGS[lang][0]
     ai = ART_INDEX[lang]; iu = D + "/notes/"
     crumbs = lambda items: {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(items)]}
+    # Reuse the existing shell, site styles and language routing for service guides.
+    for key, guide in solutions.PAGES.items():
+        path = guide["path"]
+        title, desc, main, ld = solutions.render(key, lang, D, crumbs)
+        shell = art_shell(title, desc, path).replace(' aria-current="page"', '')
+        shell = shell.replace('</head>', '<link rel="stylesheet" href="/assets/products.css">\n<link rel="stylesheet" href="/assets/home.css">\n</head>')
+        write(lang, path, build(put(shell, ld, main), path, lang))
     PUB = {"@type": "Organization", "name": "HF Media Solution", "legalName": "HF Media Solution", "alternateName": "Hunter Foo Media",
            "identifier": {"@type": "PropertyValue", "propertyID": "Malaysia business registration (SSM)", "value": "IP0633909-U"},
            "url": D + "/", "logo": {"@type": "ImageObject", "url": D + "/assets/hfm-logo-512.png"}}

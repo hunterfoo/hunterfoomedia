@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.hunterfoomedia.com/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/"/>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://www.hunterfoomedia.com/zh/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/"/>
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://www.hunterfoomedia.com/ms/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/"/>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://www.hunterfoomedia.com/services/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/services/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/services/"/>
     <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/services/"/>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://www.hunterfoomedia.com/zh/services/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/services/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/services/"/>
     <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/services/"/>
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://www.hunterfoomedia.com/ms/services/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/services/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/services/"/>
     <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/services/"/>
@@ -287,5 +287,245 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/notes/meta-hiring-ads-singapore-sme/"/>
     <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/notes/meta-hiring-ads-singapore-sme/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/notes/meta-hiring-ads-singapore-sme/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/ai-agency-kuala-lumpur/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/ai-agency-kuala-lumpur/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/ai-agency-kuala-lumpur/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/ai-agency-kuala-lumpur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/ai-agency-kuala-lumpur/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/zh/ai-agency-kuala-lumpur/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/ai-agency-kuala-lumpur/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/ai-agency-kuala-lumpur/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/ai-agency-kuala-lumpur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/ai-agency-kuala-lumpur/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/ms/ai-agency-kuala-lumpur/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/ai-agency-kuala-lumpur/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/ai-agency-kuala-lumpur/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/ai-agency-kuala-lumpur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/ai-agency-kuala-lumpur/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/ai-agency-singapore/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/ai-agency-singapore/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/ai-agency-singapore/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/ai-agency-singapore/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/ai-agency-singapore/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/zh/ai-agency-singapore/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/ai-agency-singapore/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/ai-agency-singapore/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/ai-agency-singapore/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/ai-agency-singapore/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/ms/ai-agency-singapore/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/ai-agency-singapore/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/ai-agency-singapore/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/ai-agency-singapore/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/ai-agency-singapore/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/ai-automation-malaysia/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/ai-automation-malaysia/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/ai-automation-malaysia/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/ai-automation-malaysia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/ai-automation-malaysia/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/zh/ai-automation-malaysia/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/ai-automation-malaysia/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/ai-automation-malaysia/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/ai-automation-malaysia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/ai-automation-malaysia/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/ms/ai-automation-malaysia/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/ai-automation-malaysia/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/ai-automation-malaysia/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/ai-automation-malaysia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/ai-automation-malaysia/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/ai-consulting-malaysia/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/ai-consulting-malaysia/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/ai-consulting-malaysia/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/ai-consulting-malaysia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/ai-consulting-malaysia/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/zh/ai-consulting-malaysia/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/ai-consulting-malaysia/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/ai-consulting-malaysia/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/ai-consulting-malaysia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/ai-consulting-malaysia/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/ms/ai-consulting-malaysia/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/ai-consulting-malaysia/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/ai-consulting-malaysia/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/ai-consulting-malaysia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/ai-consulting-malaysia/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/whatsapp-ai-automation/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/whatsapp-ai-automation/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/whatsapp-ai-automation/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/whatsapp-ai-automation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/whatsapp-ai-automation/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/zh/whatsapp-ai-automation/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/whatsapp-ai-automation/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/whatsapp-ai-automation/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/whatsapp-ai-automation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/whatsapp-ai-automation/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/ms/whatsapp-ai-automation/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/whatsapp-ai-automation/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/whatsapp-ai-automation/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/whatsapp-ai-automation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/whatsapp-ai-automation/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/custom-ai-development/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/custom-ai-development/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/custom-ai-development/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/custom-ai-development/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/custom-ai-development/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/zh/custom-ai-development/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/custom-ai-development/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/custom-ai-development/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/custom-ai-development/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/custom-ai-development/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/ms/custom-ai-development/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/custom-ai-development/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/custom-ai-development/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/custom-ai-development/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/custom-ai-development/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/ai-for-recruitment/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/ai-for-recruitment/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/ai-for-recruitment/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/ai-for-recruitment/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/ai-for-recruitment/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/zh/ai-for-recruitment/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/ai-for-recruitment/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/ai-for-recruitment/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/ai-for-recruitment/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/ai-for-recruitment/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/ms/ai-for-recruitment/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/ai-for-recruitment/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/ai-for-recruitment/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/ai-for-recruitment/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/ai-for-recruitment/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/ai-for-clinics/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/ai-for-clinics/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/ai-for-clinics/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/ai-for-clinics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/ai-for-clinics/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/zh/ai-for-clinics/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/ai-for-clinics/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/ai-for-clinics/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/ai-for-clinics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/ai-for-clinics/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/ms/ai-for-clinics/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/ai-for-clinics/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/ai-for-clinics/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/ai-for-clinics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/ai-for-clinics/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/ai-for-restaurants/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/ai-for-restaurants/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/ai-for-restaurants/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/ai-for-restaurants/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/ai-for-restaurants/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/zh/ai-for-restaurants/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/ai-for-restaurants/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/ai-for-restaurants/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/ai-for-restaurants/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/ai-for-restaurants/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/ms/ai-for-restaurants/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/ai-for-restaurants/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/ai-for-restaurants/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/ai-for-restaurants/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/ai-for-restaurants/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/case-studies/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/case-studies/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/case-studies/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/case-studies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/case-studies/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/zh/case-studies/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/case-studies/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/case-studies/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/case-studies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/case-studies/"/>
+  </url>
+  <url>
+    <loc>https://www.hunterfoomedia.com/ms/case-studies/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hunterfoomedia.com/case-studies/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.hunterfoomedia.com/zh/case-studies/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.hunterfoomedia.com/ms/case-studies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hunterfoomedia.com/case-studies/"/>
   </url>
 </urlset>

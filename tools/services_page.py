@@ -4,6 +4,7 @@
 # The company definition is NOT on this page (About only). FAQ answers stay generic.
 import urllib.parse, html, re
 from home_pages import RANKING_QA
+from solutions import links
 
 WA = "https://wa.me/60196273143"
 D = "https://www.hunterfoomedia.com"
@@ -28,9 +29,9 @@ ICONS = [
 
 P = {}
 P["en"] = dict(
- title="AI Agency in Malaysia | Our 5 Services | Hunter Foo Media",
+ title="AI Consulting, Websites and Automation Services | Hunter Foo Media",
  desc="Forward Deployed Engineer (FDE) for Malaysia and Singapore businesses: AI consulting, websites, maintenance, social media and custom AI. WhatsApp +60196273143.",
- eyebrow="SERVICES · KUALA LUMPUR", h1='AI Agency in <span class="orange">Malaysia</span>',
+ eyebrow="SERVICES · KUALA LUMPUR", h1='AI and digital <span class="orange">services</span>',
  lede="Five services, from AI consulting to building a system made for your company.",
  lede2="We deliver them by working inside your company as a Forward Deployed Engineer (FDE).",
  cta="WhatsApp +60 19-627 3143", wamsg="Hi Hunter, I read your services page. My business: __\nI'd like to talk about service no.: __",
@@ -77,9 +78,9 @@ P["en"] = dict(
  crumb="Home", crumbp="Services", svcname="AI agency services for businesses in Malaysia and Singapore",
 )
 P["zh"] = dict(
- title="马来西亚 AI Agency｜我们的五项服务｜Hunter Foo Media",
+ title="AI 顾问、网站与自动化服务｜Hunter Foo Media",
  desc="驻场 AI 工程师（FDE）服务新马企业：AI 顾问、制作网站、网站维护、社交媒体管理和定制 AI 系统。欢迎 WhatsApp 询价 +60196273143。",
- eyebrow="服务 · 吉隆坡", h1='马来西亚 <span class="orange">AI Agency</span>',
+ eyebrow="服务 · 吉隆坡", h1='AI 与<span class="orange">数字化服务</span>',
  lede="五项服务：从 AI 顾问陪跑，到做一个为你公司量身定做的系统。",
  lede2="我们以驻场 AI 工程师（Forward Deployed Engineer，FDE）的方式进到企业里，再按需要选用下面这些服务。",
  cta="WhatsApp +60 19-627 3143", wamsg="你好 Hunter，我看了你们的服务页。我做的是：＿＿\n想聊的服务编号：＿＿",
@@ -126,9 +127,9 @@ P["zh"] = dict(
  crumb="首页", crumbp="服务", svcname="面向马来西亚与新加坡企业的 AI agency 服务",
 )
 P["ms"] = dict(
- title="Agensi AI di Malaysia (AI Agency) | 5 Perkhidmatan Kami | Hunter Foo Media",
+ title="Perundingan AI, Laman Web dan Automasi | Hunter Foo Media",
  desc="FDE (Forward Deployed Engineer) untuk perniagaan Malaysia dan Singapura: perundingan AI, laman web, penyelenggaraan, media sosial dan sistem AI tersuai.",
- eyebrow="PERKHIDMATAN · KUALA LUMPUR", h1='Agensi AI <span class="orange">(AI Agency)</span> di Malaysia',
+ eyebrow="PERKHIDMATAN · KUALA LUMPUR", h1='Perkhidmatan <span class="orange">AI dan digital</span>',
  lede="Lima perkhidmatan, daripada perundingan AI hingga membina sistem yang dibuat khas untuk syarikat anda.",
  lede2="Kami menyampaikannya dengan bekerja di dalam syarikat anda sebagai jurutera AI yang ditempatkan di tapak (Forward Deployed Engineer, FDE).",
  cta="WhatsApp +60 19-627 3143", wamsg="Hai Hunter, saya baca halaman perkhidmatan anda. Perniagaan saya: __\nNombor perkhidmatan yang saya nak bincang: __",
@@ -191,8 +192,11 @@ def _main(k):
              '<div class="hm-ctas"><a class="button" href="%s" target="_blank" rel="noopener noreferrer">%s <span aria-hidden="true">↗</span></a></div></section>\n'
              % (h["eyebrow"], h["h1"], h["lede"], h["lede2"], wa, h["cta"]))
     blocks = []
+    guides = {"ai-consultant": ("consult", "kl", "sg"), "custom-ai": ("custom", "automation", "wa")}
     for i, (sid, name, desc, price, link) in enumerate(h["services"]):
         more = '<p class="sv-more"><a class="hm-link" href="%s">%s</a></p>' % (link, h["more_web"]) if link else ""
+        if sid in guides:
+            more = '<p class="sv-more">%s</p>' % links(k, guides[sid])
         copy = desc if desc.lstrip().startswith("<") else "<p>%s</p>" % desc
         qlink = '<a class="hm-link" href="%s" target="_blank" rel="noopener noreferrer">%s <span aria-hidden="true">↗</span></a>' % (wa, QUOTE[k])
         blocks.append('<article class="sv-block" id="%s"><span class="hm-n">%d</span><div class="sv-body"><h3>%s</h3>%s<p class="sv-price">%s</p>%s</div></article>'
@@ -206,8 +210,8 @@ def _main(k):
     o.append('<section class="paper pd-faq-wrap" id="faq" aria-labelledby="sv-faq-h"><div class="wrap section"><div class="pd-faq">'
              '<p class="pd-kicker">%s</p><h2 id="sv-faq-h">%s</h2>%s</div></div></section>\n'
              % (h["fqe"], h["fqh"], "".join('<details%s><summary>%s</summary><p>%s</p></details>' % (' open' if j == 0 else '', q, a) for j, (q, a) in enumerate(h["faq"]))))
-    o.append('<section class="wrap section hm-sec hm-dark" id="ai-can-do"><p class="eyebrow"><i></i>%s</p><h2 class="hm-h2">%s</h2>%s</section>\n'
-             % (h["aie"], h["aih"], six_cards(k)))
+    o.append('<section class="wrap section hm-sec hm-dark" id="ai-can-do"><p class="eyebrow"><i></i>%s</p><h2 class="hm-h2">%s</h2>%s<p class="hm-links">%s</p></section>\n'
+             % (h["aie"], h["aih"], six_cards(k), links(k, ("recruit", "clinic", "restaurant", "cases"))))
     o.append('<section class="wrap section contact" id="contact"><p class="eyebrow"><i></i>%s</p><div class="contact-row"><h2>%s</h2><div class="contact-actions">'
              '<a class="button whatsapp" data-wa="%s" href="%s" target="_blank" rel="noopener noreferrer">WhatsApp +60196273143 <span aria-hidden="true">↗</span></a>'
              '<!--email_off--><a class="email-link" href="mailto:hello@hunterfoomedia.com">hello@hunterfoomedia.com <span aria-hidden="true">↗</span></a><!--/email_off--><p>%s</p></div></div></section>\n'
