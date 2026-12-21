@@ -777,7 +777,134 @@ ART6 = {"slug": "decisions-a-malaysian-boss-already-makes", "date": "2026-12-07"
          "wa": "Hai Hunter, saya baca catatan anda tentang semakan yang boss di Malaysia boleh buat hari ini. Perniagaan kami: ____", "cta_note": "Nombor Malaysia +60196273143. Bahasa Inggeris atau Cina. Yuran melalui sebut harga bertulis."}}
 
 
+PQC = "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+GPQC = "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/"
+MSPQC = "https://news.microsoft.com/microsoft-responds/2026/12/18/microsoft-responds-to-ai-advances-with-an-accelerated-post-quantum-cryptography-timeline/"
+MYLIMIT = "https://www.maybank.com/en/news/2026/12/19/transaction-limit-digital-payments-security.page"
+BNMSEC = "https://www.bnm.gov.my/news/strengthening-the-resilience-of-our-systems/"
+
+ART7_ZH = """
+<p>12 月有两件安全相关的事：科技巨头联署催促迁移后量子密码，马来西亚银行给 DuitNow 等设了每笔 RM10,000 的临时上限。我想借这两件事，讲清楚个人自己搭的工作流，和企业级系统差在哪里。</p>
+
+<h2>两件事，没有已证实的关联</h2>
+<p>12 月 2 日，%s，支持尽快迁移到美国 NIST 的后量子密码标准。起因之一是 Anthropic 11 月 30 日公布的一项格密码理论研究。Anthropic 和评审专家都说明，这项结果对现在使用中的系统没有实际影响。12 月 18 日，%s把关键产品和服务迁移到混合后量子密码的目标，从 2029 年提前到 2027 年底；%s 的目标是 2029 年。</p>
+<p>另一件事在马来西亚。从 12 月 19 日起，%s 对 DuitNow Transfer、DuitNow QR 和共享 ATM 网络即时转账，设了临时每笔 RM10,000 上限，个人和企业客户都适用，直到另行通知。公开原因是国家安全委员会把全国网络威胁级别从「中等」调高到「戒备」，12 月 24 日生效。%s也发公告说明银行体系安全。</p>
+<p>目前没有任何官方来源把这两件事连在一起。两件事也都不代表现在的加密或密码已经被攻破。</p>
+
+<h2>个人搭的工作流，跑通那一天是好的</h2>
+<p>现在一个人订一个 AI 工具，就能用对话的方式搭出工作流，也就是常说的 vibe coding。下面是假设的例子，不是客户案例。</p>
+<p>一家马来西亚贸易公司，有人搭了一个流程：供应商发票一批准，当天就用 DuitNow 付款。12 月 18 日，一笔 RM15,000 的付款顺利转出。12 月 19 日起，同样一笔付款超过了上限。这时要有人发现，决定拆成几笔还是改走 Interbank GIRO，再通知供应商。搭流程的人如果已经去做别的事，这件事就没有人接。</p>
+<p>后量子迁移问的是同一个问题，只是规模更大。微软建议企业先弄清楚自己在哪里用到加密。搭工作流的人如果没有留下记录，公司手上可能就没有这份清单。</p>
+
+<h2>企业级系统，要先定好边界</h2>
+<p>我做驻场 AI 工程师（FDE），进企业做工作流时，会先把四件事定下来：</p>
+<ol>
+<li>权限：工作流只能用这项工作需要的账号和资料。</li>
+<li>审批：超过设定金额的付款，或对外发出的信息，要等指定的人确认。</li>
+<li>记录：工作流每一次改动都留下记录，看得出是谁改的。</li>
+<li>负责人：银行规则或供应商时间表一变，有人去改工作流，再测一次。</li>
+</ol>
+<p>前三件决定出问题时损失有多大。第四件决定规则变化时，系统能不能继续用。</p>
+
+<h2>规则会变，系统就要跟着改</h2>
+<p>银行的上限写明是临时的，之后可能调整或取消。微软和 Google 的迁移时间表，这个月也改了。企业系统面对的就是这种变化。</p>
+<p>个人订阅适合自己用、自己负责的事。一旦工作流碰到公司的钱、客户资料或对外承诺，就要有人知道它连着哪些账号，也要有人在规则变的时候去改。</p>
+<p>我们在 Hunter Foo Media 做的，是先看你的业务，再建议哪里适合用 AI；落地执行是可选的。我们要做的是：解决企业对 AI 的焦虑，帮你跟上 AI 的脚步。</p>
+<p>如果你的工作流碰到付款或客户资料，可以先看我们的<a href="/services/">服务介绍</a>，或直接 WhatsApp 我（+60 19-627 3143）。新加坡的企业如果情况接近，也可以找我聊。每一步都由你确认。我们不保证搜索排名，也不保证会被 AI 工具推荐。费用以书面报价为准。</p>
+
+<h2>核对说明</h2>
+<p>后量子联合声明的签署方，以 OpenAI 页面列出的 9 家为准；Google 12 月 3 日的文章列出 8 家，没有 Meta。RM10,000 上限是临时措施，直到另行通知，以银行和 PayNet 之后的公告为准。文中贸易公司的例子是假设，不是客户案例。</p>
+""" % (ext(PQC, "Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI 和 Oracle 发表联合声明"), ext(MSPQC, "微软"), ext(GPQC, "Google"), ext(MYLIMIT, "银行公会和 PayNet"), ext(BNMSEC, "国家银行"))
+
+ART7_EN = """
+<p>Two security stories came out in December. Big tech companies signed a statement urging a move to post-quantum cryptography, and Malaysian banks set a temporary RM10,000 per-transaction limit on DuitNow and related transfers. I want to use both to explain how a workflow someone builds alone differs from an enterprise system.</p>
+
+<h2>Two stories, no confirmed link</h2>
+<p>On 2 December, %s supporting a move to the US NIST post-quantum cryptography standards as soon as possible. One reason was a theoretical study of lattice-based cryptography that Anthropic published on 30 November. Anthropic and the experts who reviewed the study said the result has no practical effect on systems in use today. On 18 December, %s moved its target for switching critical products and services to hybrid post-quantum cryptography from 2029 to the end of 2027. %s set its target at 2029.</p>
+<p>The other story is in Malaysia. From 19 December, %s set a temporary RM10,000 per-transaction limit on DuitNow Transfer, DuitNow QR and instant transfers on the shared ATM network. It applies to retail and business customers until further notice. The stated reason is that the National Security Council raised the national cyber threat level from Moderate to Caution, effective 24 December. %s also issued a statement on the security of the banking system.</p>
+<p>No official source currently links the two stories. Neither story means that today's encryption or passwords have been broken.</p>
+
+<h2>A workflow you build yourself works on the day it runs</h2>
+<p>Today one person with an AI subscription can build a workflow by talking to the tool, which is often called vibe coding. The example below is hypothetical, not a client case.</p>
+<p>At a trading company in Malaysia, someone built a flow that pays each approved supplier invoice by DuitNow on the same day. On 18 December, a RM15,000 payment went through. From 19 December, the same payment is over the limit. Someone has to notice, decide whether to split the payment or switch to Interbank GIRO, and tell the supplier. If the person who built the flow has moved on to other work, nobody picks this up.</p>
+<p>The post-quantum migration asks the same question, at a larger scale. Microsoft advises organisations to start by finding out where they use cryptography. If the person who built a workflow left no records, the company may not have that list.</p>
+
+<h2>An enterprise system needs its boundaries set first</h2>
+<p>I work as a forward deployed engineer (FDE). When I go into a company to build workflows, I set four things first:</p>
+<ol>
+<li>Access. The workflow can use only the accounts and data this job needs.</li>
+<li>Approval. A payment above a set amount, or a message sent outside the company, waits for a named person to confirm it.</li>
+<li>A record. Every change to the workflow is logged, so you can see who changed it.</li>
+<li>An owner. When a bank rule or a vendor timeline changes, someone updates the workflow and tests it again.</li>
+</ol>
+<p>The first three decide how much a problem costs when it happens. The fourth decides whether the system keeps working after the rules change.</p>
+
+<h2>Rules change, so the system has to change with them</h2>
+<p>The bank limit is stated as temporary, and it may be adjusted or lifted later. Microsoft and Google also changed their migration timelines this month. This is the kind of change a business system faces.</p>
+<p>A personal subscription suits work you use yourself and are responsible for yourself. Once a workflow touches the company's money, customer data or promises to other parties, someone has to know which accounts it connects to, and someone has to update it when the rules change.</p>
+<p>At Hunter Foo Media, we look at your business first, then suggest where AI fits. Implementation is optional. Our job is to ease businesses' anxiety about AI and help you keep pace with AI.</p>
+<p>If your workflows touch payments or customer data, you can start with <a href="/services/">what we offer</a>, or WhatsApp me at +60 19-627 3143. If you are in Singapore and the situation is close, you can also talk to me. You approve each step. We do not promise search rankings or recommendations from AI tools. Fees are by written quote.</p>
+
+<h2>Source notes</h2>
+<p>The signatories of the post-quantum joint statement follow the 9 companies listed on OpenAI's page. Google's 3 December article lists 8, without Meta. The RM10,000 limit is a temporary measure until further notice, and later notices from the banks and PayNet take precedence. The trading company example is hypothetical, not a client case.</p>
+""" % (ext(PQC, "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle published a joint statement"), ext(MSPQC, "Microsoft"), ext(GPQC, "Google"), ext(MYLIMIT, "the banking associations and PayNet"), ext(BNMSEC, "Bank Negara Malaysia"))
+
+ART7_MS = """
+<p>Dua berita keselamatan keluar pada bulan Disember. Syarikat teknologi besar menandatangani kenyataan yang menggesa peralihan kepada kriptografi pascakuantum, dan bank di Malaysia menetapkan had sementara RM10,000 setiap transaksi untuk DuitNow dan pemindahan berkaitan. Saya mahu guna kedua-duanya untuk terangkan beza antara aliran kerja yang dibina sendiri dengan sistem perusahaan.</p>
+
+<h2>Dua berita, tiada kaitan yang disahkan</h2>
+<p>Pada 2 Disember, %s yang menyokong peralihan secepat mungkin kepada piawaian kriptografi pascakuantum NIST di Amerika Syarikat. Salah satu sebabnya ialah kajian teori tentang kriptografi berasaskan kekisi yang diterbitkan oleh Anthropic pada 30 November. Anthropic dan pakar yang menyemak kajian itu menyatakan bahawa hasil ini tiada kesan praktikal pada sistem yang digunakan hari ini. Pada 18 Disember, %s memajukan sasaran untuk memindahkan produk dan perkhidmatan kritikal kepada kriptografi pascakuantum hibrid, daripada 2029 kepada akhir 2027. Sasaran %s ialah 2029.</p>
+<p>Satu lagi berita berlaku di Malaysia. Mulai 19 Disember, %s menetapkan had sementara RM10,000 setiap transaksi untuk DuitNow Transfer, DuitNow QR dan pemindahan segera melalui rangkaian ATM kongsi. Had ini terpakai kepada pelanggan individu dan perniagaan sehingga dimaklumkan kelak. Sebab yang dinyatakan ialah Majlis Keselamatan Negara menaikkan tahap ancaman siber negara daripada Sederhana kepada Berjaga-jaga, berkuat kuasa 24 Disember. %s juga mengeluarkan kenyataan tentang keselamatan sistem perbankan.</p>
+<p>Setakat ini tiada sumber rasmi yang mengaitkan kedua-dua berita ini. Kedua-duanya juga tidak bermaksud penyulitan atau kata laluan hari ini sudah dipecahkan.</p>
+
+<h2>Aliran kerja yang dibina sendiri berfungsi pada hari ia berjalan</h2>
+<p>Sekarang seseorang yang melanggan satu alat AI boleh membina aliran kerja melalui perbualan dengan alat itu, cara yang sering dipanggil vibe coding. Contoh di bawah ialah andaian, bukan kes pelanggan.</p>
+<p>Di sebuah syarikat perdagangan di Malaysia, seseorang membina satu aliran yang membayar setiap invois pembekal yang diluluskan melalui DuitNow pada hari yang sama. Pada 18 Disember, bayaran RM15,000 berjaya dihantar. Mulai 19 Disember, bayaran yang sama melebihi had. Seseorang perlu menyedarinya, memutuskan sama ada mahu pecahkan bayaran itu atau tukar kepada Interbank GIRO, kemudian maklumkan pembekal. Jika orang yang membina aliran itu sudah beralih kepada kerja lain, tiada sesiapa yang mengambil alih perkara ini.</p>
+<p>Peralihan pascakuantum bertanya soalan yang sama, pada skala yang lebih besar. Microsoft menasihatkan organisasi supaya mula-mula mengetahui di mana mereka menggunakan kriptografi. Jika orang yang membina aliran kerja tidak meninggalkan rekod, syarikat mungkin tidak mempunyai senarai itu.</p>
+
+<h2>Sistem perusahaan perlu tetapkan sempadan dahulu</h2>
+<p>Saya bekerja sebagai jurutera AI yang ditempatkan dalam syarikat (FDE). Apabila saya masuk ke syarikat untuk membina aliran kerja, saya tetapkan empat perkara dahulu:</p>
+<ol>
+<li>Akses. Aliran kerja hanya boleh menggunakan akaun dan data yang diperlukan untuk kerja ini.</li>
+<li>Kelulusan. Bayaran melebihi jumlah yang ditetapkan, atau mesej yang dihantar keluar, menunggu pengesahan daripada orang yang dinamakan.</li>
+<li>Rekod. Setiap perubahan pada aliran kerja direkodkan, supaya nampak siapa yang mengubahnya.</li>
+<li>Penjaga. Apabila peraturan bank atau jadual masa pembekal berubah, ada orang yang mengemas kini aliran kerja dan mengujinya semula.</li>
+</ol>
+<p>Tiga perkara pertama menentukan betapa besar kerugian apabila berlaku masalah. Perkara keempat menentukan sama ada sistem masih boleh digunakan selepas peraturan berubah.</p>
+
+<h2>Peraturan berubah, jadi sistem perlu berubah bersamanya</h2>
+<p>Had bank itu dinyatakan sebagai sementara, dan mungkin diselaraskan atau dibatalkan kemudian. Microsoft dan Google juga mengubah jadual masa peralihan mereka bulan ini. Sistem perniagaan berdepan dengan perubahan seperti ini.</p>
+<p>Langganan peribadi sesuai untuk kerja yang anda guna sendiri dan anda tanggung sendiri. Apabila aliran kerja menyentuh wang syarikat, data pelanggan atau janji kepada pihak lain, seseorang perlu tahu akaun mana yang disambungkan kepadanya, dan seseorang perlu mengubahnya apabila peraturan berubah.</p>
+<p>Di Hunter Foo Media, kami melihat perniagaan anda dahulu, kemudian mencadangkan di mana AI sesuai. Pelaksanaan adalah pilihan. Kerja kami ialah mengurangkan kebimbangan perniagaan terhadap AI dan membantu anda kekal seiring dengan AI.</p>
+<p>Jika aliran kerja anda menyentuh bayaran atau data pelanggan, anda boleh mula dengan <a href="/services/">apa yang kami tawarkan</a>, atau WhatsApp saya di +60 19-627 3143. Jika anda di Singapura dan keadaannya dekat, anda juga boleh berbincang dengan saya. Anda luluskan setiap langkah. Kami tidak menjanjikan kedudukan carian atau cadangan daripada alat AI. Yuran melalui sebut harga bertulis.</p>
+
+<h2>Nota sumber</h2>
+<p>Penandatangan kenyataan bersama pascakuantum mengikut 9 syarikat yang disenaraikan di halaman OpenAI. Artikel Google pada 3 Disember menyenaraikan 8 syarikat, tanpa Meta. Had RM10,000 ialah langkah sementara sehingga dimaklumkan kelak, dan notis kemudian daripada bank serta PayNet menjadi rujukan. Contoh syarikat perdagangan ialah andaian, bukan kes pelanggan.</p>
+""" % (ext(PQC, "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI dan Oracle mengeluarkan kenyataan bersama"), ext(MSPQC, "Microsoft"), ext(GPQC, "Google"), ext(MYLIMIT, "persatuan bank dan PayNet"), ext(BNMSEC, "Bank Negara Malaysia"))
+
+ART7 = {"slug": "enterprise-fde-security-vs-vibe-coding", "date": "2026-12-21",
+  "en": {"title": "Anyone Can Build a Workflow. A Business System Also Needs an Owner | Hunter Foo Media",
+         "h1": "Anyone can build a workflow. A business system also needs an owner",
+         "desc": "Big tech urged a post-quantum cryptography migration, and Malaysian banks capped DuitNow transfers at RM10,000 per transaction. Why a vibe-coded workflow differs from an enterprise system with an owner.",
+         "lede": "Two security stories came out in December. Big tech companies signed a statement urging a move to post-quantum cryptography, and Malaysian banks set a temporary RM10,000 per-transaction limit on DuitNow and related transfers. I want to use both to explain how a workflow someone builds alone differs from an enterprise system.",
+         "eyebrow": "AI · BUSINESS SECURITY", "body": ART7_EN, "next": "NEXT STEP", "cta": "Want to know who looks after your workflows?",
+         "wa": "Hi Hunter, I read your note on workflows and business systems. Our business is: ____", "cta_note": "Malaysian number +60196273143. English or Chinese. Fees by written quote."},
+  "zh": {"title": "工作流自己搭得出来，企业系统还要有人守｜Hunter Foo Media",
+         "h1": "工作流自己搭得出来，企业系统还要有人守",
+         "desc": "科技巨头联署催促迁移后量子密码，马来西亚银行给 DuitNow 设了每笔 RM10,000 临时上限。个人 vibe coding 跑通一次不难，企业系统要有安全边界，规则变了还要有人改。",
+         "lede": "12 月有两件安全相关的事：科技巨头联署催促迁移后量子密码，马来西亚银行给 DuitNow 等设了每笔 RM10,000 的临时上限。我想借这两件事，讲清楚个人自己搭的工作流，和企业级系统差在哪里。",
+         "eyebrow": "AI · 企业安全", "body": ART7_ZH, "next": "下一步", "cta": "想知道公司的工作流谁在守？",
+         "wa": "你好 Hunter，我看了你写的「工作流自己搭得出来，企业系统还要有人守」。我们的业务是：＿＿", "cta_note": "马来西亚号码 +60196273143。简体中文或英文都行。费用以书面报价为准。"},
+  "ms": {"title": "Sesiapa Boleh Bina Aliran Kerja. Sistem Perniagaan Juga Perlukan Penjaga | Hunter Foo Media",
+         "h1": "Sesiapa boleh bina aliran kerja. Sistem perniagaan juga perlukan penjaga",
+         "desc": "Syarikat teknologi besar menggesa peralihan kriptografi pascakuantum, dan bank di Malaysia mengehadkan DuitNow kepada RM10,000 setiap transaksi. Bezanya aliran kerja vibe coding dengan sistem perusahaan yang ada penjaga.",
+         "lede": "Dua berita keselamatan keluar pada bulan Disember. Syarikat teknologi besar menandatangani kenyataan yang menggesa peralihan kepada kriptografi pascakuantum, dan bank di Malaysia menetapkan had sementara RM10,000 setiap transaksi untuk DuitNow dan pemindahan berkaitan. Saya mahu guna kedua-duanya untuk terangkan beza antara aliran kerja yang dibina sendiri dengan sistem perusahaan.",
+         "eyebrow": "AI · KESELAMATAN PERNIAGAAN", "body": ART7_MS, "next": "LANGKAH SETERUSNYA", "cta": "Nak tahu siapa jaga aliran kerja syarikat anda?",
+         "wa": "Hai Hunter, saya baca catatan anda tentang aliran kerja dan sistem perniagaan. Perniagaan kami: ____", "cta_note": "Nombor Malaysia +60196273143. Bahasa Inggeris atau Cina. Yuran melalui sebut harga bertulis."}}
+
+
 ARTICLES = [
+ ART7,
  ART6,
  ART5,
  ART4,
