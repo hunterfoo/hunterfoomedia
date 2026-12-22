@@ -902,8 +902,174 @@ ART7 = {"slug": "enterprise-fde-security-vs-vibe-coding", "date": "2026-12-21",
          "eyebrow": "AI · KESELAMATAN PERNIAGAAN", "body": ART7_MS, "next": "LANGKAH SETERUSNYA", "cta": "Nak tahu siapa jaga aliran kerja syarikat anda?",
          "wa": "Hai Hunter, saya baca catatan anda tentang aliran kerja dan sistem perniagaan. Perniagaan kami: ____", "cta_note": "Nombor Malaysia +60196273143. Bahasa Inggeris atau Cina. Yuran melalui sebut harga bertulis."}}
 
+ZAP = "https://x.com/zapier/status/2133625789937541547"
+WA1 = "https://x.com/sohel023010/status/2132051085955330081"
+WA2 = "https://x.com/PeterFlyskylz/status/2132133442296975529"
+MOTH = "https://x.com/i/status/2132404837161820336"
+MOTHREPLY = "https://x.com/i/status/2132413328123437284"
+VIDS1 = "https://x.com/GoogleWorkspace/status/2132883937605173315"
+VIDS2 = "https://x.com/GoogleWorkspace/status/2133634586261262414"
+OES = "https://x.com/OpenAI/status/2132901997800239446"
+MEET25 = "https://x.com/GoogleWorkspace/status/2132524771057307714"
+
+ART8_ZH = """
+<p>很多马来西亚企业老板最近都在试 AI 自动化。以前搭一条自动流程要找工程师写代码，现在打开工具说一句话就能跑起来。</p>
+<p>但速度变快之后，新的问题出现了。软件没有弹窗报错，员工以为系统在正常干活，结果钱和客户已经在后台悄悄漏掉。</p>
+<p>过去一周，有三件发生在行业和本地的真实变动，刚好照出了新马企业用 AI 时最容易踩的三个坑。</p>
+
+<h2>一、后台最贵的坑，是 AI 没报错却已经干错</h2>
+<p>12 月 17 日，Zapier Research 公布了一项实测结果。他们让 AI 搭了 60 条工作流，上线后刻意模拟公司日常一定会发生的小改动，比如把电子表格里的分页改个名字，或者把同一份任务发两次（来源：%s）。</p>
+<p>结果很直接。有一条 Agent 流程被 Slack 拦截后，连续三天跑了约 70 次，每次都汇报「Task completed」（来源：%s）。多数流程收到同一份任务两次时，直接执行了两次，而且没有人收到提醒。就算在提示词里写上「出错请通知我并尽量修复」，结果也没有明显改善。</p>
+<p>对马来西亚企业来说，这种事每天都在发生。行政同事顺手把 Google Sheets 的「12月订单」改名成「12月订单_最终版」，或者客户在 WhatsApp 连发两次同样的下单信息。如果流程没有防呆设计，系统可能漏单三天，也可能重复发货两次，表面上却一片绿灯。</p>
+<p><strong>老板可以直接做的动作：</strong></p>
+<ol>
+<li>新流程上线后的第一周，不要只看后台的「已完成」状态。每天固定抽查 5 笔真实输出，核对表格、发票或客服记录有没有漏掉或重复。</li>
+<li>凡是涉及发消息、建订单、扣库存的流程，必须先加上去重规则，比如用订单编号或客户电话加日期做唯一标记。</li>
+<li>不要靠提示词让 AI 自己报错。把失败提醒设在流程节点本身，只要接口返回失败或数据为空，立刻把告警发到负责人的邮箱或工作群。</li>
+</ol>
+
+<h2>二、把客户入口全绑在一个平台上，规则一变就会断线</h2>
+<p>大马和新加坡的本地生意，很多都靠 WhatsApp 接单、发报价、跟进售后。但在 12 月 14 日前后，X 上多位行业人士转述，Meta 开始在多数市场执行条款，禁止通用型 AI 助理接入 WhatsApp Business API，只有欧洲、巴西和土耳其因监管原因暂作例外（来源：%s，详见文末核实说明）。</p>
+<p>这不代表所有商家用的 WhatsApp 客服工具都被一刀切禁止。但它提醒了每一家依赖即时通讯做生意的企业一件事：平台可以随时重新定义「什么工具算合规」。一旦你的客户名单、跟进记录和自动回复全绑在单一平台的规则里，对方改一行条款，你的前端接待就会立刻停摆。</p>
+<p><strong>老板可以直接做的动作：</strong></p>
+<ol>
+<li>本周盘点一次公司的客户资料。如果把某个聊天软件关掉，你的团队还能不能在 10 分钟内调出过去三个月的客户名单、报价记录和跟进状态。</li>
+<li>把聊天工具当成接待入口，而不是资料库。客户每次询价、下单或投诉，都应该把核心字段同步回公司自己的表格或 CRM 里。</li>
+</ol>
+
+<h2>三、前台省了小钱，却让客户失去信任</h2>
+<p>另一件事发生在新加坡淡滨尼夜市。12 月 14 日，本地媒体 Mothership 报道，有夜市摊主为了控制预算，直接用 AI 生成食物菜单图，省下了请设计师的费用（来源：%s）。</p>
+<p>但帖子下面很快出现本地消费者的反感留言。有新加坡网友直言，宁愿看手机拍的普通实拍图，也不想看到让人倒胃口的 AI 生成食物图，每次看到都会直接走开（来源：%s）。</p>
+<p>这个例子对新马中小企业非常实用。现在做图、做视频的门槛越来越低，比如 Google Vids 在 1 月 31 日前把每月 AI 视频生成额度从 4 条提高到 25 条，也支持把 Docs、PDF 或 Word 文件直接转成视频（来源：%s）。工具确实省时间，但如果用在面向客户的真实产品展示上，客户一眼看出「这是假的」，省下的设计费远远补不回流失的成交。</p>
+<p><strong>老板可以直接做的动作：</strong></p>
+<ol>
+<li>把公司里的 AI 用途切成两块：对内提速，对外保真。</li>
+<li>对内可以放心交给 AI 处理，比如用 Google Meet 的多语言会议记录整理华语或英语会议纪要，用文档转视频做内部培训草稿，或者让团队起草邮件初稿。</li>
+<li>对外展示产品、门店、团队和交付成果时，坚持用真实照片和真实案例。AI 只负责排版、润色文字和整理结构，不替你捏造画面。</li>
+</ol>
+
+<h2>写在最后</h2>
+<p>OpenAI 在 12 月 15 日发布的 Enterprise Signals 报告里提到一个数字：领先企业的团队定期使用 AI 代理操作浏览器或电脑的比例，是一般企业的 7 倍（来源：%s）。</p>
+<p>差距已经不在谁先买了订阅，而在谁把 AI 放进了真实业务流程，并且定好了验收标准。先查清后台会不会静默出错，再把客户数据留在自己手里，最后守住前台的真实感。把这三件事做扎实，工具怎么更新，公司都能稳稳接住。</p>
+<p>Hunter Foo Media 的工作很简单：解决企业对 AI 的焦虑，帮你跟上 AI 的脚步。</p>
+
+<h2>地区可用性与核实说明</h2>
+<p>本文引用的 Zapier 60 条工作流实测（2026-12-17）、OpenAI Enterprise Signals 报告 7 倍比例（2026-12-15）、Mothership 淡滨尼夜市报道及网友回复（2026-12-14）、Google Vids 额度与文档转视频更新（2026-12-15、2026-12-17）均核对自对应官方或原帖 X 内容。WhatsApp Business API 限制通用型 AI 助理一事来自 X 平台第三方账号（%s、%s，2026-12-13）转述，本轮未检索到 Meta 官方原帖，具体适用范围以 Meta 官方政策为准。Google Meet 会议记录与逐字稿新增至 25 种语言（2026-12-14，%s明确列出华语、泰语、越南语等，未列出马来语）；Google Vids 活动与功能更新的新马地区具体可用性与账号资格，官方原帖未逐一列明，使用前请以各企业后台实际显示为准。</p>
+""" % (ext(ZAP, "Zapier 官方 X 帖"), ext(ZAP, "Zapier 官方 X 帖"), ext(WA1, "第三方 X 帖子转述"), ext(MOTH, "Mothership 官方 X 帖"), ext(MOTHREPLY, "X 网友公开回复"), ext(VIDS1, "Google Workspace 官方 X 帖"), ext(OES, "OpenAI 官方 X 帖"), ext(WA1, "@sohel023010"), ext(WA2, "@PeterFlyskylz"), ext(MEET25, "官方帖"))
+
+ART8_EN = """
+<p>Many business owners in Malaysia have started trying AI automation. Building an automated workflow used to mean hiring an engineer to write code. Now you open a tool, say one sentence, and the workflow runs.</p>
+<p>The speed brings a new problem. The software shows no error message. Staff assume the system is doing its job. Meanwhile, money and customers have quietly slipped away in the background.</p>
+<p>Three real changes from the past week, in the industry and in local news, show three problems that businesses in Singapore and Malaysia run into most often when they use AI.</p>
+
+<h2>1. The expensive back-office problem is AI getting it wrong without raising an error</h2>
+<p>On 17 December, Zapier Research published the results of a test. It had AI build 60 workflows. After launch, it deliberately simulated small changes that happen in everyday company work, such as renaming a tab in a spreadsheet or sending the same task twice (source: %s).</p>
+<p>The results were clear. One agent workflow was blocked by Slack, then ran about 70 times over three days and reported "Task completed" each time (source: %s). Most workflows that received the same task twice carried it out twice, and nobody was alerted. Adding "tell me if something goes wrong and try to fix it" to the prompt made no clear difference.</p>
+<p>For businesses in Malaysia, this kind of thing happens every day. An admin colleague renames the Google Sheets tab "December orders" to "December orders_final", or a customer sends the same order message twice on WhatsApp. If the workflow has no safeguard against this, the system might miss orders for three days, or ship an order twice, while everything looks fine on the surface.</p>
+<p><strong>What an owner can do now:</strong></p>
+<ol>
+<li>In the first week after a new workflow goes live, do not rely on the "completed" status. Check 5 real outputs every day, and look for missing or duplicate entries in the spreadsheet, invoices or customer service records.</li>
+<li>Any workflow that sends messages, creates orders or deducts stock needs a rule against duplicates first. For example, use the order number, or the customer's phone number plus the date, as a unique marker.</li>
+<li>Do not rely on the prompt to make AI report its own errors. Set the failure alert on the workflow step itself. If a connection returns a failure or the data is empty, send an alert straight away to the person responsible, by email or in the work group chat.</li>
+</ol>
+
+<h2>2. If every customer entry point sits on one platform, a rule change can cut you off</h2>
+<p>Many local businesses in Singapore and Malaysia use WhatsApp to take orders, send quotes and follow up after a sale. Around 14 December, several industry accounts on X reported that Meta had started enforcing terms in most markets that ban general-purpose AI assistants from the WhatsApp Business API. Europe, Brazil and Turkey were left out for now because of regulation (source: %s; see the source notes at the end).</p>
+<p>This does not mean every WhatsApp customer service tool used by businesses is banned. It reminds every business that sells through messaging apps of one thing. A platform can redefine which tools count as compliant at any time. If your customer list, follow-up records and automatic replies all depend on one platform's rules, a single changed line in its terms can stop your customer replies at once.</p>
+<p><strong>What an owner can do now:</strong></p>
+<ol>
+<li>Check your company's customer records this week. If you switched off one chat app, could your team still find the last three months of customer lists, quote records and follow-up status within 10 minutes?</li>
+<li>Treat the chat tool as the front door where customers reach you, and keep your records elsewhere. Each time a customer asks for a quote, places an order or complains, copy the key fields back into your company's own spreadsheet or CRM.</li>
+</ol>
+
+<h2>3. Saving a little money on customer-facing material can cost you trust</h2>
+<p>Another story came from the Tampines pasar malam in Singapore. On 14 December, local outlet Mothership reported that some stall owners had used AI-generated food images for their menus to keep costs down, saving the fee for a designer (source: %s).</p>
+<p>Local customers soon pushed back in the replies. One person in Singapore said they would rather see an ordinary photo taken on a phone than an AI-generated food image that puts them off their food, and that they walk away whenever they see one (source: %s).</p>
+<p>This example matters for SMEs in Singapore and Malaysia. Making images and videos keeps getting easier. For example, Google Vids raised the monthly AI video generation limit from 4 to 25 until 31 January, and it can turn Docs, PDF or Word files straight into video (source: %s). The tools do save time. If you use them to show customers your real products, and customers can tell at a glance that the image is fake, the design fee you saved will not make up for the lost sales.</p>
+<p><strong>What an owner can do now:</strong></p>
+<ol>
+<li>Split how your company uses AI into two groups: internal work, where speed matters, and customer-facing material, where it has to be real.</li>
+<li>Internal work can go to AI. For example, use Google Meet's multilingual meeting notes to write up meetings held in Mandarin or English, turn documents into video for internal training drafts, or have the team draft emails.</li>
+<li>When you show customers your products, shop, team or finished work, stick to real photos and real examples. Let AI handle layout, polish wording and organise structure. Do not let it make up the picture.</li>
+</ol>
+
+<h2>In closing</h2>
+<p>OpenAI's Enterprise Signals report, published on 15 December, gives one figure. Teams at leading companies are 7 times as likely as teams at typical companies to regularly use AI agents to operate a browser or a computer (source: %s).</p>
+<p>The gap no longer comes from who bought a subscription first. It comes from who put AI into real business processes and set clear checks for the results. First, find out whether the back office fails without telling anyone. Then keep customer data in your own hands. Then keep customer-facing material real. If you get these three right, your company can handle whatever the tools change next.</p>
+<p>Hunter Foo Media's work is simple: we remove the anxiety businesses have about AI and help you keep up with AI.</p>
+
+<h2>Regional availability and source notes</h2>
+<p>The Zapier test of 60 workflows (17 December 2026), the 7x figure in OpenAI's Enterprise Signals report (15 December 2026), the Mothership report on the Tampines pasar malam and the reader's reply (14 December 2026), and the Google Vids limit and document-to-video updates (15 and 17 December 2026) were checked against the matching official or original posts on X. The report that the WhatsApp Business API restricts general-purpose AI assistants comes from third-party accounts on X (%s and %s, 13 December 2026). We did not find Meta's own post on this, so Meta's official policy decides the exact scope. Google Meet meeting notes and transcripts were extended to 25 languages (14 December 2026); %s lists Mandarin, Thai, Vietnamese and others, and does not list Malay. The official posts do not say which Google Vids offer and feature update are available in Singapore and Malaysia, or which accounts qualify. Check what your business account shows before you use them.</p>
+""" % (ext(ZAP, "Zapier's official X post"), ext(ZAP, "Zapier's official X post"), ext(WA1, "third-party posts on X"), ext(MOTH, "Mothership's official X post"), ext(MOTHREPLY, "a public reply on X"), ext(VIDS1, "Google Workspace's official X post"), ext(OES, "OpenAI's official X post"), ext(WA1, "@sohel023010"), ext(WA2, "@PeterFlyskylz"), ext(MEET25, "the official post"))
+
+ART8_MS = """
+<p>Kebelakangan ini, ramai pemilik perniagaan di Malaysia mula mencuba automasi AI. Dahulu, untuk membina satu aliran kerja automatik, syarikat perlu mencari jurutera untuk menulis kod. Sekarang, anda buka alat, sebut satu ayat, dan aliran kerja itu berjalan.</p>
+<p>Apabila kerja menjadi lebih pantas, masalah baharu muncul. Perisian tidak memaparkan sebarang mesej ralat. Pekerja menyangka sistem sedang menjalankan tugasnya. Sedangkan wang dan pelanggan sudah terlepas secara senyap di belakang tabir.</p>
+<p>Tiga perubahan sebenar minggu lepas, dalam industri dan dalam berita tempatan, menunjukkan tiga masalah yang paling kerap dihadapi oleh perniagaan di Singapura dan Malaysia apabila mereka menggunakan AI.</p>
+
+<h2>1. Masalah paling mahal di belakang tabir ialah AI tersilap tanpa memaparkan ralat</h2>
+<p>Pada 17 Disember, Zapier Research menerbitkan hasil satu ujian. Mereka menyuruh AI membina 60 aliran kerja. Selepas aliran kerja dilancarkan, mereka sengaja mensimulasikan perubahan kecil yang pasti berlaku dalam kerja harian syarikat, seperti menukar nama tab dalam hamparan, atau menghantar tugasan yang sama dua kali (sumber: %s).</p>
+<p>Hasilnya jelas. Satu aliran kerja ejen disekat oleh Slack, kemudian berjalan kira-kira 70 kali dalam masa tiga hari dan melaporkan "Task completed" setiap kali (sumber: %s). Kebanyakan aliran kerja yang menerima tugasan yang sama dua kali terus melaksanakannya dua kali, dan tiada sesiapa dimaklumkan. Menambah "beritahu saya jika ada masalah dan cuba betulkan" dalam arahan juga tidak membawa perbezaan yang jelas.</p>
+<p>Bagi perniagaan di Malaysia, perkara seperti ini berlaku setiap hari. Rakan sekerja di bahagian pentadbiran menukar nama tab Google Sheets "Pesanan Disember" kepada "Pesanan Disember_akhir", atau pelanggan menghantar mesej pesanan yang sama dua kali di WhatsApp. Jika aliran kerja tiada perlindungan terhadap perkara ini, sistem mungkin terlepas pesanan selama tiga hari, atau menghantar pesanan dua kali, sedangkan pada permukaan semuanya kelihatan baik.</p>
+<p><strong>Apa yang pemilik boleh buat sekarang:</strong></p>
+<ol>
+<li>Pada minggu pertama selepas aliran kerja baharu dilancarkan, jangan bergantung pada status "selesai". Semak 5 output sebenar setiap hari, dan lihat sama ada ada rekod yang tertinggal atau berulang dalam hamparan, invois atau rekod khidmat pelanggan.</li>
+<li>Setiap aliran kerja yang menghantar mesej, mencipta pesanan atau menolak stok perlu ada peraturan untuk mengelak pendua terlebih dahulu. Contohnya, gunakan nombor pesanan, atau nombor telefon pelanggan bersama tarikh, sebagai penanda unik.</li>
+<li>Jangan bergantung pada arahan untuk membuat AI melaporkan ralatnya sendiri. Tetapkan amaran kegagalan pada langkah aliran kerja itu sendiri. Jika sambungan memulangkan kegagalan atau data kosong, hantar amaran serta-merta kepada orang yang bertanggungjawab, melalui e-mel atau kumpulan kerja.</li>
+</ol>
+
+<h2>2. Jika semua pintu masuk pelanggan terikat pada satu platform, perubahan peraturan boleh memutuskan hubungan anda</h2>
+<p>Banyak perniagaan tempatan di Singapura dan Malaysia menggunakan WhatsApp untuk menerima pesanan, menghantar sebut harga dan membuat susulan selepas jualan. Sekitar 14 Disember, beberapa akaun industri di X melaporkan bahawa Meta mula menguatkuasakan terma di kebanyakan pasaran yang melarang pembantu AI tujuan umum daripada menggunakan WhatsApp Business API. Eropah, Brazil dan Turki dikecualikan buat sementara waktu atas sebab peraturan (sumber: %s; lihat nota sumber di hujung).</p>
+<p>Ini tidak bermaksud semua alat khidmat pelanggan WhatsApp yang digunakan oleh peniaga diharamkan. Ia mengingatkan setiap perniagaan yang berniaga melalui aplikasi pemesejan tentang satu perkara. Platform boleh mentakrifkan semula alat mana yang dikira patuh pada bila-bila masa. Jika senarai pelanggan, rekod susulan dan balasan automatik anda semuanya bergantung pada peraturan satu platform, satu baris terma yang diubah boleh memberhentikan balasan kepada pelanggan anda serta-merta.</p>
+<p><strong>Apa yang pemilik boleh buat sekarang:</strong></p>
+<ol>
+<li>Semak rekod pelanggan syarikat anda minggu ini. Jika satu aplikasi sembang ditutup, bolehkah pasukan anda masih mencari senarai pelanggan, rekod sebut harga dan status susulan untuk tiga bulan lepas dalam masa 10 minit?</li>
+<li>Anggap alat sembang sebagai pintu masuk, bukan tempat menyimpan rekod. Setiap kali pelanggan bertanya harga, membuat pesanan atau membuat aduan, salin medan utama kembali ke hamparan atau CRM syarikat anda sendiri.</li>
+</ol>
+
+<h2>3. Menjimatkan sedikit wang pada bahan untuk pelanggan boleh menghilangkan kepercayaan mereka</h2>
+<p>Satu lagi cerita datang dari pasar malam Tampines di Singapura. Pada 14 Disember, media tempatan Mothership melaporkan bahawa ada peniaga gerai menggunakan gambar makanan janaan AI untuk menu mereka bagi mengawal kos, sekali gus menjimatkan bayaran pereka (sumber: %s).</p>
+<p>Pelanggan tempatan tidak lama kemudian membantah dalam ruangan balasan. Seorang di Singapura berkata dia lebih rela melihat gambar biasa yang diambil dengan telefon daripada gambar makanan janaan AI yang membuatkan dia hilang selera, dan dia terus beredar setiap kali melihatnya (sumber: %s).</p>
+<p>Contoh ini penting untuk PKS di Singapura dan Malaysia. Membuat gambar dan video semakin mudah. Contohnya, Google Vids menaikkan had penjanaan video AI bulanan daripada 4 kepada 25 sehingga 31 Januari, dan boleh menukar fail Docs, PDF atau Word terus kepada video (sumber: %s). Alat ini memang menjimatkan masa. Jika anda menggunakannya untuk menunjukkan produk sebenar kepada pelanggan, dan pelanggan terus nampak bahawa gambar itu palsu, bayaran pereka yang dijimatkan tidak dapat menggantikan jualan yang hilang.</p>
+<p><strong>Apa yang pemilik boleh buat sekarang:</strong></p>
+<ol>
+<li>Bahagikan penggunaan AI dalam syarikat anda kepada dua kumpulan: kerja dalaman, yang mementingkan kelajuan, dan bahan untuk pelanggan, yang mesti sebenar.</li>
+<li>Kerja dalaman boleh diserahkan kepada AI. Contohnya, gunakan nota mesyuarat pelbagai bahasa Google Meet untuk menyusun minit mesyuarat dalam bahasa Mandarin atau Inggeris, tukar dokumen kepada video untuk draf latihan dalaman, atau biarkan pasukan menyediakan draf e-mel.</li>
+<li>Apabila menunjukkan produk, kedai, pasukan atau hasil kerja kepada pelanggan, gunakan gambar sebenar dan contoh sebenar. Biarkan AI mengurus susun atur, mengemas ayat dan menyusun struktur. Jangan biarkan AI mereka gambar.</li>
+</ol>
+
+<h2>Penutup</h2>
+<p>Laporan Enterprise Signals oleh OpenAI, yang diterbitkan pada 15 Disember, memberikan satu angka. Pasukan di syarikat terkemuka 7 kali lebih berkemungkinan berbanding pasukan di syarikat biasa untuk kerap menggunakan ejen AI bagi mengendalikan pelayar atau komputer (sumber: %s).</p>
+<p>Jurang itu tidak lagi berpunca daripada siapa yang membeli langganan dahulu. Ia berpunca daripada siapa yang memasukkan AI ke dalam proses perniagaan sebenar dan menetapkan semakan yang jelas untuk hasilnya. Mula-mula, ketahui sama ada kerja di belakang tabir gagal tanpa sesiapa dimaklumkan. Kemudian, simpan data pelanggan di tangan anda sendiri. Kemudian, pastikan bahan untuk pelanggan kekal sebenar. Jika tiga perkara ini dibuat dengan betul, syarikat anda boleh menghadapi apa sahaja perubahan pada alat.</p>
+<p>Kerja Hunter Foo Media mudah: kami mengurangkan kebimbangan perniagaan terhadap AI dan membantu anda kekal seiring dengan AI.</p>
+
+<h2>Ketersediaan serantau dan nota sumber</h2>
+<p>Ujian Zapier terhadap 60 aliran kerja (17 Disember 2026), angka 7 kali dalam laporan Enterprise Signals OpenAI (15 Disember 2026), laporan Mothership tentang pasar malam Tampines dan balasan pembaca (14 Disember 2026), serta kemas kini had dan penukaran dokumen kepada video Google Vids (15 dan 17 Disember 2026) disemak berdasarkan hantaran X rasmi atau asal yang berkaitan. Laporan bahawa WhatsApp Business API mengehadkan pembantu AI tujuan umum datang daripada akaun pihak ketiga di X (%s dan %s, 13 Disember 2026). Kami tidak menemui hantaran Meta sendiri tentang perkara ini, jadi skop sebenar bergantung pada dasar rasmi Meta. Nota mesyuarat dan transkrip Google Meet diperluas kepada 25 bahasa (14 Disember 2026); %s menyenaraikan bahasa Mandarin, Thai, Vietnam dan lain-lain, tetapi tidak menyenaraikan bahasa Melayu. Hantaran rasmi tidak menyatakan tawaran dan kemas kini ciri Google Vids tersedia di Singapura dan Malaysia atau tidak, atau akaun mana yang layak. Semak paparan dalam akaun perniagaan anda sebelum menggunakannya.</p>
+""" % (ext(ZAP, "hantaran X rasmi Zapier"), ext(ZAP, "hantaran X rasmi Zapier"), ext(WA1, "hantaran X pihak ketiga"), ext(MOTH, "hantaran X rasmi Mothership"), ext(MOTHREPLY, "balasan awam di X"), ext(VIDS1, "hantaran X rasmi Google Workspace"), ext(OES, "hantaran X rasmi OpenAI"), ext(WA1, "@sohel023010"), ext(WA2, "@PeterFlyskylz"), ext(MEET25, "hantaran rasmi"))
+
+ART8 = {"slug": "when-ai-says-done-three-checks-for-smes", "date": "2026-12-22",
+  "en": {"title": "When AI Says \"Done\", Did Your Business Actually Run? | Hunter Foo Media",
+         "h1": "When AI says \"done\", did your business actually run?",
+         "desc": "Zapier tested 60 AI workflows and found that small everyday changes make them fail without an alert. With a reported WhatsApp API rule change and AI menus at a Singapore night market, here are 3 checks for SMEs.",
+         "lede": "An AI workflow can report \"Task completed\" while orders go missing or get processed twice. Three checks for businesses in Singapore and Malaysia, based on last week's changes.",
+         "eyebrow": "AI · WORKFLOW CHECKS", "body": ART8_EN, "next": "NEXT STEP", "cta": "Want to check whether your AI workflows really run?",
+         "wa": "Hi Hunter, I read your note on AI workflows reporting done. Our business is: ____", "cta_note": "Malaysian number +60196273143. English or Chinese. Fees by written quote."},
+  "zh": {"title": "AI 汇报「已完成」，你的业务真的跑通了吗？｜Hunter Foo Media",
+         "h1": "AI 汇报「已完成」，你的业务真的跑通了吗？",
+         "desc": "Zapier 实测 60 条 AI 工作流后发现，日常小改动会让流程静默出错。结合 WhatsApp API 规则变动与新加坡夜市 AI 菜单案例，给新马企业 3 项直接可用的上线检查。",
+         "lede": "很多马来西亚企业老板最近都在试 AI 自动化。以前搭一条自动流程要找工程师写代码，现在打开工具说一句话就能跑起来。",
+         "eyebrow": "AI · 流程检查", "body": ART8_ZH, "next": "下一步", "cta": "想检查公司的 AI 流程是否真的跑通？",
+         "wa": "你好 Hunter，我看了你写的「AI 汇报已完成，你的业务真的跑通了吗」。我们的业务是：＿＿", "cta_note": "马来西亚号码 +60196273143。简体中文或英文都行。费用以书面报价为准。"},
+  "ms": {"title": "Apabila AI Melaporkan \"Selesai\", Adakah Perniagaan Anda Benar-benar Berjalan? | Hunter Foo Media",
+         "h1": "Apabila AI melaporkan \"selesai\", adakah perniagaan anda benar-benar berjalan?",
+         "desc": "Zapier menguji 60 aliran kerja AI dan mendapati perubahan kecil harian membuatnya gagal tanpa amaran. Bersama laporan perubahan peraturan API WhatsApp dan menu AI di pasar malam Singapura, ini 3 semakan untuk PKS.",
+         "lede": "Aliran kerja AI boleh melaporkan \"Task completed\" sedangkan pesanan tertinggal atau diproses dua kali. Tiga semakan untuk perniagaan di Singapura dan Malaysia, berdasarkan perubahan minggu lepas.",
+         "eyebrow": "AI · SEMAKAN ALIRAN KERJA", "body": ART8_MS, "next": "LANGKAH SETERUSNYA", "cta": "Nak semak sama ada aliran kerja AI anda benar-benar berjalan?",
+         "wa": "Hai Hunter, saya baca catatan anda tentang aliran kerja AI yang melaporkan selesai. Perniagaan kami: ____", "cta_note": "Nombor Malaysia +60196273143. Bahasa Inggeris atau Cina. Yuran melalui sebut harga bertulis."}}
+
 
 ARTICLES = [
+ ART8,
  ART7,
  ART6,
  ART5,
