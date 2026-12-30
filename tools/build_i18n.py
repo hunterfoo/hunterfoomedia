@@ -53,12 +53,14 @@ ORG = {"@type": ["Organization", "ProfessionalService"], "@id": D + "/#organizat
        # GBP: cid is int("0x7fc62cbd2152987d", 16) from Maps place id (verified).
        # geo from Hunter's official Maps embed pin (2026-11-16); do not guess coordinates.
        # sameAs: keep the Maps cid and the personal LinkedIn profile; Facebook is the
-       # www host (not web.facebook.com). Company LinkedIn and X are additional profiles.
-       "sameAs": ["https://www.facebook.com/hunterfooai/",
-                  "https://www.linkedin.com/in/hunterfoo3143/",
+       # www host (not web.facebook.com). Order follows Hunter's footer order (2026-12-30); company LinkedIn kept in sameAs only.
+       "sameAs": ["https://www.linkedin.com/in/hunterfoo3143/",
+                  "https://www.facebook.com/hunterfoomedia",
+                  "https://www.instagram.com/hunterfoomedia/",
+                  "https://www.youtube.com/@hunterfoomedia",
+                  "https://x.com/hunterfooai",
                   "https://www.google.com/maps?cid=9207095679025059965",
-                  "https://www.linkedin.com/company/hf-media-solution/",
-                  "https://x.com/hunterfooai"],
+                  "https://www.linkedin.com/company/hf-media-solution/"],
        "hasMap": "https://www.google.com/maps?cid=9207095679025059965",
        "geo": {"@type": "GeoCoordinates", "latitude": 3.108995, "longitude": 101.702564},
        "knowsAbout": ["AI agency", "AI automation for SMEs", "Forward Deployed Engineer (FDE)", "custom AI development",
@@ -140,18 +142,24 @@ _SOC = {
     "facebook": '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14.2 8.5V6.9c0-.7.4-1 .9-1H17V3.5h-2.1C12.2 3.5 11 4.9 11 7.1V8.5H9v2.7h2V20.5h3.1v-9.3h2.2l.3-2.7h-2.4z"/></svg>',
     "linkedin": '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.7 9H3.2v11.3h2.5V9zM4.45 3.6a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM20.8 13.7c0-3.2-1.7-4.7-4-4.7-1.8 0-2.6 1-3.1 1.7V9H11v11.3h2.5v-6.3c0-.3 0-.7.1-1 .3-.7.9-1.5 2-1.5 1.4 0 2 1.1 2 2.7v6.1h2.5v-6.6z"/></svg>',
     "x": '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.7 4h2.5l-5.5 6.3L20.4 20h-4.8l-3.7-4.9L8 20H5.5l5.9-6.8L4 4h4.9l3.3 4.4L16.7 4zm-.9 14.4h1.4L8.3 5.5H6.8l9 12.9z"/></svg>',
+    "instagram": '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM12 4.6c2.4 0 2.7 0 3.6.1 2.4.1 3.6 1.3 3.7 3.7.1.9.1 1.2.1 3.6s0 2.7-.1 3.6c-.1 2.4-1.3 3.6-3.7 3.7-.9.1-1.2.1-3.6.1s-2.7 0-3.6-.1c-2.4-.1-3.6-1.3-3.7-3.7-.1-.9-.1-1.2-.1-3.6s0-2.7.1-3.6C4.8 6 6 4.8 8.4 4.7c.9-.1 1.2-.1 3.6-.1zM12 3c-2.4 0-2.8 0-3.7.1C5.1 3.2 3.2 5.1 3.1 8.3 3 9.2 3 9.6 3 12s0 2.8.1 3.7c.1 3.2 2 5.1 5.2 5.2.9.1 1.3.1 3.7.1s2.8 0 3.7-.1c3.2-.1 5.1-2 5.2-5.2.1-.9.1-1.3.1-3.7s0-2.8-.1-3.7c-.1-3.2-2-5.1-5.2-5.2C14.8 3 14.4 3 12 3z"/></svg>',
+    "youtube": '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3-5.2 3z"/></svg>',
 }
 # hrefs are the canonical profiles. rel is noopener only (no nofollow): these are entity signals.
+# Order per Hunter (2026-12-30): LinkedIn (personal), Facebook, Instagram, YouTube, X.
 SOCIAL_LINKS = [
-    ("facebook", "https://www.facebook.com/hunterfooai/",
+    ("linkedin", "https://www.linkedin.com/in/hunterfoo3143/",
+     {"en": "LinkedIn", "zh": "LinkedIn", "ms": "LinkedIn"},
+     {"en": "Hunter Foo on LinkedIn", "zh": "Hunter Foo 的 LinkedIn", "ms": "Hunter Foo di LinkedIn"}),
+    ("facebook", "https://www.facebook.com/hunterfoomedia",
      {"en": "Facebook", "zh": "Facebook", "ms": "Facebook"},
      {"en": "Hunter Foo Media on Facebook", "zh": "Hunter Foo Media 的 Facebook", "ms": "Hunter Foo Media di Facebook"}),
-    ("linkedin", "https://www.linkedin.com/company/hf-media-solution/",
-     {"en": "HF Media", "zh": "HF Media", "ms": "HF Media"},
-     {"en": "HF Media Solution on LinkedIn", "zh": "HF Media Solution 的 LinkedIn", "ms": "HF Media Solution di LinkedIn"}),
-    ("linkedin", "https://www.linkedin.com/in/hunterfoo3143/",
-     {"en": "Hunter Foo", "zh": "Hunter Foo", "ms": "Hunter Foo"},
-     {"en": "Hunter Foo on LinkedIn", "zh": "Hunter Foo 的 LinkedIn", "ms": "Hunter Foo di LinkedIn"}),
+    ("instagram", "https://www.instagram.com/hunterfoomedia/",
+     {"en": "Instagram", "zh": "Instagram", "ms": "Instagram"},
+     {"en": "Hunter Foo Media on Instagram", "zh": "Hunter Foo Media 的 Instagram", "ms": "Hunter Foo Media di Instagram"}),
+    ("youtube", "https://www.youtube.com/@hunterfoomedia",
+     {"en": "YouTube", "zh": "YouTube", "ms": "YouTube"},
+     {"en": "Hunter Foo Media on YouTube", "zh": "Hunter Foo Media 的 YouTube", "ms": "Hunter Foo Media di YouTube"}),
     ("x", "https://x.com/hunterfooai",
      {"en": "X", "zh": "X", "ms": "X"},
      {"en": "Hunter Foo Media on X", "zh": "Hunter Foo Media 的 X", "ms": "Hunter Foo Media di X"}),

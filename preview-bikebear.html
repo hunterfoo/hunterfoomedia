@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>多接客户，少做杂事｜Hunter Foo Media（Bikebear 风格预览）</title>
+<meta name="robots" content="noindex,nofollow">
+<style>
+  :root{
+    --green:#1B4D3E;
+    --green-deep:#132d25;
+    --green-mid:#2a6b56;
+    --cream:#F5F1E8;
+    --cream-2:#ebe6db;
+    --ink:#1a1a1a;
+    --muted:#5a635e;
+    --orange:#E87722;
+    --line:rgba(27,77,62,.12);
+    --max:1200px;
+    --prose:680px;
+    --pad:clamp(96px,11vw,160px);
+    --radius:999px;
+    --ease:cubic-bezier(.22,1,.36,1);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.65;
+    font-size:17px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  .skip{
+    position:absolute;left:-999px;top:0;background:#fff;padding:8px 12px;z-index:99
+  }
+  .skip:focus{left:8px;top:8px}
+  .wrap{width:min(100% - 48px,var(--max));margin-inline:auto}
+  .prose{width:min(100%,var(--prose))}
+
+  /* —— NAV —— */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:var(--green-deep);
+    color:#f5f1e8;
+    border-bottom:1px solid rgba(245,241,232,.08);
+  }
+  header .bar{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:24px;min-height:72px;
+  }
+  .logo{
+    display:flex;align-items:center;gap:12px;
+    font-weight:600;letter-spacing:.02em;font-size:15px;
+  }
+  .logo img{width:44px;height:44px;border-radius:10px}
+  nav{display:flex;gap:28px;font-size:14px;opacity:.85}
+  nav a{transition:opacity .2s}
+  nav a:hover{opacity:1}
+  @media(max-width:860px){
+    nav{display:none}
+  }
+
+  /* —— BUTTONS —— */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:14px 28px;
+    border-radius:var(--radius);
+    font-weight:600;font-size:15px;
+    border:none;cursor:pointer;
+    transition:transform .25s var(--ease),box-shadow .25s var(--ease),background .2s;
+  }
+  .btn:hover{transform:translateY(-1px)}
+  .btn-orange{
+    background:var(--orange);color:#fff;
+    box-shadow:0 8px 24px rgba(232,119,34,.28);
+  }
+  .btn-orange:hover{box-shadow:0 12px 28px rgba(232,119,34,.36)}
+  .btn-ghost{
+    background:transparent;color:#f5f1e8;
+    border:1px solid rgba(245,241,232,.35);
+  }
+  .btn-ghost:hover{background:rgba(245,241,232,.08)}
+  .btn-sm{padding:10px 18px;font-size:13px}
+
+  /* —— TYPE —— */
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:13px;letter-spacing:.08em;text-transform:uppercase;
+    font-weight:500;opacity:.75;margin-bottom:20px;
+  }
+  .tag{
+    display:inline-flex;align-items:center;
+    padding:6px 14px;border-radius:var(--radius);
+    font-size:12px;letter-spacing:.04em;font-weight:500;
+    background:rgba(27,77,62,.08);color:var(--green);
+  }
+  .tag.light{background:rgba(245,241,232,.12);color:#f5f1e8}
+  h1{
+    font-size:clamp(48px,8vw,88px);
+    line-height:1.05;
+    font-weight:700;
+    letter-spacing:-.03em;
+    margin:0 0 28px;
+  }
+  h1 em{font-style:normal;color:var(--orange)}
+  h2{
+    font-size:clamp(32px,5vw,52px);
+    line-height:1.15;
+    font-weight:500; /* Bikebear: lighter H2 */
+    letter-spacing:-.025em;
+    margin:0 0 20px;
+  }
+  h3{
+    font-size:clamp(22px,2.4vw,28px);
+    font-weight:600;
+    letter-spacing:-.02em;
+    margin:0 0 12px;
+  }
+  .lead{
+    font-size:clamp(18px,1.6vw,20px);
+    color:var(--muted);
+    max-width:var(--prose);
+    margin:0 0 36px;
+    line-height:1.7;
+  }
+  .section{padding:var(--pad) 0}
+  .section.green{background:var(--green);color:#f5f1e8}
+  .section.green .lead{color:rgba(245,241,232,.72)}
+  .section.cream{background:var(--cream);color:var(--ink)}
+  .section.cream-2{background:var(--cream-2)}
+  .section.deep{background:var(--green-deep);color:#f5f1e8}
+  .section.deep .lead{color:rgba(245,241,232,.7)}
+  .kicker{
+    font-size:13px;letter-spacing:.12em;text-transform:uppercase;
+    font-weight:500;margin-bottom:16px;opacity:.55;
+  }
+
+  /* —— HERO —— */
+  .hero{
+    background:var(--green-deep);
+    color:#f5f1e8;
+    min-height:calc(100vh - 72px);
+    display:flex;align-items:center;
+    padding:clamp(72px,10vw,120px) 0;
+  }
+  .hero .grid{
+    display:grid;
+    grid-template-columns:1.15fr .85fr;
+    gap:clamp(40px,6vw,80px);
+    align-items:center;
+  }
+  @media(max-width:900px){
+    .hero .grid{grid-template-columns:1fr}
+  }
+  .hero .sub{
+    font-size:clamp(17px,1.5vw,19px);
+    color:rgba(245,241,232,.78);
+    max-width:34em;
+    margin:0 0 36px;
+    line-height:1.7;
+  }
+  .hero .actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-bottom:28px}
+  .hero .fine{
+    font-size:13px;color:rgba(245,241,232,.5);margin:0;
+  }
+  .hero-aside{
+    border:1px solid rgba(245,241,232,.12);
+    border-radius:24px;
+    padding:28px 28px 24px;
+    background:rgba(245,241,232,.04);
+  }
+  .hero-aside .row{margin-bottom:22px}
+  .hero-aside .row:last-child{margin-bottom:0}
+  .hero-aside h4{
+    margin:0 0 10px;font-size:13px;letter-spacing:.06em;
+    text-transform:uppercase;font-weight:600;opacity:.55;
+  }
+  .hero-aside ul{margin:0;padding:0;list-style:none}
+  .hero-aside li{
+    padding:8px 0;border-bottom:1px solid rgba(245,241,232,.08);
+    font-size:15px;color:rgba(245,241,232,.88);
+  }
+  .hero-aside li:last-child{border-bottom:0}
+  .hero-aside .after h4{color:#c8e6d8;opacity:1}
+  .hero-aside .divider{
+    height:1px;background:rgba(245,241,232,.12);margin:18px 0;
+    position:relative;
+  }
+  .hero-aside .divider span{
+    position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+    background:var(--green-deep);padding:0 10px;
+    font-size:11px;letter-spacing:.08em;opacity:.55;white-space:nowrap;
+  }
+
+  /* —— COMPARE (list, not cards) —— */
+  .cmp{margin-top:48px;border-top:1px solid var(--line)}
+  .cmp-row{
+    display:grid;
+    grid-template-columns:140px 1fr 28px 1fr;
+    gap:20px;
+    padding:28px 0;
+    border-bottom:1px solid var(--line);
+    align-items:start;
+  }
+  @media(max-width:800px){
+    .cmp-row{grid-template-columns:1fr;gap:10px}
+    .cmp-arrow{display:none}
+  }
+  .cmp-tag{
+    font-size:13px;font-weight:600;letter-spacing:.04em;
+    color:var(--green);padding-top:2px;
+  }
+  .cmp-now{color:var(--muted);font-size:15px}
+  .cmp-sys{color:var(--ink);font-size:15px;font-weight:500}
+  .cmp-arrow{text-align:center;opacity:.35;padding-top:2px}
+  .ic{margin-right:6px;opacity:.7}
+
+  /* —— METHOD steps (inline, not cards) —— */
+  .steps{
+    margin-top:56px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:0;
+    border-top:1px solid rgba(245,241,232,.15);
+  }
+  @media(max-width:800px){.steps{grid-template-columns:1fr}}
+  .step{
+    padding:36px 28px 8px 0;
+    border-right:1px solid rgba(245,241,232,.12);
+  }
+  .step:last-child{border-right:0;padding-right:0}
+  @media(max-width:800px){
+    .step{border-right:0;border-bottom:1px solid rgba(245,241,232,.12);padding:28px 0}
+  }
+  .step .n{
+    font-size:13px;letter-spacing:.14em;opacity:.5;margin-bottom:14px;font-weight:500;
+  }
+  .step p{margin:0;color:rgba(245,241,232,.72);font-size:15px;max-width:28em}
+
+  /* —— OFFER —— */
+  .offer-list{margin-top:48px;border-top:1px solid var(--line)}
+  .offer-item{
+    display:grid;
+    grid-template-columns:88px 1fr auto;
+    gap:24px;
+    padding:32px 0;
+    border-bottom:1px solid var(--line);
+    align-items:start;
+  }
+  @media(max-width:700px){
+    .offer-item{grid-template-columns:1fr;gap:8px}
+  }
+  .offer-day{
+    font-size:13px;font-weight:600;letter-spacing:.06em;
+    color:var(--green);opacity:.7;padding-top:4px;
+  }
+  .offer-item h3{margin-bottom:6px}
+  .offer-item p{margin:0;color:var(--muted);font-size:15px;max-width:40em}
+  .offer-meta{
+    display:flex;flex-wrap:wrap;gap:10px;margin-top:40px;align-items:center;
+  }
+  .note{
+    font-size:14px;color:var(--muted);margin-top:24px;max-width:var(--prose);
+  }
+
+  /* —— FIT —— */
+  .fit{
+    display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:48px;
+  }
+  @media(max-width:700px){.fit{grid-template-columns:1fr;gap:32px}}
+  .fit ul{margin:16px 0 0;padding:0;list-style:none}
+  .fit li{
+    padding:12px 0;border-bottom:1px solid var(--line);
+    font-size:15px;display:flex;gap:10px;
+  }
+  .fit li:last-child{border-bottom:0}
+  .fit .yes .mark{color:var(--green)}
+  .fit .no .mark{color:#a45;opacity:.8}
+  .fit h3{font-size:18px;font-weight:600}
+
+  /* —— TRUST —— */
+  .trust-grid{
+    display:grid;grid-template-columns:1.2fr .8fr;gap:64px;align-items:start;
+  }
+  @media(max-width:800px){.trust-grid{grid-template-columns:1fr;gap:40px}}
+  .portrait{
+    width:120px;height:120px;border-radius:50%;
+    object-fit:cover;background:var(--cream-2);
+    margin-bottom:20px;
+  }
+  .founder-name{font-size:22px;font-weight:600;margin:0 0 4px}
+  .founder-role{font-size:14px;opacity:.6;margin:0 0 16px}
+
+  /* —— FAQ —— */
+  details{
+    border-bottom:1px solid rgba(245,241,232,.12);
+    padding:22px 0;
+  }
+  details summary{
+    cursor:pointer;font-weight:560;font-size:17px;
+    list-style:none;display:flex;justify-content:space-between;gap:16px;
+    align-items:center;
+  }
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{
+    content:"+";font-weight:400;font-size:22px;opacity:.45;line-height:1;
+  }
+  details[open] summary::after{content:"–"}
+  details p{
+    margin:14px 0 4px;color:rgba(245,241,232,.7);
+    font-size:15px;max-width:42em;line-height:1.7;
+  }
+
+  /* —— CTA —— */
+  .cta-block{text-align:center;max-width:720px;margin:0 auto}
+  .cta-block .lead{margin-inline:auto}
+  .cta-block .actions{
+    display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:36px 0 18px;
+  }
+  .cta-block .fine{font-size:14px;opacity:.55;margin:0}
+
+  /* —— FOOTER —— */
+  footer{
+    background:var(--green-deep);color:rgba(245,241,232,.55);
+    padding:48px 0 56px;font-size:13px;
+    border-top:1px solid rgba(245,241,232,.08);
+  }
+  footer .bar{
+    display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;
+    align-items:center;
+  }
+  footer a{color:rgba(245,241,232,.75)}
+  footer a:hover{color:#fff}
+
+  /* preview banner */
+  .preview-banner{
+    background:#E87722;color:#fff;text-align:center;
+    font-size:13px;padding:8px 16px;font-weight:500;letter-spacing:.02em;
+  }
+
+  /* ===================== MOTION（Bikebear 式动效） ===================== */
+  :root{
+    --pop:cubic-bezier(.17,.67,.3,1.33);   /* 轻微回弹 */
+    --reveal-d:.4s;
+  }
+
+  /* 1) 区块进场：淡入 + 上移 16px（仅在 JS 生效时隐藏，防止无 JS 时内容消失） */
+  .motion .rv{
+    opacity:0;transform:translateY(16px);
+    transition:opacity var(--reveal-d) var(--ease),transform var(--reveal-d) var(--ease);
+    transition-delay:var(--rv-delay,0s);
+    will-change:opacity,transform;
+  }
+  .motion .rv.in{opacity:1;transform:none}
+
+  /* 2) CTA 悬停：圆形从鼠标位置 0→1 放大，带回弹 */
+  .btn{position:relative;overflow:hidden;isolation:isolate}
+  .btn::before{
+    content:"";position:absolute;z-index:-1;
+    left:var(--mx,50%);top:var(--my,50%);
+    width:var(--d,240px);height:var(--d,240px);
+    margin:calc(var(--d,240px) / -2) 0 0 calc(var(--d,240px) / -2);
+    border-radius:50%;
+    background:#c8601a;             /* 深一档的品牌橙 */
+    transform:scale(0);
+    transition:transform .45s var(--pop);
+    pointer-events:none;
+  }
+  .btn:hover::before,.btn:focus-visible::before{transform:scale(1)}
+  .btn .arr{display:inline-block;transition:transform .35s var(--pop)}
+  .btn:hover .arr{transform:translateX(4px)}
+  .btn:active{transform:translateY(0) scale(.97);transition-duration:.12s}
+
+  /* 3) Hero 下方跑马灯 */
+  .marquee{
+    background:var(--green);color:#f5f1e8;
+    overflow:hidden;white-space:nowrap;
+    border-top:1px solid rgba(245,241,232,.08);
+    border-bottom:1px solid rgba(245,241,232,.08);
+    padding:18px 0;
+    font-size:clamp(15px,1.4vw,18px);letter-spacing:.14em;font-weight:500;
+  }
+  .marquee-track{display:inline-flex;width:max-content;animation:marquee 45s linear infinite}
+  .marquee:hover .marquee-track{animation-play-state:paused}
+  .marquee-group{display:inline-flex;align-items:center;flex-shrink:0}
+  .marquee-group span{padding:0 28px;opacity:.88}
+  .marquee-group i{font-style:normal;color:var(--orange);opacity:.9}
+  @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* 4) 链接下划线从左到右长出来 */
+  .ul{
+    background-image:linear-gradient(currentColor,currentColor);
+    background-repeat:no-repeat;background-position:0 100%;
+    background-size:0% 1px;
+    padding-bottom:2px;
+    transition:background-size .35s var(--ease),opacity .2s,color .2s;
+  }
+  .ul:hover,.ul:focus-visible{background-size:100% 1px}
+  .ul.always{background-size:100% 1px}
+  .ul.always:hover{background-size:0% 1px;background-position:100% 100%}
+
+  /* FAQ 展开小动作 */
+  details summary::after{transition:transform .3s var(--pop)}
+  details[open] summary::after{transform:rotate(180deg)}
+  .motion details[open] p{animation:fadeUp .3s var(--ease)}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+  /* 5) 尊重「减少动态效果」 */
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{
+      animation-duration:.001ms !important;animation-iteration-count:1 !important;
+      transition-duration:.001ms !important;transition-delay:0s !important;
+    }
+    .motion .rv{opacity:1 !important;transform:none !important}
+    .marquee-track{animation:none !important}
+    .btn::before{display:none}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+<div class="preview-banner">预览稿 · Bikebear 原则改版 · 未上线</div>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#main" aria-label="Hunter Foo Media">
+      <img src="preview-assets/logo-light-128.png" width="44" height="44" alt="">
+      <span>Hunter Foo Media</span>
+    </a>
+    <nav aria-label="主导航">
+      <a class="ul" href="#compare">对比</a>
+      <a class="ul" href="#method">做法</a>
+      <a class="ul" href="#offer">方案</a>
+      <a class="ul" href="#about">关于</a>
+      <a class="ul" href="#faq">问答</a>
+    </nav>
+    <a class="btn btn-orange btn-sm" href="https://wa.me/60196273143">WhatsApp 预约</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 1. HERO：一句话撑满一屏 -->
+  <section class="hero">
+    <div class="wrap grid">
+      <div>
+        <div class="eyebrow"><span class="tag light">马来西亚 · 新加坡 · 服务型生意</span></div>
+        <h1>多接客户，<br><em>少做杂事。</em></h1>
+        <p class="sub">为马来西亚与新加坡的服务型生意，搭建定位、内容与跟进系统。你继续做擅长的事，获客与跟进交给流程。</p>
+        <div class="actions">
+          <a class="btn btn-orange" href="https://wa.me/60196273143">WhatsApp 预约 20 分钟免费诊断 <span class="arr">→</span></a>
+        </div>
+        <p class="fine">远程 · 中文或英文 · 资料齐备后约 28 天交付 · 不用先买软件</p>
+      </div>
+      <aside class="hero-aside" aria-label="现在与之后">
+        <div class="row">
+          <h4>现在 · 自己做</h4>
+          <ul>
+            <li>复制粘贴客户资料</li>
+            <li>一个个追进度</li>
+            <li>每天想今天发什么</li>
+          </ul>
+        </div>
+        <div class="divider"><span>先删 · 再简化 · 再自动化</span></div>
+        <div class="row after">
+          <h4>之后 · 系统接住</h4>
+          <ul>
+            <li>资料自动整理进表格</li>
+            <li>该跟进时自动提醒</li>
+            <li>30 天内容已经排好</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 跑马灯 -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-group"><span>定位</span><i>·</i><span>内容</span><i>·</i><span>跟进</span><i>·</i><span>马来西亚 / 新加坡</span><i>·</i><span>定位</span><i>·</i><span>内容</span><i>·</i><span>跟进</span><i>·</i><span>马来西亚 / 新加坡</span><i>·</i><span>定位</span><i>·</i><span>内容</span><i>·</i><span>跟进</span><i>·</i><span>马来西亚 / 新加坡</span><i>·</i></div>
+      <div class="marquee-group"><span>定位</span><i>·</i><span>内容</span><i>·</i><span>跟进</span><i>·</i><span>马来西亚 / 新加坡</span><i>·</i><span>定位</span><i>·</i><span>内容</span><i>·</i><span>跟进</span><i>·</i><span>马来西亚 / 新加坡</span><i>·</i><span>定位</span><i>·</i><span>内容</span><i>·</i><span>跟进</span><i>·</i><span>马来西亚 / 新加坡</span><i>·</i></div>
+    </div>
+  </div>
+
+  <!-- 2. COMPARE：列表对比，不要卡片墙 -->
+  <section class="section cream" id="compare">
+    <div class="wrap">
+      <div class="kicker">对比一下</div>
+      <h2>有系统和没有，差在哪</h2>
+      <p class="lead">同一个你、同样的客户，差别只在背后有没有一套流程把询问接住。</p>
+      <div class="cmp" role="table" aria-label="有无系统对比">
+        <div class="cmp-row">
+          <div class="cmp-tag">客户跟进</div>
+          <div class="cmp-now"><span class="ic">✕</span>WhatsApp 一堆聊天，靠记性追，漏一个就少一单</div>
+          <div class="cmp-arrow">→</div>
+          <div class="cmp-sys"><span class="ic">✓</span>资料进表格，该跟进时系统提醒你</div>
+        </div>
+        <div class="cmp-row">
+          <div class="cmp-tag">介绍自己</div>
+          <div class="cmp-now"><span class="ic">✕</span>别人问你做什么，讲三分钟还听不懂</div>
+          <div class="cmp-arrow">→</div>
+          <div class="cmp-sys"><span class="ic">✓</span>一句话定位，当场听懂、记得住</div>
+        </div>
+        <div class="cmp-row">
+          <div class="cmp-tag">内容</div>
+          <div class="cmp-now"><span class="ic">✕</span>发两周停两个月，每天想「今天发什么」</div>
+          <div class="cmp-arrow">→</div>
+          <div class="cmp-sys"><span class="ic">✓</span>30 天内容计划排好，照着发就行</div>
+        </div>
+        <div class="cmp-row">
+          <div class="cmp-tag">你的时间</div>
+          <div class="cmp-now"><span class="ic">✕</span>每天约一小时在复制粘贴、追进度</div>
+          <div class="cmp-arrow">→</div>
+          <div class="cmp-sys"><span class="ic">✓</span>这一小时拿回来，去见客户、做擅长的事</div>
+        </div>
+      </div>
+      <p class="note" style="margin-top:36px">不是多一堆工具，是少一堆杂事。</p>
+    </div>
+  </section>
+
+  <!-- 3. METHOD：深绿整块 -->
+  <section class="section green" id="method">
+    <div class="wrap">
+      <div class="kicker">做法</div>
+      <h2>找到你 · 选你 · 询问有人接住</h2>
+      <p class="lead">客户从「听说你」到「成为你的客户」，中间就三步。把这三步接成一条路。</p>
+      <div class="steps">
+        <div class="step">
+          <div class="n">01 · 找到你</div>
+          <h3>一句话定位</h3>
+          <p>别人一听就懂你做什么、记得住你。WhatsApp 简介、社交 bio、名片各一版。</p>
+        </div>
+        <div class="step">
+          <div class="n">02 · 选你</div>
+          <h3>能发得出去的内容</h3>
+          <p>30 天计划 + 写好的文案与短视频脚本，让人在问你之前就先信你。</p>
+        </div>
+        <div class="step">
+          <div class="n">03 · 接住</div>
+          <h3>不用你盯的跟进</h3>
+          <p>来问 → 自动回复 → 资料进表 → 提醒你跟进。线索不会丢在聊天里。</p>
+        </div>
+      </div>
+      <div class="steps" style="margin-top:48px;border-top:1px solid rgba(245,241,232,.15)">
+        <div class="step">
+          <div class="n">先删</div>
+          <h3>很多步骤根本不用做</h3>
+          <p>先把它删掉。</p>
+        </div>
+        <div class="step">
+          <div class="n">再简化</div>
+          <h3>留下来的，能不能少一半</h3>
+          <p>能用现有 WhatsApp 和表格的，就不加新工具。</p>
+        </div>
+        <div class="step">
+          <div class="n">最后才自动化</div>
+          <h3>真的每天重复的，才交给 AI</h3>
+          <p>所以你最后拿到的流程会比现在短，不会比现在多。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. OFFER -->
+  <section class="section cream-2" id="offer">
+    <div class="wrap">
+      <div class="kicker">起步方案</div>
+      <h2>「多接客户」起步方案</h2>
+      <p class="lead">资料齐备后 28 天内做完。你出 3 次线上会议，每次约 30 分钟。计时从资料齐全那天起。</p>
+
+      <div class="offer-list">
+        <div class="offer-item">
+          <div class="offer-day">约第 7 天</div>
+          <div>
+            <h3>一句话定位</h3>
+            <p>「我帮谁、解决什么、为什么是我」—— WhatsApp 简介、IG/FB bio、名片各一版。</p>
+          </div>
+          <span class="tag">交付 1</span>
+        </div>
+        <div class="offer-item">
+          <div class="offer-day">约第 14 天</div>
+          <div>
+            <h3>30 天内容计划</h3>
+            <p>12 篇写好的文案（每周 3 贴）+ 4 条 15 秒 AI Reels 脚本（每周 1 reel），照着拍就行。</p>
+          </div>
+          <span class="tag">交付 2</span>
+        </div>
+        <div class="offer-item">
+          <div class="offer-day">第 28 天</div>
+          <div>
+            <h3>一条自动跟进流程</h3>
+            <p>客户来问 → 自动回复 → 资料整理进表格 → 提醒你跟进。从你最烦的那一段开始。</p>
+          </div>
+          <span class="tag">交付 3</span>
+        </div>
+        <div class="offer-item">
+          <div class="offer-day">交付当天</div>
+          <div>
+            <h3>操作说明 + 交接</h3>
+            <p>一页说明 + 一段录屏。不懂随时 WhatsApp 问。</p>
+          </div>
+          <span class="tag">交接</span>
+        </div>
+        <div class="offer-item">
+          <div class="offer-day">交付后 30 天</div>
+          <div>
+            <h3>跟进 + 免费修改 2 次</h3>
+            <p>用的过程中有问题随时问；需要调整的，交付后 30 天内免费改 2 次，超出另议。</p>
+          </div>
+          <span class="tag">保障</span>
+        </div>
+      </div>
+
+      <div class="offer-meta">
+        <span class="tag">诊断后一页报价</span>
+        <span class="tag">无隐藏收费</span>
+        <span class="tag">不含代运营</span>
+      </div>
+      <p class="note">起步方案不含账号代运营、代发帖、代回客户。代运营另收月费，诊断时另报。</p>
+
+      <div class="fit">
+        <div class="yes">
+          <h3>适合你，如果你是</h3>
+          <ul>
+            <li><span class="mark">✓</span>已经有客户、有收入的老板或小团队</li>
+            <li><span class="mark">✓</span>房产经纪、保险、教练、顾问等靠「人」成交的生意</li>
+            <li><span class="mark">✓</span>每天被 WhatsApp、表格、追进度绑住</li>
+            <li><span class="mark">✓</span>知道要发内容，却总是断</li>
+          </ul>
+        </div>
+        <div class="no">
+          <h3>不适合，如果你是</h3>
+          <ul>
+            <li><span class="mark">✕</span>还没开始做生意，想先找方向</li>
+            <li><span class="mark">✕</span>只想要一套软件，自己慢慢研究</li>
+            <li><span class="mark">✕</span>想要「保证爆红」「保证多少单」</li>
+            <li><span class="mark">✕</span>来找工作：这里不是招聘中介</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. TRUST + FAQ -->
+  <section class="section deep" id="about">
+    <div class="wrap trust-grid">
+      <div>
+        <div class="kicker">关于</div>
+        <h2>我先自己用过，才拿来交付</h2>
+        <p class="lead" style="margin-bottom:28px">18 年人力资源与销售。2025 年起先用 AI 处理自己公司的日常，再做成可交接的流程。你看到的做法，都是我在自己生意里先跑通的。</p>
+        <p class="founder-name">Hunter Foo</p>
+        <p class="founder-role">Hunter Foo Media 创始人</p>
+        <p style="margin:0;color:rgba(245,241,232,.65);font-size:15px;max-width:36em;line-height:1.7">新加坡做过 CNC 编程，后来转招聘与销售。现在把 AI 用进真实工作，只做自己用过、有效的东西。</p>
+      </div>
+      <div id="faq">
+        <div class="kicker">常见问题</div>
+        <h2 style="font-size:clamp(24px,3vw,32px);margin-bottom:8px">你可能想问</h2>
+        <details>
+          <summary>怎么知道要多少钱？</summary>
+          <p>诊断之后给你一页报价：做什么、几天、多少钱，写清楚。没有隐藏收费。代运营另计月费，不含在起步方案里。</p>
+        </details>
+        <details>
+          <summary>不懂 AI、不懂技术，可以吗？</summary>
+          <p>可以。你只要讲清楚现在怎么做事、卡在哪。工具我来选，做好后教你用，并留录屏。</p>
+        </details>
+        <details>
+          <summary>要不要先买软件？每月订阅很多吗？</summary>
+          <p>不用先买。能用现有 WhatsApp、Google 表格的就不加新工具。真需要付费工具，事先讲清每月多少，你同意了才用。</p>
+        </details>
+        <details>
+          <summary>多久看得到效果？</summary>
+          <p>从交齐资料起：约第 7 天定位，约第 14 天内容计划，第 28 天跟进流程。客户会不会变多，取决于你有没有照着发、有没有跟进。我保证流程能用，不乱承诺单量。</p>
+        </details>
+        <details>
+          <summary>人在新加坡或不在吉隆坡，可以做吗？</summary>
+          <p>可以，全部远程。马来西亚、新加坡同一套服务。中文或英文都可以。</p>
+        </details>
+        <details>
+          <summary>做完之后会帮我代运营吗？</summary>
+          <p>交付后 30 天跟进，期内免费修改 2 次。起步方案不含代发帖、代回客户、账号代运营。长期代运营另收月费，诊断时另报。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. CTA -->
+  <section class="section cream" id="cta">
+    <div class="wrap">
+      <div class="cta-block">
+        <div class="kicker" style="text-align:center">下一步</div>
+        <h2>20 分钟，知道你该先做哪一件</h2>
+        <p class="lead">免费，不用准备资料。聊完不合适，我会直接说。</p>
+        <div class="actions">
+          <a class="btn btn-orange" href="https://wa.me/60196273143">WhatsApp +60 19-627 3143 <span class="arr">→</span></a>
+        </div>
+        <p class="fine">或发邮件 <a class="ul always" href="mailto:hello@hunterfoomedia.com">hello@hunterfoomedia.com</a></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap bar">
+    <div>
+      <strong style="color:#f5f1e8;font-weight:600">Hunter Foo Media</strong><br>
+      马来西亚工作室 · 远程服务马来西亚与新加坡
+    </div>
+    <div style="text-align:right">
+      <a class="ul" href="https://wa.me/60196273143">WhatsApp +60 19-627 3143</a><br>
+      <a class="ul" href="mailto:hello@hunterfoomedia.com">hello@hunterfoomedia.com</a>
+    </div>
+  </div>
+</footer>
+
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // CTA 圆形从鼠标位置展开
+  document.querySelectorAll('.btn').forEach(function(b){
+    function size(){ var r=b.getBoundingClientRect(); b.style.setProperty('--d', (Math.hypot(r.width,r.height)*2.1)+'px'); }
+    size(); window.addEventListener('resize', size);
+    b.addEventListener('pointerenter', function(e){
+      var r=b.getBoundingClientRect();
+      b.style.setProperty('--mx', (e.clientX-r.left)+'px');
+      b.style.setProperty('--my', (e.clientY-r.top)+'px');
+    });
+  });
+
+  if (reduce || !('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('motion');
+
+  // 进场元素（不在 main 外的元素不处理）
+  var sel = [
+    '.hero .eyebrow','.hero h1','.hero .sub','.hero .actions','.hero .fine','.hero-aside',
+    '.kicker','h2','.lead','.cmp-row','.note','.step','.offer-item','.offer-meta',
+    '.fit > div','.founder-name','.founder-role','.trust-grid p','details','.cta-block .actions','.cta-block .fine'
+  ].join(',');
+  document.querySelectorAll(sel).forEach(function(el){
+    if (el.closest('.rv') || !el.closest('main')) return;
+    el.classList.add('rv');
+  });
+
+  // 同一批进入视口的元素按顺序错开 60ms（最多 5 级），单个进来的立即出现
+  var io = new IntersectionObserver(function(entries){
+    var batch = entries.filter(function(en){ return en.isIntersecting; })
+      .sort(function(a,b){ return a.boundingClientRect.top - b.boundingClientRect.top; });
+    batch.forEach(function(en,i){
+      en.target.style.setProperty('--rv-delay', (Math.min(i,5)*0.06)+'s');
+      en.target.classList.add('in');
+      io.unobserve(en.target);
+    });
+  }, {rootMargin:'0px 0px -8% 0px', threshold:0.12});
+  document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+})();
+</script>
+</body>
+</html>
