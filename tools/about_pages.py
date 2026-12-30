@@ -6,11 +6,17 @@ def _main(h):
     rows = "".join("<tr><th scope=\"row\">%s</th><td>%s</td></tr>" % r for r in h["rows"])
     return ('\n<section class="wrap page-intro">\n<p class="eyebrow"><i></i>%s</p>\n<h1>%s</h1>\n<p class="lede lede-line">%s</p>\n<p class="lede">%s</p>\n<p class="lede lede-fde">%s</p>\n</section>\n'
             '<section class="paper"><div class="wrap section prose">\n<h2>%s</h2>\n<table class="biz-id">%s</table>\n'
-            '<h2>%s</h2>\n<p>%s</p>\n</div></section>\n'
+            '<h2>%s</h2>\n<p>%s</p>\n' + ABOUT_LINKS[h["_k"]] + '</div></section>\n'
             '<section class="wrap section contact" id="contact"><p class="eyebrow"><i></i>%s</p><div class="contact-row"><h2>%s</h2><div class="contact-actions">'
             '<a class="button whatsapp" href="https://wa.me/60196273143" target="_blank" rel="noopener noreferrer">WhatsApp +60196273143 <span aria-hidden="true">↗</span></a>'
             '<!--email_off--><a class="email-link" href="mailto:hello@hunterfoomedia.com">hello@hunterfoomedia.com <span aria-hidden="true">↗</span></a><!--/email_off--></div></div></section>\n'
             ) % (h["eyebrow"], h["h1"], LINE[h["_k"]], h["lede"], h["fde"], h["idh"], rows, h["founderh"], h["founder"], h["next"], h["cta"])
+
+ABOUT_LINKS = {
+ "en": '<p class="hm-links"><a class="hm-link" href="/ai-agency-kuala-lumpur/">AI agency in Kuala Lumpur →</a><a class="hm-link" href="/ai-agency-singapore/">AI agency for Singapore SMEs →</a><a class="hm-link" href="/ai-automation-malaysia/">AI automation for Malaysian SMEs →</a><a class="hm-link" href="/custom-ai-development/">Custom AI development in Malaysia →</a></p>\n',
+ "zh": '<p class="hm-links"><a class="hm-link" href="/ai-agency-kuala-lumpur/">吉隆坡 AI 公司 →</a><a class="hm-link" href="/ai-agency-singapore/">为新加坡中小企业提供 AI 服务 →</a><a class="hm-link" href="/ai-automation-malaysia/">马来西亚中小企业 AI 自动化 →</a><a class="hm-link" href="/custom-ai-development/">马来西亚定制 AI 系统开发 →</a></p>\n',
+ "ms": '<p class="hm-links"><a class="hm-link" href="/ai-agency-kuala-lumpur/">Agensi AI di Kuala Lumpur →</a><a class="hm-link" href="/ai-agency-singapore/">Agensi AI untuk PKS Singapura →</a><a class="hm-link" href="/ai-automation-malaysia/">Automasi AI untuk PKS Malaysia →</a><a class="hm-link" href="/custom-ai-development/">Pembangunan sistem AI di Malaysia →</a></p>\n',
+}
 
 def _rows(l):
     return [(l[0], "HF Media Solution"), (l[1], "Hunter Foo Media"), (l[2], "IP0633909-U"), (l[3], l[4]),

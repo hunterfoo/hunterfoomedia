@@ -140,6 +140,9 @@ def _main(k):
     o.append('<section class="paper hm-sec" id="services"><div class="wrap section"><p class="pd-kicker">%s</p><h2 class="hm-h2">%s</h2>'
              '<ol class="hm-cards hm-cards-light hm-cards-5 hm-svc">%s</ol>'
              '<p class="hm-demo"><a class="button" href="/demo/">%s <span aria-hidden="true">→</span></a></p></div></section>\n' % (x["sve"], x["svh"], cards, x["demo"]))
+    o[-1] = o[-1][:-len('</div></section>\n')] + '<p class="hm-links">' + "".join(
+        '<a class="hm-link" href="%s">%s →</a>' % (PAGES[key]["path"], html.escape(PAGES[key]["text"][k][0]))
+        for key in ("kl", "sg", "automation", "custom")) + '</p></div></section>\n'
     chips = lambda a, b: "".join('<span class="hm-chip">%s</span>' % s["six"][i][0] for i in range(a, b))
     o.append('<section class="wrap section hm-sec hm-dark" id="six"><p class="eyebrow"><i></i>%s</p><h2 class="hm-h2">%s</h2>'
              '<p class="hm-six-l">%s</p><div class="hm-chips">%s</div><p class="hm-six-l">%s</p><div class="hm-chips">%s</div>'

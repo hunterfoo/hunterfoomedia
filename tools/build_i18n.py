@@ -61,6 +61,8 @@ ORG = {"@type": ["Organization", "ProfessionalService"], "@id": D + "/#organizat
                   "https://x.com/hunterfooai"],
        "hasMap": "https://www.google.com/maps?cid=9207095679025059965",
        "geo": {"@type": "GeoCoordinates", "latitude": 3.108995, "longitude": 101.702564},
+       "knowsAbout": ["AI agency", "AI automation for SMEs", "Forward Deployed Engineer (FDE)", "custom AI development",
+                      "WhatsApp AI automation", "Google Business Profile management"],
        "founder": {"@id": D + "/#founder"},
        "contactPoint": [{"@type": "ContactPoint", "telephone": "+60 19-627 3143", "email": "hello@hunterfoomedia.com",
                          "contactType": "customer service", "url": "https://wa.me/60196273143",

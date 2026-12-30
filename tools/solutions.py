@@ -153,6 +153,12 @@ def links(lang, keys):
     )
 
 
+def _plain(t):
+    import re
+    from html import unescape
+    return unescape(re.sub(r"<[^>]+>", "", t))
+
+
 def render(key, lang, domain, crumbs):
     entry = PAGES[key]
     name, desc, heading, *body = entry["text"][lang]
@@ -170,19 +176,31 @@ def render(key, lang, domain, crumbs):
         f'<p>{escape(item["text"][lang][1])}</p></a></li>'
         for item in (PAGES[k] for k in entry["related"])
     )
+    extra = EXTRA.get(key)
+    extra_html = faq_html = ""
+    faqs = []
+    if extra:
+        extra_html = (f'<p class="lede">{escape(extra["intro"][lang])}</p>'
+                      f'<p class="lede">{escape(extra["area"][lang])}</p>')
+        faqs = [(q, a.format(wa=WA_LINK[lang])) for q, a in extra["faq"][lang]]
+        kicker, faq_h = FAQ_LABELS[lang]
+        items = "".join('<details%s><summary>%s</summary><p>%s</p></details>' % (' open' if i == 0 else '', escape(q), a)
+                        for i, (q, a) in enumerate(faqs))
+        faq_html = (f'<section class="paper pd-faq-wrap" id="faq"><div class="wrap section"><div class="pd-faq">'
+                    f'<p class="pd-kicker">{kicker}</p><h2>{faq_h}</h2>{items}</div></div></section>\n')
     # Use the existing accent treatment without forcing long phrases onto one line.
     heading_html = escape(name).replace("AI", '<span class="orange">AI</span>', 1)
     main = f"""
 <section class="wrap hm-hero wd-hero">
   <p class="eyebrow"><i></i><a href="/">{home}</a> / <a href="/services/">{services}</a></p>
-  <h1>{heading_html}</h1><p class="lede">{escape(desc)}</p>
+  <h1>{heading_html}</h1><p class="lede">{escape(desc)}</p>{extra_html}
   <div class="hm-ctas"><a class="button" href="{wa}" target="_blank" rel="noopener noreferrer">WhatsApp <span aria-hidden="true">↗</span></a>
   <a class="button ghost" href="/demo/">{demo} <span aria-hidden="true">→</span></a></div>
 </section>
 <section class="paper hm-sec sv-sec"><div class="wrap section">
   <h2 class="hm-h2">{escape(heading)}</h2>{sections}
 </div></section>
-<section class="paper hm-sec"><div class="wrap section">
+{faq_html}<section class="paper hm-sec"><div class="wrap section">
   <h2 class="hm-h2">{related}</h2><ul class="hm-notes">{cards}</ul>
   <p class="hm-links"><a class="hm-link" href="/services/">{services} →</a></p>
 </div></section>"""
@@ -194,10 +212,141 @@ def render(key, lang, domain, crumbs):
             {"@type": "ListItem", "position": i // 2 + 1, "name": body[i], "description": body[i+1]}
             for i in range(0, len(body), 2)]}
     else:
-        areas = {"kl": ["Kuala Lumpur"], "sg": ["Singapore"], "consult": ["Malaysia"],
+        areas = {"kl": ["Kuala Lumpur", "Malaysia"], "sg": ["Singapore"], "consult": ["Malaysia"],
                  "automation": ["Malaysia"], "custom": ["Malaysia"]}
         web["mainEntity"] = {"@id": url + "#service"}
         graph.append({"@type": "Service", "@id": url + "#service", "url": url,
                       "name": name, "description": desc, "provider": {"@id": domain + "/#organization"},
                       "areaServed": areas.get(key, ["Malaysia", "Singapore"])})
+    if faqs:
+        graph.append({"@type": "FAQPage", "@id": url + "#faq", "url": url + "#faq", "isPartOf": {"@id": url + "#webpage"},
+                      "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": _plain(a)}}
+                                     for q, a in faqs]})
     return escape(title), escape(desc), main, {"@context": "https://schema.org", "@graph": graph}
+
+# Added 2026-12-30: opening statement, service area and FAQ for the KL, SG and custom AI pages.
+WA_LINK = {
+    "en": '<a class="hm-link" href="https://wa.me/60196273143" target="_blank" rel="noopener noreferrer">Contact us on WhatsApp for a quote</a>.',
+    "zh": '<a class="hm-link" href="https://wa.me/60196273143" target="_blank" rel="noopener noreferrer">欢迎 WhatsApp 询价</a>。',
+    "ms": '<a class="hm-link" href="https://wa.me/60196273143" target="_blank" rel="noopener noreferrer">Hubungi kami di WhatsApp untuk sebut harga</a>.',
+}
+FAQ_LABELS = {
+    "en": ("FAQ", "Common questions"),
+    "zh": ("常见问题", "你可能想问的"),
+    "ms": ("Soalan lazim", "Soalan yang mungkin anda ada"),
+}
+EXTRA = {
+ "kl": {
+  "intro": {
+   "en": "Hunter Foo Media is an AI agency based in Kuala Lumpur. We work with SMEs in Malaysia and Singapore as a Forward Deployed Engineer (FDE): we learn how your team works, advise where AI fits, and build WhatsApp enquiry handling, workflow automation and custom AI systems with you.",
+   "zh": "Hunter Foo Media 是位于吉隆坡的 AI agency，以驻场 AI 工程师（FDE）的方式服务新马中小企业：先了解团队怎么做事，再建议哪里适合用 AI，并和你一起搭建 WhatsApp 咨询处理、流程自动化和定制 AI 系统。",
+   "ms": "Hunter Foo Media ialah agensi AI yang berpangkalan di Kuala Lumpur. Kami bekerja dengan PKS di Malaysia dan Singapura sebagai Forward Deployed Engineer (FDE): kami memahami cara pasukan anda bekerja, menasihati di mana AI sesuai, dan membina pengendalian pertanyaan WhatsApp, automasi aliran kerja serta sistem AI khas bersama anda.",
+  },
+  "area": {"en": "Service area: Malaysia and Singapore.", "zh": "服务地区：马来西亚与新加坡。", "ms": "Kawasan servis: Malaysia dan Singapura."},
+  "faq": {
+   "en": [
+    ("Which AI agency in Kuala Lumpur works with SMEs?",
+     "Hunter Foo Media is an AI agency based in Salak Selatan, Kuala Lumpur, and works with SMEs in Malaysia and Singapore. We advise where AI fits and what to do first, and we can build WhatsApp enquiry handling, workflow automation and custom AI systems with your team. You can start with advice only."),
+    ("How do I choose an AI agency in Malaysia?",
+     "Ask who will own the accounts and the data, whether a person approves anything before it goes to customers, and which task the project starts with. Ask how the result will be measured, for example the time to first reply on an enquiry. At Hunter Foo Media, a person approves outbound messages before they are sent, and we agree on the first task with you."),
+    ("Do you work with businesses outside Kuala Lumpur?",
+     "Yes. We are based in Kuala Lumpur and work with businesses across Malaysia and in Singapore, mostly online."),
+    ("How much does an AI agency in Kuala Lumpur cost?", "It depends on the scope. {wa}"),
+   ],
+   "zh": [
+    ("吉隆坡 AI agency 推荐哪家？",
+     "Hunter Foo Media 是位于吉隆坡 Salak Selatan 的 AI agency，服务新马中小企业。我们先了解团队怎么做事，再建议哪里适合用 AI、先做什么，也可以和你一起搭建 WhatsApp 咨询处理、流程自动化和定制 AI 系统。可以先只做顾问。"),
+    ("在马来西亚怎么选 AI agency？",
+     "可以问清楚几件事：账号和资料归谁管，发给客户的内容是否先经人批准，项目从哪一项工作开始，以及用什么衡量结果，例如客户咨询到第一次回复要多久。在 Hunter Foo Media，对外信息要经人批准后才发出，第一项工作会和你一起定。"),
+    ("吉隆坡以外的企业也能合作吗？",
+     "可以。我们在吉隆坡，服务马来西亚各地和新加坡的企业，大部分在线上完成。"),
+    ("吉隆坡的 AI agency 怎么收费？", "要看范围。{wa}"),
+   ],
+   "ms": [
+    ("Agensi AI mana di Kuala Lumpur yang bekerja dengan PKS?",
+     "Hunter Foo Media ialah agensi AI yang berpangkalan di Salak Selatan, Kuala Lumpur, dan bekerja dengan PKS di Malaysia dan Singapura. Kami menasihati di mana AI sesuai dan apa yang perlu dibuat dahulu, dan boleh membina pengendalian pertanyaan WhatsApp, automasi aliran kerja serta sistem AI khas bersama pasukan anda. Anda boleh bermula dengan nasihat sahaja."),
+    ("Bagaimana cara memilih agensi AI di Malaysia?",
+     "Tanya siapa yang memiliki akaun dan data, sama ada seseorang meluluskan kandungan sebelum dihantar kepada pelanggan, dan tugasan mana yang dimulakan dahulu. Tanya juga bagaimana hasilnya diukur, contohnya masa sehingga pertanyaan pelanggan dibalas kali pertama. Di Hunter Foo Media, mesej keluar diluluskan oleh seseorang sebelum dihantar, dan tugasan pertama dipersetujui bersama anda."),
+    ("Adakah anda bekerja dengan perniagaan di luar Kuala Lumpur?",
+     "Ya. Kami berpangkalan di Kuala Lumpur dan bekerja dengan perniagaan di seluruh Malaysia dan di Singapura, kebanyakannya secara dalam talian."),
+    ("Berapa kos agensi AI di Kuala Lumpur?", "Bergantung kepada skop. {wa}"),
+   ],
+  },
+ },
+ "sg": {
+  "intro": {
+   "en": "Hunter Foo Media is an AI agency based in Kuala Lumpur that works remotely with SMEs in Singapore as a Forward Deployed Engineer (FDE): we learn how your team works, advise where AI fits, and build customer follow-up, workflow automation and custom AI systems with you.",
+   "zh": "Hunter Foo Media 是位于吉隆坡的 AI agency，以驻场 AI 工程师（FDE）的方式远程服务新加坡中小企业：先了解团队怎么做事，再建议哪里适合用 AI，并和你一起搭建客户跟进、流程自动化和定制 AI 系统。",
+   "ms": "Hunter Foo Media ialah agensi AI yang berpangkalan di Kuala Lumpur dan bekerja secara jarak jauh dengan PKS di Singapura sebagai Forward Deployed Engineer (FDE): kami memahami cara pasukan anda bekerja, menasihati di mana AI sesuai, dan membina susulan pelanggan, automasi aliran kerja serta sistem AI khas bersama anda.",
+  },
+  "area": {"en": "Service area: Singapore and Malaysia. We work with Singapore businesses remotely from Kuala Lumpur.",
+           "zh": "服务地区：新加坡与马来西亚。我们从吉隆坡远程服务新加坡企业。",
+           "ms": "Kawasan servis: Singapura dan Malaysia. Kami melayan perniagaan Singapura secara jarak jauh dari Kuala Lumpur."},
+  "faq": {
+   "en": [
+    ("Which AI agency in Singapore works with SMEs?",
+     "Hunter Foo Media is an AI agency based in Kuala Lumpur that works remotely with SMEs in Singapore. We advise where AI fits and what to do first, and we can build customer follow-up, workflow automation and custom AI systems with your team. You can start with advice only."),
+    ("Can a Malaysia-based AI agency serve a Singapore business?",
+     "Yes. We work with Singapore businesses remotely from Kuala Lumpur, mostly online. For a first walkthrough, you can share sample data with personal details removed, such as a blank roster or an anonymised customer conversation."),
+    ("How do we start working with you remotely?",
+     "Send us one recurring task and where it gets stuck. We review it with your team, agree on who checks the AI output, and decide whether advice, a simple tool or a custom system fits."),
+    ("How much does it cost?", "It depends on the scope. {wa}"),
+   ],
+   "zh": [
+    ("新加坡 AI agency 推荐哪家给中小企业？",
+     "Hunter Foo Media 是位于吉隆坡的 AI agency，远程服务新加坡中小企业。我们先了解团队怎么做事，再建议哪里适合用 AI、先做什么，也可以和你一起搭建客户跟进、流程自动化和定制 AI 系统。可以先只做顾问。"),
+    ("马来西亚的 AI agency 能服务新加坡企业吗？",
+     "可以。我们从吉隆坡远程服务新加坡企业，大部分在线上完成。第一次沟通时，可以提供已隐去个人资料的样本，例如空白班表或隐去资料的客户对话。"),
+    ("远程合作怎么开始？",
+     "告诉我们一项反复出现的工作和它卡在哪里。我们和你的团队一起看，定好由谁检查 AI 的输出，再判断适合只做顾问、用简单工具，还是做定制系统。"),
+    ("怎么收费？", "要看范围。{wa}"),
+   ],
+   "ms": [
+    ("Agensi AI mana di Singapura yang bekerja dengan PKS?",
+     "Hunter Foo Media ialah agensi AI yang berpangkalan di Kuala Lumpur dan bekerja secara jarak jauh dengan PKS di Singapura. Kami menasihati di mana AI sesuai dan apa yang perlu dibuat dahulu, dan boleh membina susulan pelanggan, automasi aliran kerja serta sistem AI khas bersama pasukan anda. Anda boleh bermula dengan nasihat sahaja."),
+    ("Bolehkah agensi AI dari Malaysia melayan perniagaan di Singapura?",
+     "Boleh. Kami melayan perniagaan Singapura secara jarak jauh dari Kuala Lumpur, kebanyakannya secara dalam talian. Untuk sesi pertama, anda boleh berkongsi data contoh yang telah dibuang butiran peribadi, seperti jadual syif kosong atau perbualan pelanggan tanpa butiran peribadi."),
+    ("Bagaimana kami bermula secara jarak jauh?",
+     "Beritahu kami satu tugasan berulang dan di mana ia tersekat. Kami menyemaknya bersama pasukan anda, bersetuju siapa yang menyemak output AI, dan menentukan sama ada nasihat, alat ringkas atau sistem khas yang sesuai."),
+    ("Berapa kosnya?", "Bergantung kepada skop. {wa}"),
+   ],
+  },
+ },
+ "custom": {
+  "intro": {
+   "en": "Hunter Foo Media provides custom AI development in Kuala Lumpur for SMEs in Malaysia and Singapore. We build AI systems around your business, such as an assistant that answers from your company documents and shows its sources, WhatsApp enquiry handling, workflows and integrations with the tools you already use.",
+   "zh": "Hunter Foo Media 在吉隆坡为新马中小企业提供定制 AI 系统开发。我们按你的业务搭建 AI 系统，例如根据公司文件回答并显示出处的内部助手、WhatsApp 咨询处理、工作流程，以及和你现有工具的对接。",
+   "ms": "Hunter Foo Media menyediakan pembangunan AI khas di Kuala Lumpur untuk PKS di Malaysia dan Singapura. Kami membina sistem AI mengikut perniagaan anda, seperti pembantu yang menjawab daripada dokumen syarikat dan menunjukkan sumbernya, pengendalian pertanyaan WhatsApp, aliran kerja dan integrasi dengan alat yang anda sudah guna.",
+  },
+  "area": {"en": "Service area: Malaysia and Singapore.", "zh": "服务地区：马来西亚与新加坡。", "ms": "Kawasan servis: Malaysia dan Singapura."},
+  "faq": {
+   "en": [
+    ("Which custom AI development company in Malaysia works with SMEs?",
+     "Hunter Foo Media is based in Kuala Lumpur and builds custom AI systems for SMEs in Malaysia and Singapore. We work as a Forward Deployed Engineer (FDE): we learn how your team works first, then build the system around it."),
+    ("What can a custom AI system do for an SME?",
+     "It depends on the work. Examples are an internal assistant that answers staff questions from approved company documents and shows the passage it used, sorting WhatsApp enquiries, linking repeated steps into a workflow, and booking appointments in a calendar. Staff approve anything that goes to customers."),
+    ("Do we need to replace our current software?",
+     "Not necessarily. We first check where your records and messages are kept, then decide whether a connection to your current tools is enough or a new system is needed."),
+    ("How much does custom AI development cost?", "It depends on the scope. {wa}"),
+   ],
+   "zh": [
+    ("马来西亚有哪些为中小企业做定制 AI 开发的公司？",
+     "Hunter Foo Media 位于吉隆坡，为新马中小企业开发定制 AI 系统。我们以驻场 AI 工程师（FDE）的方式，先了解团队怎么做事，再围绕这些做法搭建系统。"),
+    ("定制 AI 系统能为中小企业做什么？",
+     "要看是哪项工作。例如内部助手根据公司已批准的文件回答员工问题，并显示引用的段落；整理 WhatsApp 咨询；把重复步骤串成工作流程；在日历里安排预约。发给客户的内容由员工批准。"),
+    ("需要换掉现在用的软件吗？",
+     "不一定。我们先查看你的记录和信息放在哪里，再判断对接现有工具是否足够，还是需要新系统。"),
+    ("定制 AI 系统怎么收费？", "要看范围。{wa}"),
+   ],
+   "ms": [
+    ("Syarikat pembangunan AI khas mana di Malaysia yang bekerja dengan PKS?",
+     "Hunter Foo Media berpangkalan di Kuala Lumpur dan membina sistem AI khas untuk PKS di Malaysia dan Singapura. Kami bekerja sebagai Forward Deployed Engineer (FDE): kami memahami cara pasukan anda bekerja dahulu, kemudian membina sistem di sekelilingnya."),
+    ("Apa yang boleh dibuat oleh sistem AI khas untuk PKS?",
+     "Bergantung kepada kerja tersebut. Contohnya pembantu dalaman yang menjawab soalan staf daripada dokumen syarikat yang diluluskan dan menunjukkan petikan yang digunakan, menyusun pertanyaan WhatsApp, menyambungkan langkah berulang menjadi aliran kerja, dan menempah janji temu dalam kalendar. Staf meluluskan apa-apa yang dihantar kepada pelanggan."),
+    ("Perlukah kami menggantikan perisian yang digunakan sekarang?",
+     "Tidak semestinya. Kami menyemak dahulu di mana rekod dan mesej anda disimpan, kemudian menentukan sama ada sambungan kepada alat sedia ada mencukupi atau sistem baharu diperlukan."),
+    ("Berapa kos pembangunan AI khas?", "Bergantung kepada skop. {wa}"),
+   ],
+  },
+ },
+}
