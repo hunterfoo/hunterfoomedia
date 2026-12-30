@@ -1068,7 +1068,206 @@ ART8 = {"slug": "when-ai-says-done-three-checks-for-smes", "date": "2026-12-22",
          "wa": "Hai Hunter, saya baca catatan anda tentang aliran kerja AI yang melaporkan selesai. Perniagaan kami: ____", "cta_note": "Nombor Malaysia +60196273143. Bahasa Inggeris atau Cina. Yuran melalui sebut harga bertulis."}}
 
 
+
+# Note published 2026-12-30: How to choose an AI agency in Malaysia (EN approved text; ZH/MS translations).
+_KL = '<a href="/ai-agency-kuala-lumpur/">%s</a>'
+_CO = '<a href="/ai-consulting-malaysia/">%s</a>'
+_CU = '<a href="/custom-ai-development/">%s</a>'
+
+ART9_EN = """
+<p>These are the questions I would ask before signing with any AI agency, including us.</p>
+
+<h2>1. Who owns the accounts and the data?</h2>
+<p>Your WhatsApp Business account, website, domain, Google Business Profile and customer records should be registered under your business, not the agency's. If the agency holds them, changing vendors later becomes hard.</p>
+<p>Ask:</p>
+<ul>
+<li>Which accounts will be created, and under whose business name?</li>
+<li>Where will customer data be stored, and who can access it?</li>
+<li>If we stop working together, what do we keep, and how do we get our data out?</li>
+</ul>
+
+<h2>2. Who approves what goes to customers?</h2>
+<p>AI can draft a reply, a quote or a post. Someone in your business should decide what is sent.</p>
+<p>Ask:</p>
+<ul>
+<li>Does a person approve messages before they reach customers?</li>
+<li>What happens when the AI is unsure or gets a question it cannot answer?</li>
+<li>Who on our team handles those cases?</li>
+</ul>
+
+<h2>3. Which task do we start with?</h2>
+<p>A first project should be one recurring task that takes staff time today, such as answering the same WhatsApp questions, preparing quotes, or putting together a weekly report.</p>
+<p>Ask:</p>
+<ul>
+<li>Which task do you suggest we start with, and why that one?</li>
+<li>What do you need from us to set it up?</li>
+<li>What will not be automated, and why?</li>
+</ul>
+
+<h2>4. How will we know it worked?</h2>
+<p>Record a few numbers before the project starts, then compare them after. Examples:</p>
+<ul>
+<li>Time from a customer enquiry to the first reply</li>
+<li>Number of enquiries or orders handled per week</li>
+<li>Hours spent on a weekly or monthly report</li>
+</ul>
+<p>Ask the agency to agree on these measures and a review date before work starts.</p>
+
+<h2>5. Who looks after it after launch?</h2>
+<p>Customer questions, prices and staff change. Someone needs to update the AI's information and check its answers.</p>
+<p>Ask:</p>
+<ul>
+<li>Who updates the information the AI uses?</li>
+<li>How will we hear about errors?</li>
+<li>What support is included after launch?</li>
+</ul>
+
+<h2>6. What does it cost, and what is included?</h2>
+<p>Ask for the scope in writing: what is built, what is maintained, and what costs extra. Prices depend on scope, so compare what each quote includes.</p>
+
+<h2>Where Hunter Foo Media fits</h2>
+<p>Hunter Foo Media is an AI agency based in Kuala Lumpur, working with SMEs in Malaysia and Singapore as a Forward Deployed Engineer (FDE). We start by learning how your team works, then advise where AI fits and what to do first. You can start with advice only. Anything that goes out to customers is approved by a person first.</p>
+<p>If you want to talk through one task in your business, contact us on WhatsApp at +60 19-627 3143 for a quote.</p>
+<p>Related pages: %s, %s, %s.</p>
+""" % (_KL % "AI agency in Kuala Lumpur", _CO % "AI consulting in Malaysia", _CU % "Custom AI development in Malaysia")
+
+ART9_ZH = """
+<p>以下是我在和任何 AI agency 签约之前会问的问题，包括我们自己。</p>
+
+<h2>1. 账号和资料归谁所有？</h2>
+<p>你的 WhatsApp Business 账号、网站、域名、Google Business Profile 和客户记录，应该登记在你的企业名下，而不是 agency 名下。如果这些在 agency 手里，以后换服务商会很麻烦。</p>
+<p>可以问：</p>
+<ul>
+<li>会开哪些账号？登记在哪家企业名下？</li>
+<li>客户资料存在哪里？谁能访问？</li>
+<li>如果停止合作，我们能保留什么？怎么把资料拿回来？</li>
+</ul>
+
+<h2>2. 发给客户的内容由谁批准？</h2>
+<p>AI 可以起草回复、报价或帖子。发什么，应该由你企业里的人决定。</p>
+<p>可以问：</p>
+<ul>
+<li>信息发给客户之前，有没有人批准？</li>
+<li>AI 不确定，或者遇到答不了的问题时，会怎么处理？</li>
+<li>这些情况由我们团队里的谁接手？</li>
+</ul>
+
+<h2>3. 从哪一项工作开始？</h2>
+<p>第一个项目应该是一项现在就占用员工时间的重复工作，例如回答同样的 WhatsApp 问题、准备报价，或者整理每周报告。</p>
+<p>可以问：</p>
+<ul>
+<li>你建议我们从哪一项工作开始？为什么是这一项？</li>
+<li>设置时需要我们提供什么？</li>
+<li>哪些不会自动化？为什么？</li>
+</ul>
+
+<h2>4. 怎么知道有没有效果？</h2>
+<p>项目开始前先记下几个数字，之后再比较。例如：</p>
+<ul>
+<li>客户咨询到第一次回复要多久</li>
+<li>每周处理多少咨询或订单</li>
+<li>每周或每月报告要花几个小时</li>
+</ul>
+<p>开工前，请 agency 一起定好这些衡量方式和复查日期。</p>
+
+<h2>5. 上线后由谁负责？</h2>
+<p>客户的问题、价格和员工都会变。需要有人更新 AI 使用的资料，并检查它的回答。</p>
+<p>可以问：</p>
+<ul>
+<li>谁负责更新 AI 使用的资料？</li>
+<li>出错时，我们怎么知道？</li>
+<li>上线后包含哪些支持？</li>
+</ul>
+
+<h2>6. 费用多少？包含什么？</h2>
+<p>请对方书面写清范围：建什么、维护什么、哪些另外收费。价格取决于范围，所以要比较每份报价包含什么。</p>
+
+<h2>Hunter Foo Media 怎么做</h2>
+<p>Hunter Foo Media 是位于吉隆坡的 AI agency，以驻场 AI 工程师（FDE）的方式服务新马中小企业。我们先了解你的团队怎么做事，再建议哪里适合用 AI、先做什么。可以先只做顾问。任何发给客户的内容，都先由人批准。</p>
+<p>如果你想谈谈企业里的一项工作，欢迎 WhatsApp +60 19-627 3143 询价。</p>
+<p>相关页面：%s、%s、%s。</p>
+""" % (_KL % "吉隆坡 AI 公司", _CO % "马来西亚 AI 顾问服务", _CU % "马来西亚定制 AI 系统开发")
+
+ART9_MS = """
+<p>Ini soalan yang saya akan tanya sebelum menandatangani perjanjian dengan mana-mana agensi AI, termasuk kami.</p>
+
+<h2>1. Siapa yang memiliki akaun dan data?</h2>
+<p>Akaun WhatsApp Business, laman web, domain, Google Business Profile dan rekod pelanggan anda patut didaftarkan di bawah perniagaan anda, bukan di bawah agensi. Jika agensi yang memegangnya, menukar vendor kemudian menjadi sukar.</p>
+<p>Tanya:</p>
+<ul>
+<li>Akaun mana yang akan dibuka, dan di bawah nama perniagaan siapa?</li>
+<li>Di mana data pelanggan akan disimpan, dan siapa boleh mengaksesnya?</li>
+<li>Jika kami berhenti bekerjasama, apa yang kami kekalkan, dan bagaimana kami mendapatkan semula data kami?</li>
+</ul>
+
+<h2>2. Siapa yang meluluskan apa yang dihantar kepada pelanggan?</h2>
+<p>AI boleh menyediakan draf balasan, sebut harga atau hantaran. Seseorang dalam perniagaan anda patut memutuskan apa yang dihantar.</p>
+<p>Tanya:</p>
+<ul>
+<li>Adakah seseorang meluluskan mesej sebelum sampai kepada pelanggan?</li>
+<li>Apa yang berlaku apabila AI tidak pasti atau menerima soalan yang tidak dapat dijawabnya?</li>
+<li>Siapa dalam pasukan kami yang mengendalikan kes tersebut?</li>
+</ul>
+
+<h2>3. Tugasan mana yang kami mulakan dahulu?</h2>
+<p>Projek pertama patut berupa satu tugasan berulang yang hari ini mengambil masa staf, seperti menjawab soalan WhatsApp yang sama, menyediakan sebut harga, atau menyusun laporan mingguan.</p>
+<p>Tanya:</p>
+<ul>
+<li>Tugasan mana yang anda cadangkan kami mulakan, dan mengapa tugasan itu?</li>
+<li>Apa yang anda perlukan daripada kami untuk menyediakannya?</li>
+<li>Apa yang tidak akan diautomasikan, dan mengapa?</li>
+</ul>
+
+<h2>4. Bagaimana kami tahu ia berkesan?</h2>
+<p>Catat beberapa angka sebelum projek bermula, kemudian bandingkan selepas itu. Contoh:</p>
+<ul>
+<li>Masa dari pertanyaan pelanggan hingga balasan pertama</li>
+<li>Bilangan pertanyaan atau pesanan yang dikendalikan setiap minggu</li>
+<li>Jam yang digunakan untuk laporan mingguan atau bulanan</li>
+</ul>
+<p>Minta agensi bersetuju tentang ukuran ini dan tarikh semakan sebelum kerja bermula.</p>
+
+<h2>5. Siapa yang menjaganya selepas dilancarkan?</h2>
+<p>Soalan pelanggan, harga dan staf berubah. Seseorang perlu mengemas kini maklumat yang digunakan AI dan menyemak jawapannya.</p>
+<p>Tanya:</p>
+<ul>
+<li>Siapa yang mengemas kini maklumat yang digunakan AI?</li>
+<li>Bagaimana kami akan tahu jika ada kesilapan?</li>
+<li>Sokongan apa yang termasuk selepas pelancaran?</li>
+</ul>
+
+<h2>6. Berapa kosnya, dan apa yang termasuk?</h2>
+<p>Minta skop secara bertulis: apa yang dibina, apa yang diselenggara, dan apa yang dikenakan bayaran tambahan. Harga bergantung pada skop, jadi bandingkan apa yang termasuk dalam setiap sebut harga.</p>
+
+<h2>Peranan Hunter Foo Media</h2>
+<p>Hunter Foo Media ialah agensi AI yang berpangkalan di Kuala Lumpur, dan bekerja dengan PKS di Malaysia dan Singapura sebagai Forward Deployed Engineer (FDE). Kami bermula dengan memahami cara pasukan anda bekerja, kemudian menasihati di mana AI sesuai dan apa yang perlu dibuat dahulu. Anda boleh bermula dengan nasihat sahaja. Apa-apa yang dihantar kepada pelanggan diluluskan oleh seseorang dahulu.</p>
+<p>Jika anda mahu membincangkan satu tugasan dalam perniagaan anda, hubungi kami di WhatsApp +60 19-627 3143 untuk sebut harga.</p>
+<p>Halaman berkaitan: %s, %s, %s.</p>
+""" % (_KL % "Agensi AI di Kuala Lumpur", _CO % "Khidmat perundingan AI di Malaysia", _CU % "Pembangunan sistem AI di Malaysia")
+
+ART9 = {"slug": "how-to-choose-an-ai-agency-in-malaysia", "date": "2026-12-30",
+  "en": {"title": "How to Choose an AI Agency in Malaysia: Questions to Ask | Hunter Foo Media",
+         "h1": "How to choose an AI agency in Malaysia",
+         "desc": "Questions to ask before you hire an AI agency in Malaysia: who owns the accounts and data, who approves what goes to customers, where to start, and how to measure the result.",
+         "lede": "If you search for an AI agency in Kuala Lumpur or Malaysia, you get a long list. Most agencies describe similar services: chatbots, WhatsApp replies, automation, custom systems. The differences show up later, in who controls the accounts, who checks the output, and whether you can tell if the work helped.",
+         "eyebrow": "AI · CHOOSING AN AGENCY", "body": ART9_EN, "next": "NEXT STEP", "cta": "Want to talk through one task in your business?",
+         "wa": "Hi Hunter, I read your note on choosing an AI agency. Our business is: ____", "cta_note": "Malaysian number +60196273143. English or Chinese. Fees by written quote."},
+  "zh": {"title": "马来西亚怎么选 AI agency？合作前要问的几个问题｜Hunter Foo Media",
+         "h1": "马来西亚怎么选 AI agency？",
+         "desc": "在马来西亚找 AI agency 之前可以问的问题：账号和资料归谁、发给客户的内容由谁批准、从哪里开始，以及怎么衡量结果。",
+         "lede": "如果你搜索吉隆坡或马来西亚的 AI agency，会看到一长串名单。大多数 agency 介绍的服务都差不多：聊天机器人、WhatsApp 回复、自动化、定制系统。差别会在之后显现：谁控制账号，谁检查输出，以及你能不能看出这项工作有没有帮上忙。",
+         "eyebrow": "AI · 选择 AI AGENCY", "body": ART9_ZH, "next": "下一步", "cta": "想谈谈你企业里的一项工作？",
+         "wa": "你好 Hunter，我看了你写的「马来西亚怎么选 AI agency」。我们的业务是：＿＿", "cta_note": "马来西亚号码 +60196273143。简体中文或英文都行。费用以书面报价为准。"},
+  "ms": {"title": "Cara Memilih Agensi AI di Malaysia: Soalan untuk Ditanya | Hunter Foo Media",
+         "h1": "Cara memilih agensi AI di Malaysia",
+         "desc": "Soalan untuk ditanya sebelum anda mengupah agensi AI di Malaysia: siapa memiliki akaun dan data, siapa meluluskan apa yang dihantar kepada pelanggan, di mana hendak bermula, dan cara mengukur hasilnya.",
+         "lede": "Jika anda mencari agensi AI di Kuala Lumpur atau Malaysia, anda akan melihat senarai yang panjang. Kebanyakan agensi menerangkan perkhidmatan yang serupa: chatbot, balasan WhatsApp, automasi, sistem khas. Bezanya muncul kemudian, pada siapa yang mengawal akaun, siapa yang menyemak output, dan sama ada anda dapat tahu kerja itu membantu atau tidak.",
+         "eyebrow": "AI · MEMILIH AGENSI", "body": ART9_MS, "next": "LANGKAH SETERUSNYA", "cta": "Mahu membincangkan satu tugasan dalam perniagaan anda?",
+         "wa": "Hai Hunter, saya baca catatan anda tentang memilih agensi AI. Perniagaan kami: ____", "cta_note": "Nombor Malaysia +60196273143. Bahasa Inggeris atau Cina. Yuran melalui sebut harga bertulis."},
+}
+
 ARTICLES = [
+ ART9,
  ART8,
  ART7,
  ART6,
