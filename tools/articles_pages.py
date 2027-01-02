@@ -194,7 +194,7 @@ ART2_EN = """
 <p>As of 30 October 2026, it is still changing, and it will keep changing. So what does a new company need to keep in step with it? A subscription? A course? Something else? Honestly, there is no standard answer.</p>
 
 <h2>What we do at HFM</h2>
-<p>HFM is an AI agency, and we work as Forward Deployed Engineers (FDEs). A Forward Deployed Engineer works embedded with the client's team, deploying the technology and adapting it to their real business, rather than just selling them a tool. Our job is to help brands and companies stay on the front line of a technology that never stops moving, and keep up with it continuously.</p>
+<p>HFM is an <a href="/">AI agency in Malaysia</a>, and we work as Forward Deployed Engineers (FDEs). A Forward Deployed Engineer works embedded with the client's team, deploying the technology and adapting it to their real business, rather than just selling them a tool. Our job is to help brands and companies stay on the front line of a technology that never stops moving, and keep up with it continuously.</p>
 
 <h2>Two sides of every business</h2>
 <p>At its core, any company comes down to two sides: the work that faces outward and the work that runs inside. Put bluntly, one is sales and the other is management.</p>
@@ -222,7 +222,7 @@ ART2_ZH = """
 <p>现在是 2026 年 10 月 30 日，AI 科技还会继续迭代。对于一间新的公司，应该具备什么条件，才可以和 AI 科技同步？是订阅吗？是上课吗？还是什么？其实没有标准答案！</p>
 
 <h2>HFM 在做什么</h2>
-<p>在 HFM，我们是一家 AI Agency，做的是前沿部署工程师（FDE，Forward Deployed Engineer）。前沿部署工程师会进到客户的团队里一起工作，把技术部署到你真实的业务里，并按实际情况去调整，而不只是卖一个工具给你。我们要做的，是在不断迭代的 AI 科技领域里，帮品牌和公司站在前线，持续跟上。</p>
+<p>在 HFM，我们是一家<a href="/zh/">马来西亚 AI Agency</a>，做的是前沿部署工程师（FDE，Forward Deployed Engineer）。前沿部署工程师会进到客户的团队里一起工作，把技术部署到你真实的业务里，并按实际情况去调整，而不只是卖一个工具给你。我们要做的，是在不断迭代的 AI 科技领域里，帮品牌和公司站在前线，持续跟上。</p>
 
 <h2>公司的两条主线：主外和主内</h2>
 <p>整个公司的核心链接，基本上分为两部分：主外和主内。简单粗暴地说，一个是业绩，一个是管理。</p>
@@ -250,7 +250,7 @@ ART2_MS = """
 <p>Setakat 30 Oktober 2026, teknologi AI masih terus berubah, dan akan terus berubah. Jadi, apa yang syarikat baharu perlukan untuk kekal seiring dengannya? Langganan? Kursus? Atau sesuatu yang lain? Sebenarnya, tiada jawapan standard!</p>
 
 <h2>Apa yang kami buat di HFM</h2>
-<p>HFM ialah sebuah agensi AI, dan kami bekerja sebagai Forward Deployed Engineer (FDE). Forward Deployed Engineer ialah jurutera yang bekerja bersama pasukan pelanggan, memasang dan menyesuaikan teknologi dengan perniagaan sebenar mereka, bukan sekadar menjual alat. Tugas kami ialah membantu jenama dan syarikat kekal di barisan hadapan dalam teknologi AI yang tidak henti berubah, dan terus mengikutinya secara berterusan.</p>
+<p>HFM ialah sebuah <a href="/ms/">agensi AI di Malaysia</a>, dan kami bekerja sebagai Forward Deployed Engineer (FDE). Forward Deployed Engineer ialah jurutera yang bekerja bersama pasukan pelanggan, memasang dan menyesuaikan teknologi dengan perniagaan sebenar mereka, bukan sekadar menjual alat. Tugas kami ialah membantu jenama dan syarikat kekal di barisan hadapan dalam teknologi AI yang tidak henti berubah, dan terus mengikutinya secara berterusan.</p>
 
 <h2>Dua bahagian dalam setiap perniagaan</h2>
 <p>Pada dasarnya, sesebuah syarikat boleh dibahagikan kepada dua: urusan luar dan urusan dalam. Secara mudahnya, satu ialah jualan, satu lagi pengurusan.</p>
@@ -355,9 +355,9 @@ ART3_MS = """
 """
 
 ART3 = {"slug": "ai-tools-keep-changing-your-bottleneck-does-not", "date": "2026-11-16",
-  "en": {"title": "AI Tools Keep Changing. Your Bottleneck Doesn't. | Hunter Foo Media",
+  "en": {"title": "AI Tools Keep Changing. Your Bottleneck Doesn't | HFM",
          "h1": "AI tools keep changing. Your bottleneck doesn't.",
-         "desc": "This week's AI updates — Businesses in ChatGPT, Sierra Poppy, a16z's agent economy, and a Baidu KOOKO demo — point to the same work: make your website and Google Business Profile clear enough to be chosen.",
+         "desc": "AI updates this week, from Businesses in ChatGPT to a Baidu KOOKO demo, point to one job: make your website and Google Business Profile clear enough to choose.",
          "lede": "A few more AI updates landed this week. What I want to tell businesses in Malaysia and Singapore is not which tool to pick up first. Tools change every month. Your bottleneck does not.",
          "eyebrow": "AI · THIS WEEK", "body": ART3_EN, "next": "NEXT STEP", "cta": "Not sure where to start?",
          "wa": "Hi Hunter, I read your note on this week's AI updates. Our business is: ____", "cta_note": "Malaysian number +60196273143. English or Chinese. Fees by written quote."},
@@ -367,9 +367,9 @@ ART3 = {"slug": "ai-tools-keep-changing-your-bottleneck-does-not", "date": "2026
          "lede": "本周又有几项 AI 更新。我想跟新马企业说的，不是该立刻去用哪一个工具，而是：工具每个月都在变，你的瓶颈不会。",
          "eyebrow": "AI · 本周观察", "body": ART3_ZH, "next": "下一步", "cta": "不知道从哪里开始？",
          "wa": "你好 Hunter，我看了你写的本周 AI 观察。我们的业务是：＿＿", "cta_note": "马来西亚号码 +60196273143。简体中文或英文都行。费用以书面报价为准。"},
-  "ms": {"title": "Alat AI Berubah Setiap Bulan, Kekangan Anda Tidak | Hunter Foo Media",
+  "ms": {"title": "Alat AI Berubah Setiap Bulan, Kekangan Anda Tidak | HFM",
          "h1": "Alat AI berubah setiap bulan, kekangan anda tidak",
-         "desc": "Kemas kini AI minggu ini — Businesses in ChatGPT, Sierra Poppy, agent economy menurut a16z, dan demo Baidu KOOKO — membawa kerja yang sama: pastikan laman web dan Google Business Profile cukup jelas untuk dipilih.",
+         "desc": "Kemas kini AI minggu ini, dari Businesses in ChatGPT ke demo Baidu KOOKO: pastikan laman web dan Google Business Profile cukup jelas untuk dipilih.",
          "lede": "Beberapa kemas kini AI muncul lagi minggu ini. Apa yang ingin saya beritahu perniagaan di Malaysia dan Singapura bukan alat mana yang perlu digunakan segera. Alat berubah setiap bulan. Kekangan anda tidak.",
          "eyebrow": "AI · MINGGU INI", "body": ART3_MS, "next": "LANGKAH SETERUSNYA", "cta": "Tidak pasti di mana hendak bermula?",
          "wa": "Hai Hunter, saya baca catatan anda tentang kemas kini AI minggu ini. Perniagaan kami: ____", "cta_note": "Nombor Malaysia +60196273143. Bahasa Inggeris atau Cina. Yuran melalui sebut harga bertulis."}}
@@ -387,9 +387,9 @@ ART2 = {"slug": "keeping-your-business-in-step-with-ai", "date": "2026-10-30",
          "lede": "每间公司迟早都会感受到 AI 带来的压力。我的看法是：先建立信任，从网站开始，再做从社交媒体到 WhatsApp 的销售漏斗。",
          "eyebrow": "AI · 企业", "body": ART2_ZH, "next": "下一步", "cta": "不知道从哪里开始？",
          "wa": "你好 Hunter，我看了你写的 AI 文章。我们的业务是：＿＿", "cta_note": "马来西亚号码 +60196273143。简体中文或英文都行。费用以书面报价为准。"},
-  "ms": {"title": "Kekal Seiring dengan AI: Panduan untuk Perniagaan | Hunter Foo Media",
+  "ms": {"title": "Kekal Seiring dengan AI untuk Perniagaan | Hunter Foo Media",
          "h1": "Bagaimana perniagaan boleh kekal seiring dengan AI",
-         "desc": "Alat AI cepat naik dan cepat hilang, dan tiada cara standard untuk kekal seiring. Hunter Foo tentang kerja Forward Deployed Engineer, kenapa kepercayaan bermula dengan laman web, dan corong jualan dari media sosial ke WhatsApp.",
+         "desc": "Alat AI cepat naik dan hilang. Hunter Foo tentang kerja Forward Deployed Engineer, kenapa kepercayaan bermula dengan laman web, dan corong ke WhatsApp.",
          "lede": "Lambat-laun setiap syarikat akan merasai tekanan AI. Begini saya lihat cara perniagaan boleh kekal seiring: bina kepercayaan dahulu, bermula dengan laman web, kemudian corong jualan dari media sosial ke WhatsApp.",
          "eyebrow": "AI · PERNIAGAAN", "body": ART2_MS, "next": "LANGKAH SETERUSNYA", "cta": "Tidak pasti di mana hendak bermula?",
          "wa": "Hai Hunter, saya baca artikel anda tentang AI. Perniagaan kami: ____", "cta_note": "Nombor Malaysia +60196273143. Bahasa Inggeris atau Cina. Yuran melalui sebut harga bertulis."}}
@@ -576,7 +576,7 @@ ART5_EN = """
 <p>For many businesses, though, the problem is earlier than that: they have not yet worked out which job to do. At that stage, bringing someone in to build everything can mean finding out halfway that the direction was wrong. The FDE way is to clear up the direction first, and then decide whether to hire, and whom. With the order right, money and time are less likely to be wasted.</p>
 
 <h2>If you are asking the same question</h2>
-<p>If you are also wondering which job in your company to do first, talk to me. You can message me on WhatsApp, or take a look at our <a href="/services/#ai-consultant">AI consulting / FDE service</a>. We look at it together, and you approve each step.</p>
+<p>If you are also wondering which job in your company to do first, talk to me. You can message me on WhatsApp, or take a look at our <a href="/services/#ai-consultant">AI consulting / FDE service</a>. We look at it together, and you approve each step. You can also read more about how we work as an <a href="/">AI agency in Malaysia</a>.</p>
 <p>To be clear: we do not promise Google rankings, and we do not promise that AI tools will recommend you. Fees are by written quote.</p>
 """
 
@@ -611,7 +611,7 @@ ART5_ZH = """
 <p>但是对不少企业来说，问题出在更前面：还没弄清楚要做哪一件事。这个阶段，先请一个人进来做完整套，容易做到一半发现方向不对。驻场的做法，是先把方向理清楚，再决定要不要请人、请什么样的人。顺序对了，钱和时间都比较不容易白花。</p>
 
 <h2>如果你也在问这件事</h2>
-<p>如果你也在想，公司到底该先做哪一件事，可以先跟我聊聊。你可以直接 WhatsApp 我，也可以先看看我们的 <a href="/services/#ai-consultant">AI 顾问｜FDE 驻场式陪跑</a>。我们一起看，每一步都由你确认。</p>
+<p>如果你也在想，公司到底该先做哪一件事，可以先跟我聊聊。你可以直接 WhatsApp 我，也可以先看看我们的 <a href="/services/#ai-consultant">AI 顾问｜FDE 驻场式陪跑</a>。我们一起看，每一步都由你确认。也可以进一步了解我们作为<a href="/zh/">马来西亚 AI agency</a>的做法。</p>
 <p>先说清楚：我们不保证 Google 排名，也不保证 AI 工具一定会推荐你。费用以书面报价为准。</p>
 """
 
@@ -646,7 +646,7 @@ ART5_MS = """
 <p>Tetapi bagi banyak perniagaan, masalahnya lebih awal: belum tahu kerja mana yang patut dibuat. Pada peringkat itu, membawa orang masuk untuk bina semuanya boleh bermakna tersedar separuh jalan yang arahnya salah. Cara FDE ialah jelaskan arah dahulu, kemudian putuskan sama ada nak upah, dan siapa. Bila urutannya betul, duit dan masa kurang kemungkinan terbazir.</p>
 
 <h2>Kalau anda juga tanya soalan yang sama</h2>
-<p>Kalau anda juga sedang fikir kerja mana dalam syarikat patut dibuat dahulu, bincanglah dengan saya. Anda boleh mesej saya di WhatsApp, atau lihat <a href="/services/#ai-consultant">perkhidmatan perundingan AI / FDE</a> kami. Kita lihat bersama, dan anda luluskan setiap langkah.</p>
+<p>Kalau anda juga sedang fikir kerja mana dalam syarikat patut dibuat dahulu, bincanglah dengan saya. Anda boleh mesej saya di WhatsApp, atau lihat <a href="/services/#ai-consultant">perkhidmatan perundingan AI / FDE</a> kami. Kita lihat bersama, dan anda luluskan setiap langkah. Anda juga boleh membaca lebih lanjut tentang cara kami bekerja sebagai <a href="/ms/">agensi AI di Malaysia</a>.</p>
 <p>Supaya jelas: kami tidak janji kedudukan Google, dan kami tidak janji alat AI akan mencadangkan anda. Yuran melalui sebut harga bertulis.</p>
 """
 
@@ -657,9 +657,9 @@ ART5 = {"slug": "what-is-a-forward-deployed-engineer", "date": "2026-12-06",
     "zh": {"alt": "三位同事围坐在办公桌前，笔记本电脑朝向他们，一起看着纸上的流程图"},
     "ms": {"alt": "Tiga rakan sekerja duduk di sekeliling meja dengan komputer riba menghadap mereka, bersama-sama melihat carta proses di atas kertas"},
   },
-  "en": {"title": "Bosses ask if they should hire an AI engineer. My take: start with an FDE | Hunter Foo Media",
+  "en": {"title": "Hire an AI Engineer or Start with an FDE? | Hunter Foo Media",
          "h1": "Bosses ask if they should hire an AI engineer",
-         "desc": "Many owners ask whether they should hire an AI engineer or buy software first. Hunter Foo on the Forward Deployed Engineer (FDE): someone who works inside your company, finds the one job worth doing first, and only then talks tools.",
+         "desc": "Should you hire an AI engineer or buy software first? Hunter Foo on the Forward Deployed Engineer (FDE), who works inside your company and picks the first job.",
          "lede": "Lately owners keep asking me: to keep up with AI, should I hire an AI engineer, or buy a piece of software first? My view is to bring someone inside the company first, work out which one job to do, and only then decide what to buy and who to hire.",
          "eyebrow": "AI · BUSINESS", "body": ART5_EN, "next": "NEXT STEP", "cta": "Wondering what to automate first?",
          "wa": "Hi Hunter, I read your note on whether to hire an AI engineer. Our business is: ____", "cta_note": "Malaysian number +60196273143. English or Chinese. Fees by written quote."},
@@ -669,9 +669,9 @@ ART5 = {"slug": "what-is-a-forward-deployed-engineer", "date": "2026-12-06",
          "lede": "最近常有老板问我：要跟上 AI，是不是该请一个 AI 工程师，或者先买一套软件？我的看法是，先让一个人进到公司里，看清楚该做哪一件事，再决定买什么、请谁。",
          "eyebrow": "AI · 企业", "body": ART5_ZH, "next": "下一步", "cta": "也在想公司该先做哪一件事？",
          "wa": "你好 Hunter，我看了你写的「要不要请一个 AI 工程师」。我们的业务是：＿＿", "cta_note": "马来西亚号码 +60196273143。简体中文或英文都行。费用以书面报价为准。"},
-  "ms": {"title": "Boss tanya, patut ke upah jurutera AI? Pendapat saya: mula dengan FDE | Hunter Foo Media",
+  "ms": {"title": "Upah Jurutera AI atau Mula dengan FDE? | Hunter Foo Media",
          "h1": "Boss tanya saya, patut ke upah jurutera AI?",
-         "desc": "Ramai pemilik tanya sama ada patut upah jurutera AI atau beli perisian dahulu. Hunter Foo tentang Forward Deployed Engineer (FDE): orang yang bekerja di dalam syarikat anda, cari satu kerja yang patut dibuat dahulu, barulah bincang alat.",
+         "desc": "Patut upah jurutera AI atau beli perisian dahulu? Hunter Foo tentang Forward Deployed Engineer (FDE) yang bekerja di dalam syarikat anda dan cari kerja pertama.",
          "lede": "Kebelakangan ini ramai boss tanya saya: untuk kekal seiring dengan AI, patut ke upah jurutera AI, atau beli perisian dahulu? Pandangan saya, bawa seseorang masuk ke dalam syarikat dahulu, cari satu kerja yang patut dibuat, kemudian barulah putuskan nak beli apa dan upah siapa.",
          "eyebrow": "AI · PERNIAGAAN", "body": ART5_MS, "next": "LANGKAH SETERUSNYA", "cta": "Sedang fikir kerja mana yang patut diautomasikan dahulu?",
          "wa": "Hai Hunter, saya baca catatan anda tentang patut ke upah jurutera AI. Perniagaan kami: ____", "cta_note": "Nombor Malaysia +60196273143. Bahasa Inggeris atau Cina. Yuran melalui sebut harga bertulis."}}
@@ -757,9 +757,9 @@ ART6_MS = """
 """
 
 ART6 = {"slug": "decisions-a-malaysian-boss-already-makes", "date": "2026-12-07",
-  "en": {"title": "Checks a Malaysian Business Owner Can Run Today | Hunter Foo Media",
+  "en": {"title": "Checks a Malaysian Owner Can Run Today | Hunter Foo Media",
          "h1": "Checks a Malaysian business owner can run today",
-         "desc": "Who approves a quote before it goes out, whether a promise on a call was followed up, and whether you can see what changed in a file. Checks a Malaysian owner can run today, without chasing a new tool first.",
+         "desc": "Who approves a quote, whether a call promise was followed up, and whether file changes are visible. Checks a Malaysian owner can run today without a new tool.",
          "lede": "A few more AI updates were forwarded to me this week. I will not start with which tool a Malaysian business should buy. These are checks an owner can run today.",
          "eyebrow": "AI · THIS WEEK", "body": ART6_EN, "next": "NEXT STEP", "cta": "Want to run through these checks?",
          "wa": "Hi Hunter, I read your note on checks a Malaysian business owner can run today. Our business is: ____", "cta_note": "Malaysian number +60196273143. English or Chinese. Fees by written quote."},
@@ -769,9 +769,9 @@ ART6 = {"slug": "decisions-a-malaysian-boss-already-makes", "date": "2026-12-07"
          "lede": "这周又转来几条 AI 更新。我先不谈马来西亚企业该买哪一个，而是这几件老板今天就能核对的事。",
          "eyebrow": "AI · 本周观察", "body": ART6_ZH, "next": "下一步", "cta": "也想核对这些事？",
          "wa": "你好 Hunter，我看了你写的「马来西亚老板今天就能核对的几件事」。我们的业务是：＿＿", "cta_note": "马来西亚号码 +60196273143。简体中文或英文都行。费用以书面报价为准。"},
-  "ms": {"title": "Semakan Yang Boss di Malaysia Boleh Buat Hari Ini | Hunter Foo Media",
+  "ms": {"title": "Semakan untuk Boss di Malaysia Hari Ini | Hunter Foo Media",
          "h1": "Semakan yang boss di Malaysia boleh buat hari ini",
-         "desc": "Siapa lulus sebut harga sebelum dihantar, janji dalam panggilan ada siapa susul atau tidak, dan perubahan dalam fail nampak atau tidak. Semakan yang boss di Malaysia boleh buat hari ini, tanpa kejar alat baharu dahulu.",
+         "desc": "Siapa lulus sebut harga, janji dalam panggilan disusuli atau tidak, perubahan fail nampak atau tidak. Semakan yang boss di Malaysia boleh buat hari ini.",
          "lede": "Beberapa kemas kini AI dihantar kepada saya lagi minggu ini. Saya tidak mula dengan alat mana yang patut dibeli oleh perniagaan di Malaysia. Ini semakan yang boss boleh buat hari ini.",
          "eyebrow": "AI · MINGGU INI", "body": ART6_MS, "next": "LANGKAH SETERUSNYA", "cta": "Nak buat semakan ini juga?",
          "wa": "Hai Hunter, saya baca catatan anda tentang semakan yang boss di Malaysia boleh buat hari ini. Perniagaan kami: ____", "cta_note": "Nombor Malaysia +60196273143. Bahasa Inggeris atau Cina. Yuran melalui sebut harga bertulis."}}
@@ -809,7 +809,7 @@ ART7_ZH = """
 <h2>规则会变，系统就要跟着改</h2>
 <p>银行的上限写明是临时的，之后可能调整或取消。微软和 Google 的迁移时间表，这个月也改了。企业系统面对的就是这种变化。</p>
 <p>个人订阅适合自己用、自己负责的事。一旦工作流碰到公司的钱、客户资料或对外承诺，就要有人知道它连着哪些账号，也要有人在规则变的时候去改。</p>
-<p>我们在 Hunter Foo Media 做的，是先看你的业务，再建议哪里适合用 AI；落地执行是可选的。我们要做的是：解决企业对 AI 的焦虑，帮你跟上 AI 的脚步。</p>
+<p>我们在 Hunter Foo Media 做的，是先看你的业务，再建议哪里适合用 AI；如果需要<a href="/zh/custom-ai-development/">定制 AI 系统</a>，我们会按你团队的做事方式来搭建。落地执行是可选的。我们要做的是：解决企业对 AI 的焦虑，帮你跟上 AI 的脚步。</p>
 <p>如果你的工作流碰到付款或客户资料，可以先看我们的<a href="/services/">服务介绍</a>，或直接 WhatsApp 我（+60 19-627 3143）。新加坡的企业如果情况接近，也可以找我聊。每一步都由你确认。我们不保证搜索排名，也不保证会被 AI 工具推荐。费用以书面报价为准。</p>
 
 <h2>核对说明</h2>
@@ -842,7 +842,7 @@ ART7_EN = """
 <h2>Rules change, so the system has to change with them</h2>
 <p>The bank limit is stated as temporary, and it may be adjusted or lifted later. Microsoft and Google also changed their migration timelines this month. This is the kind of change a business system faces.</p>
 <p>A personal subscription suits work you use yourself and are responsible for yourself. Once a workflow touches the company's money, customer data or promises to other parties, someone has to know which accounts it connects to, and someone has to update it when the rules change.</p>
-<p>At Hunter Foo Media, we look at your business first, then suggest where AI fits. Implementation is optional. Our job is to ease businesses' anxiety about AI and help you keep pace with AI.</p>
+<p>At Hunter Foo Media, an <a href="/">AI agency in Kuala Lumpur</a>, we look at your business first, then suggest where AI fits. If the work needs a <a href="/custom-ai-development/">custom AI system</a>, we build it around how your team works. Implementation is optional. Our job is to ease businesses' anxiety about AI and help you keep pace with AI.</p>
 <p>If your workflows touch payments or customer data, you can start with <a href="/services/">what we offer</a>, or WhatsApp me at +60 19-627 3143. If you are in Singapore and the situation is close, you can also talk to me. You approve each step. We do not promise search rankings or recommendations from AI tools. Fees are by written quote.</p>
 
 <h2>Source notes</h2>
@@ -875,7 +875,7 @@ ART7_MS = """
 <h2>Peraturan berubah, jadi sistem perlu berubah bersamanya</h2>
 <p>Had bank itu dinyatakan sebagai sementara, dan mungkin diselaraskan atau dibatalkan kemudian. Microsoft dan Google juga mengubah jadual masa peralihan mereka bulan ini. Sistem perniagaan berdepan dengan perubahan seperti ini.</p>
 <p>Langganan peribadi sesuai untuk kerja yang anda guna sendiri dan anda tanggung sendiri. Apabila aliran kerja menyentuh wang syarikat, data pelanggan atau janji kepada pihak lain, seseorang perlu tahu akaun mana yang disambungkan kepadanya, dan seseorang perlu mengubahnya apabila peraturan berubah.</p>
-<p>Di Hunter Foo Media, kami melihat perniagaan anda dahulu, kemudian mencadangkan di mana AI sesuai. Pelaksanaan adalah pilihan. Kerja kami ialah mengurangkan kebimbangan perniagaan terhadap AI dan membantu anda kekal seiring dengan AI.</p>
+<p>Di Hunter Foo Media, <a href="/ms/">agensi AI di Kuala Lumpur</a>, kami melihat perniagaan anda dahulu, kemudian mencadangkan di mana AI sesuai. Jika kerja itu memerlukan <a href="/ms/custom-ai-development/">sistem AI tersuai</a>, kami membinanya mengikut cara pasukan anda bekerja. Pelaksanaan adalah pilihan. Kerja kami ialah mengurangkan kebimbangan perniagaan terhadap AI dan membantu anda kekal seiring dengan AI.</p>
 <p>Jika aliran kerja anda menyentuh bayaran atau data pelanggan, anda boleh mula dengan <a href="/services/">apa yang kami tawarkan</a>, atau WhatsApp saya di +60 19-627 3143. Jika anda di Singapura dan keadaannya dekat, anda juga boleh berbincang dengan saya. Anda luluskan setiap langkah. Kami tidak menjanjikan kedudukan carian atau cadangan daripada alat AI. Yuran melalui sebut harga bertulis.</p>
 
 <h2>Nota sumber</h2>
@@ -883,9 +883,9 @@ ART7_MS = """
 """ % (ext(PQC, "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI dan Oracle mengeluarkan kenyataan bersama"), ext(MSPQC, "Microsoft"), ext(GPQC, "Google"), ext(MYLIMIT, "persatuan bank dan PayNet"), ext(BNMSEC, "Bank Negara Malaysia"))
 
 ART7 = {"slug": "enterprise-fde-security-vs-vibe-coding", "date": "2026-12-21",
-  "en": {"title": "Anyone Can Build a Workflow. A Business System Also Needs an Owner | Hunter Foo Media",
+  "en": {"title": "Anyone Can Build a Workflow; Systems Need an Owner | HFM",
          "h1": "Anyone can build a workflow. A business system also needs an owner",
-         "desc": "Big tech urged a post-quantum cryptography migration, and Malaysian banks capped DuitNow transfers at RM10,000 per transaction. Why a vibe-coded workflow differs from an enterprise system with an owner.",
+         "desc": "Big tech urged post-quantum migration and Malaysian banks capped DuitNow at RM10,000. Why a vibe-coded workflow differs from a system with an owner.",
          "lede": "Two security stories came out in December. Big tech companies signed a statement urging a move to post-quantum cryptography, and Malaysian banks set a temporary RM10,000 per-transaction limit on DuitNow and related transfers. I want to use both to explain how a workflow someone builds alone differs from an enterprise system.",
          "eyebrow": "AI · BUSINESS SECURITY", "body": ART7_EN, "next": "NEXT STEP", "cta": "Want to know who looks after your workflows?",
          "wa": "Hi Hunter, I read your note on workflows and business systems. Our business is: ____", "cta_note": "Malaysian number +60196273143. English or Chinese. Fees by written quote."},
@@ -895,9 +895,9 @@ ART7 = {"slug": "enterprise-fde-security-vs-vibe-coding", "date": "2026-12-21",
          "lede": "12 月有两件安全相关的事：科技巨头联署催促迁移后量子密码，马来西亚银行给 DuitNow 等设了每笔 RM10,000 的临时上限。我想借这两件事，讲清楚个人自己搭的工作流，和企业级系统差在哪里。",
          "eyebrow": "AI · 企业安全", "body": ART7_ZH, "next": "下一步", "cta": "想知道公司的工作流谁在守？",
          "wa": "你好 Hunter，我看了你写的「工作流自己搭得出来，企业系统还要有人守」。我们的业务是：＿＿", "cta_note": "马来西亚号码 +60196273143。简体中文或英文都行。费用以书面报价为准。"},
-  "ms": {"title": "Sesiapa Boleh Bina Aliran Kerja. Sistem Perniagaan Juga Perlukan Penjaga | Hunter Foo Media",
+  "ms": {"title": "Aliran Kerja Sendiri vs Sistem Perniagaan | Hunter Foo Media",
          "h1": "Sesiapa boleh bina aliran kerja. Sistem perniagaan juga perlukan penjaga",
-         "desc": "Syarikat teknologi besar menggesa peralihan kriptografi pascakuantum, dan bank di Malaysia mengehadkan DuitNow kepada RM10,000 setiap transaksi. Bezanya aliran kerja vibe coding dengan sistem perusahaan yang ada penjaga.",
+         "desc": "Bank mengehadkan DuitNow kepada RM10,000 setiap transaksi. Bezanya aliran kerja vibe coding yang dibina sendiri dengan sistem perniagaan yang ada penjaga.",
          "lede": "Dua berita keselamatan keluar pada bulan Disember. Syarikat teknologi besar menandatangani kenyataan yang menggesa peralihan kepada kriptografi pascakuantum, dan bank di Malaysia menetapkan had sementara RM10,000 setiap transaksi untuk DuitNow dan pemindahan berkaitan. Saya mahu guna kedua-duanya untuk terangkan beza antara aliran kerja yang dibina sendiri dengan sistem perusahaan.",
          "eyebrow": "AI · KESELAMATAN PERNIAGAAN", "body": ART7_MS, "next": "LANGKAH SETERUSNYA", "cta": "Nak tahu siapa jaga aliran kerja syarikat anda?",
          "wa": "Hai Hunter, saya baca catatan anda tentang aliran kerja dan sistem perniagaan. Perniagaan kami: ____", "cta_note": "Nombor Malaysia +60196273143. Bahasa Inggeris atau Cina. Yuran melalui sebut harga bertulis."}}
@@ -1048,9 +1048,9 @@ ART8_MS = """
 """ % (ext(ZAP, "hantaran X rasmi Zapier"), ext(ZAP, "hantaran X rasmi Zapier"), ext(WA1, "hantaran X pihak ketiga"), ext(MOTH, "hantaran X rasmi Mothership"), ext(MOTHREPLY, "balasan awam di X"), ext(VIDS1, "hantaran X rasmi Google Workspace"), ext(OES, "hantaran X rasmi OpenAI"), ext(WA1, "@sohel023010"), ext(WA2, "@PeterFlyskylz"), ext(MEET25, "hantaran rasmi"))
 
 ART8 = {"slug": "when-ai-says-done-three-checks-for-smes", "date": "2026-12-22",
-  "en": {"title": "When AI Says \"Done\", Did Your Business Actually Run? | Hunter Foo Media",
+  "en": {"title": "When AI Says \"Done\": Did Work Get Done? | Hunter Foo Media",
          "h1": "When AI says \"done\", did your business actually run?",
-         "desc": "Zapier tested 60 AI workflows and found that small everyday changes make them fail without an alert. With a reported WhatsApp API rule change and AI menus at a Singapore night market, here are 3 checks for SMEs.",
+         "desc": "Zapier tested 60 AI workflows: small changes make them fail without an alert. Plus a WhatsApp API rule change and AI menu images. Here are 3 checks for SMEs.",
          "lede": "An AI workflow can report \"Task completed\" while orders go missing or get processed twice. Three checks for businesses in Singapore and Malaysia, based on last week's changes.",
          "eyebrow": "AI · WORKFLOW CHECKS", "body": ART8_EN, "next": "NEXT STEP", "cta": "Want to check whether your AI workflows really run?",
          "wa": "Hi Hunter, I read your note on AI workflows reporting done. Our business is: ____", "cta_note": "Malaysian number +60196273143. English or Chinese. Fees by written quote."},
@@ -1060,9 +1060,9 @@ ART8 = {"slug": "when-ai-says-done-three-checks-for-smes", "date": "2026-12-22",
          "lede": "很多马来西亚企业老板最近都在试 AI 自动化。以前搭一条自动流程要找工程师写代码，现在打开工具说一句话就能跑起来。",
          "eyebrow": "AI · 流程检查", "body": ART8_ZH, "next": "下一步", "cta": "想检查公司的 AI 流程是否真的跑通？",
          "wa": "你好 Hunter，我看了你写的「AI 汇报已完成，你的业务真的跑通了吗」。我们的业务是：＿＿", "cta_note": "马来西亚号码 +60196273143。简体中文或英文都行。费用以书面报价为准。"},
-  "ms": {"title": "Apabila AI Melaporkan \"Selesai\", Adakah Perniagaan Anda Benar-benar Berjalan? | Hunter Foo Media",
+  "ms": {"title": "AI Lapor \"Selesai\": Bisnes Anda Berjalan? | Hunter Foo Media",
          "h1": "Apabila AI melaporkan \"selesai\", adakah perniagaan anda benar-benar berjalan?",
-         "desc": "Zapier menguji 60 aliran kerja AI dan mendapati perubahan kecil harian membuatnya gagal tanpa amaran. Bersama laporan perubahan peraturan API WhatsApp dan menu AI di pasar malam Singapura, ini 3 semakan untuk PKS.",
+         "desc": "Zapier menguji 60 aliran kerja AI: perubahan kecil membuatnya gagal tanpa amaran. Bersama perubahan API WhatsApp dan menu AI pasar malam, ini 3 semakan PKS.",
          "lede": "Aliran kerja AI boleh melaporkan \"Task completed\" sedangkan pesanan tertinggal atau diproses dua kali. Tiga semakan untuk perniagaan di Singapura dan Malaysia, berdasarkan perubahan minggu lepas.",
          "eyebrow": "AI · SEMAKAN ALIRAN KERJA", "body": ART8_MS, "next": "LANGKAH SETERUSNYA", "cta": "Nak semak sama ada aliran kerja AI anda benar-benar berjalan?",
          "wa": "Hai Hunter, saya baca catatan anda tentang aliran kerja AI yang melaporkan selesai. Perniagaan kami: ____", "cta_note": "Nombor Malaysia +60196273143. Bahasa Inggeris atau Cina. Yuran melalui sebut harga bertulis."}}
@@ -1246,9 +1246,9 @@ ART9_MS = """
 """ % (_KL % "Agensi AI di Kuala Lumpur", _CO % "Khidmat perundingan AI di Malaysia", _CU % "Pembangunan sistem AI di Malaysia")
 
 ART9 = {"slug": "how-to-choose-an-ai-agency-in-malaysia", "date": "2026-12-30",
-  "en": {"title": "How to Choose an AI Agency in Malaysia: Questions to Ask | Hunter Foo Media",
+  "en": {"title": "How to Choose an AI Agency in Malaysia | Hunter Foo Media",
          "h1": "How to choose an AI agency in Malaysia",
-         "desc": "Questions to ask before you hire an AI agency in Malaysia: who owns the accounts and data, who approves what goes to customers, where to start, and how to measure the result.",
+         "desc": "Questions to ask before you hire an AI agency in Malaysia: who owns the accounts and data, who approves what goes to customers, and how to measure the result.",
          "lede": "If you search for an AI agency in Kuala Lumpur or Malaysia, you get a long list. Most agencies describe similar services: chatbots, WhatsApp replies, automation, custom systems. The differences show up later, in who controls the accounts, who checks the output, and whether you can tell if the work helped.",
          "eyebrow": "AI · CHOOSING AN AGENCY", "body": ART9_EN, "next": "NEXT STEP", "cta": "Want to talk through one task in your business?",
          "wa": "Hi Hunter, I read your note on choosing an AI agency. Our business is: ____", "cta_note": "Malaysian number +60196273143. English or Chinese. Fees by written quote."},
@@ -1258,9 +1258,9 @@ ART9 = {"slug": "how-to-choose-an-ai-agency-in-malaysia", "date": "2026-12-30",
          "lede": "如果你搜索吉隆坡或马来西亚的 AI agency，会看到一长串名单。大多数 agency 介绍的服务都差不多：聊天机器人、WhatsApp 回复、自动化、定制系统。差别会在之后显现：谁控制账号，谁检查输出，以及你能不能看出这项工作有没有帮上忙。",
          "eyebrow": "AI · 选择 AI AGENCY", "body": ART9_ZH, "next": "下一步", "cta": "想谈谈你企业里的一项工作？",
          "wa": "你好 Hunter，我看了你写的「马来西亚怎么选 AI agency」。我们的业务是：＿＿", "cta_note": "马来西亚号码 +60196273143。简体中文或英文都行。费用以书面报价为准。"},
-  "ms": {"title": "Cara Memilih Agensi AI di Malaysia: Soalan untuk Ditanya | Hunter Foo Media",
+  "ms": {"title": "Cara Memilih Agensi AI di Malaysia | Hunter Foo Media",
          "h1": "Cara memilih agensi AI di Malaysia",
-         "desc": "Soalan untuk ditanya sebelum anda mengupah agensi AI di Malaysia: siapa memiliki akaun dan data, siapa meluluskan apa yang dihantar kepada pelanggan, di mana hendak bermula, dan cara mengukur hasilnya.",
+         "desc": "Soalan sebelum mengupah agensi AI di Malaysia: siapa memiliki akaun dan data, siapa meluluskan apa yang dihantar kepada pelanggan, dan cara mengukur hasilnya.",
          "lede": "Jika anda mencari agensi AI di Kuala Lumpur atau Malaysia, anda akan melihat senarai yang panjang. Kebanyakan agensi menerangkan perkhidmatan yang serupa: chatbot, balasan WhatsApp, automasi, sistem khas. Bezanya muncul kemudian, pada siapa yang mengawal akaun, siapa yang menyemak output, dan sama ada anda dapat tahu kerja itu membantu atau tidak.",
          "eyebrow": "AI · MEMILIH AGENSI", "body": ART9_MS, "next": "LANGKAH SETERUSNYA", "cta": "Mahu membincangkan satu tugasan dalam perniagaan anda?",
          "wa": "Hai Hunter, saya baca catatan anda tentang memilih agensi AI. Perniagaan kami: ____", "cta_note": "Nombor Malaysia +60196273143. Bahasa Inggeris atau Cina. Yuran melalui sebut harga bertulis."},
@@ -1306,7 +1306,7 @@ def contact(lang, next_, cta, wa, note=""):
     n = '<p>%s</p>' % note if note else ''
     return ('<section class="wrap section contact" id="contact"><p class="eyebrow"><i></i>%s</p><div class="contact-row"><h2>%s</h2><div class="contact-actions">'
             '<a class="button whatsapp" data-wa="%s" href="%s" target="_blank" rel="noopener noreferrer">WhatsApp +60196273143 <span aria-hidden="true">↗</span></a>'
-            '<!--email_off--><a class="email-link" href="mailto:hello@hunterfoomedia.com">hello@hunterfoomedia.com <span aria-hidden="true">↗</span></a><!--/email_off-->%s</div></div></section>\n') % (next_, cta, wa, WA, n)
+            '<!--email_off--><a class="email-link" href="mailto:hunter@hunterfoomedia.com">hunter@hunterfoomedia.com <span aria-hidden="true">↗</span></a><!--/email_off-->%s</div></div></section>\n') % (next_, cta, wa, WA, n)
 
 def index_main(lang, p):
     h = INDEX[lang]

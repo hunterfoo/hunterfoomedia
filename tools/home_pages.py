@@ -301,7 +301,7 @@ HFAQ["en"] = dict(kicker="FAQ", h="Common questions", qa=[
   'Yes. Hunter Foo Media works with businesses in Malaysia as a Forward Deployed Engineer (FDE). We learn how your team works, then advise where AI fits and what to do first. You can start with advice only. <a class="hm-link" href="/notes/what-is-a-forward-deployed-engineer/">Bosses ask if they should hire an AI engineer</a>.'),
  RANKING_QA["en"],
  ("Where are you based, and how do I contact you?",
-  "We are based in Kuala Lumpur and work with businesses across Malaysia and Singapore, mostly online. WhatsApp +60 19-627 3143 or email <!--email_off-->hello@hunterfoomedia.com<!--/email_off-->."),
+  "We are based in Kuala Lumpur and work with businesses across Malaysia and Singapore, mostly online. WhatsApp +60 19-627 3143 or email <!--email_off-->hunter@hunterfoomedia.com<!--/email_off-->."),
 ])
 HFAQ["zh"] = dict(kicker="常见问题", h="你可能想问的", qa=[
  ("Hunter Foo Media 是做什么的？",
@@ -322,7 +322,7 @@ HFAQ["zh"] = dict(kicker="常见问题", h="你可能想问的", qa=[
   '可以。Hunter Foo Media 以驻场 AI 工程师（FDE）的方式服务马来西亚企业：先了解团队怎么做事，再建议哪里适合用 AI、先做什么。可以先只做顾问。<a class="hm-link" href="/notes/what-is-a-forward-deployed-engineer/">老板问我要不要请一个 AI 工程师</a>。'),
  RANKING_QA["zh"],
  ("你们在哪里？怎么联系？",
-  "我们在吉隆坡，服务马来西亚与新加坡的企业，大部分在线上完成。WhatsApp +60 19-627 3143，或电邮 <!--email_off-->hello@hunterfoomedia.com<!--/email_off-->。"),
+  "我们在吉隆坡，服务马来西亚与新加坡的企业，大部分在线上完成。WhatsApp +60 19-627 3143，或电邮 <!--email_off-->hunter@hunterfoomedia.com<!--/email_off-->。"),
 ])
 HFAQ["ms"] = dict(kicker="Soalan lazim", h="Soalan yang mungkin anda ada", qa=[
  ("Apa yang Hunter Foo Media buat?",
@@ -343,7 +343,7 @@ HFAQ["ms"] = dict(kicker="Soalan lazim", h="Soalan yang mungkin anda ada", qa=[
   'Boleh. Hunter Foo Media bekerja dengan perniagaan di Malaysia sebagai Forward Deployed Engineer (FDE). Kami memahami cara pasukan anda bekerja, kemudian menasihati di mana AI sesuai dan apa yang perlu dibuat dahulu. Anda boleh bermula dengan nasihat sahaja. <a class="hm-link" href="/notes/what-is-a-forward-deployed-engineer/">Boss tanya saya, patut ke upah jurutera AI?</a>.'),
  RANKING_QA["ms"],
  ("Di mana anda berada, dan bagaimana nak hubungi?",
-  "Kami berpangkalan di Kuala Lumpur dan bekerja dengan perniagaan di Malaysia dan Singapura, kebanyakannya secara dalam talian. WhatsApp +60 19-627 3143 atau e-mel <!--email_off-->hello@hunterfoomedia.com<!--/email_off-->."),
+  "Kami berpangkalan di Kuala Lumpur dan bekerja dengan perniagaan di Malaysia dan Singapura, kebanyakannya secara dalam talian. WhatsApp +60 19-627 3143 atau e-mel <!--email_off-->hunter@hunterfoomedia.com<!--/email_off-->."),
 ])
 
 import re as _re
@@ -437,7 +437,7 @@ def _main(k):
     out.append(_home_faq(k))
     out.append('<section class="wrap section contact" id="contact"><p class="eyebrow"><i></i>%s</p><div class="contact-row"><h2>%s</h2><div class="contact-actions">'
                '<a class="button whatsapp" data-wa="%s" href="%s" target="_blank" rel="noopener noreferrer">WhatsApp +60196273143 <span aria-hidden="true">↗</span></a>'
-               '<!--email_off--><a class="email-link" href="mailto:hello@hunterfoomedia.com">hello@hunterfoomedia.com <span aria-hidden="true">↗</span></a><!--/email_off--><p>%s</p></div></div></section>\n' % (
+               '<!--email_off--><a class="email-link" href="mailto:hunter@hunterfoomedia.com">hunter@hunterfoomedia.com <span aria-hidden="true">↗</span></a><!--/email_off--><p>%s</p></div></div></section>\n' % (
                h["ce"], h["ch"], html.escape(h["wamsg"]), wa, h["cnote"]))
     return "\n" + "".join(out)
 

@@ -38,11 +38,11 @@ P["en"] = dict(
  sve="OUR SERVICES", svh="Five services",
  price_l="Quote", quote="Contact us on WhatsApp for a quote", see_web="See the website design page", more_web="Website design page →",
  services=[
-  ("ai-consultant", "AI Consulting | Forward Deployed Engineer style", "<p>We work like a Forward Deployed Engineer embedded in your company. We learn how your business and team work, then advise where AI fits, what to do first and how to do it, so you keep up with AI without chasing every new tool.</p><ul class=\"sv-points\"><li>One consulting meeting a month</li><li>Review which tasks can be handed to AI</li><li>A clear plan with priorities</li><li>Hands-on implementation when you need it (optional)</li></ul>", "Contact us on WhatsApp for a quote", None),
+  ("ai-consultant", "AI Consulting | Forward Deployed Engineer style", "<p>As an <a href=\"/\">AI agency in Malaysia</a>, we work like a Forward Deployed Engineer embedded in your company. We learn how your business and team work, then advise where AI fits, what to do first and how to do it, so you keep up with AI without chasing every new tool.</p><ul class=\"sv-points\"><li>One consulting meeting a month</li><li>Review which tasks can be handed to AI</li><li>A clear plan with priorities</li><li>Hands-on implementation when you need it (optional)</li></ul>", "Contact us on WhatsApp for a quote", None),
   ("website-building", "Website building", "We build a company website that Google and AI assistants can read and find. It is the base that Website AI keeps up to date.", "Contact us on WhatsApp for a quote", "/website-design/"),
   ("manage", "Website maintenance + Google Business Profile management", "Website AI keeps your web pages up to date, and we look after your Google Business Profile, so Google and AI assistants keep reading and finding you.", "Contact us on WhatsApp for a quote", "/website-design/"),
   ("social-media", "Social media management", "Marketing AI drafts 8 posts a month for you (caption and image), plus 2 AI reels (15 seconds each) a month. Nothing is published until you approve it.", "Contact us on WhatsApp for a quote", None),
-  ("custom-ai", "Customized AI system", "If the six digital employees aren't enough, we build something made for your company. For example: an AI knowledge base that answers questions from your own company documents; workflows that link your repeated steps together automatically; a call system where AI assists during phone calls; a calendar system that books and schedules for you. And more, depending on what you need.", "Contact us on WhatsApp for a quote", None)],
+  ("custom-ai", "Customized AI system", "If the six digital employees aren't enough, we build a <a href=\"/custom-ai-development/\">custom AI system</a> made for your company. For example: an AI knowledge base that answers questions from your own company documents; workflows that link your repeated steps together automatically; a call system where AI assists during phone calls; a calendar system that books and schedules for you. And more, depending on what you need.", "Contact us on WhatsApp for a quote", None)],
  aie="WHAT OUR AI CAN DO", aih="What our AI can do", demo_l="Try the interactive demo",
  aisub="Six digital employees: three serve your customers, three help your team.",
  outh="Outside: serving customers", inh="Inside: helping your team",
@@ -87,11 +87,11 @@ P["zh"] = dict(
  sve="我们的服务", svh="五项服务",
  price_l="报价", quote="欢迎 WhatsApp 咨询报价", see_web="看制作网站页", more_web="制作网站页 →",
  services=[
-  ("ai-consultant", "AI 顾问｜FDE 驻场式陪跑", "<p>我们像你公司里的 Forward Deployed Engineer：先了解你的业务和团队，再告诉你哪里适合用 AI、先做什么、怎么做。你不用自己追新工具，有我们帮你判断。</p><ul class=\"sv-points\"><li>每月一次顾问会议</li><li>盘点公司里哪些工作可以交给 AI</li><li>给你一份清楚的建议和优先顺序</li><li>需要落地时，我们可以帮你执行（可选）</li></ul>", "欢迎 WhatsApp 咨询报价", None),
+  ("ai-consultant", "AI 顾问｜FDE 驻场式陪跑", "<p>作为<a href=\"/zh/\">马来西亚 AI agency</a>，我们像你公司里的 Forward Deployed Engineer：先了解你的业务和团队，再告诉你哪里适合用 AI、先做什么、怎么做。你不用自己追新工具，有我们帮你判断。</p><ul class=\"sv-points\"><li>每月一次顾问会议</li><li>盘点公司里哪些工作可以交给 AI</li><li>给你一份清楚的建议和优先顺序</li><li>需要落地时，我们可以帮你执行（可选）</li></ul>", "欢迎 WhatsApp 咨询报价", None),
   ("website-building", "制作网站", "做一个 Google 和 AI 助手读得懂、找得到的公司网站，也是网站 AI 持续更新的基础。", "欢迎 WhatsApp 咨询报价", "/website-design/"),
   ("manage", "网站维护 + Google Business Profile 管理", "网站 AI 帮你持续更新网页内容，我们也帮你管理 Google Business Profile，让 Google 和 AI 助手一直读得懂、找得到你。", "欢迎 WhatsApp 咨询报价", "/website-design/"),
   ("social-media", "社交媒体管理", "营销 AI 每月帮你起草 8 篇帖子（文案加图片），另外每月做 2 条 15 秒的 AI 短视频（reel）。你批准后才发布。", "欢迎 WhatsApp 咨询报价", None),
-  ("custom-ai", "定制 AI 系统", "如果六位数字员工还不够，我们按你公司的需要量身做。例如：用公司资料回答问题的 AI 知识库；把重复的步骤自动串起来的流程；电话通话中由 AI 协助的通话系统；自动排日程、约时间的日历系统。还有别的，看你需要什么。", "欢迎 WhatsApp 咨询报价", None)],
+  ("custom-ai", "定制 AI 系统", "如果六位数字员工还不够，我们按你公司的需要量身打造<a href=\"/zh/custom-ai-development/\">定制 AI 系统</a>。例如：用公司资料回答问题的 AI 知识库；把重复的步骤自动串起来的流程；电话通话中由 AI 协助的通话系统；自动排日程、约时间的日历系统。还有别的，看你需要什么。", "欢迎 WhatsApp 咨询报价", None)],
  aie="我们的 AI 能做什么", aih="我们的 AI 能做什么", demo_l="试用互动演示",
  aisub="六位数字员工：三位服务客户，三位帮团队。",
  outh="对外：服务客户", inh="对内：帮团队做事",
@@ -136,11 +136,11 @@ P["ms"] = dict(
  sve="PERKHIDMATAN KAMI", svh="Lima perkhidmatan",
  price_l="Sebut harga", quote="Hubungi kami di WhatsApp untuk sebut harga", see_web="Lihat halaman reka bentuk laman web", more_web="Halaman laman web →",
  services=[
-  ("ai-consultant", "Perundingan AI | Gaya Forward Deployed Engineer", "<p>Kami bekerja seperti Forward Deployed Engineer yang ditempatkan di syarikat anda. Kami mempelajari bagaimana perniagaan dan pasukan anda berfungsi, kemudian menasihati di mana AI sesuai, apa yang perlu dibuat dahulu dan bagaimana membuatnya, supaya anda dapat mengikuti rentak AI tanpa mengejar setiap alat baharu.</p><ul class=\"sv-points\"><li>Mesyuarat perunding sebulan sekali</li><li>Tinjau tugas mana dalam syarikat yang boleh diserahkan kepada AI</li><li>Satu rancangan yang jelas beserta keutamaan</li><li>Pelaksanaan secara langsung apabila anda memerlukannya (pilihan)</li></ul>", "Hubungi kami di WhatsApp untuk sebut harga", None),
+  ("ai-consultant", "Perundingan AI | Gaya Forward Deployed Engineer", "<p>Sebagai <a href=\"/ms/\">agensi AI di Malaysia</a>, kami bekerja seperti Forward Deployed Engineer yang ditempatkan di syarikat anda. Kami mempelajari bagaimana perniagaan dan pasukan anda berfungsi, kemudian menasihati di mana AI sesuai, apa yang perlu dibuat dahulu dan bagaimana membuatnya, supaya anda dapat mengikuti rentak AI tanpa mengejar setiap alat baharu.</p><ul class=\"sv-points\"><li>Mesyuarat perunding sebulan sekali</li><li>Tinjau tugas mana dalam syarikat yang boleh diserahkan kepada AI</li><li>Satu rancangan yang jelas beserta keutamaan</li><li>Pelaksanaan secara langsung apabila anda memerlukannya (pilihan)</li></ul>", "Hubungi kami di WhatsApp untuk sebut harga", None),
   ("website-building", "Pembinaan laman web", "Kami bina laman web syarikat yang boleh dibaca dan ditemui oleh Google dan pembantu AI. Ia asas yang AI Laman Web kemas kini.", "Hubungi kami di WhatsApp untuk sebut harga", "/website-design/"),
   ("manage", "Penyelenggaraan laman web + pengurusan Google Business Profile", "AI Laman Web memastikan halaman web anda dikemas kini, dan kami menjaga Google Business Profile anda, supaya Google dan pembantu AI terus membaca dan menemui anda.", "Hubungi kami di WhatsApp untuk sebut harga", "/website-design/"),
   ("social-media", "Pengurusan media sosial", "AI Pemasaran merangka 8 hantaran sebulan untuk anda (kapsyen dan imej), serta 2 reel AI (15 saat setiap satu) sebulan. Tiada apa diterbitkan sehingga anda luluskan.", "Hubungi kami di WhatsApp untuk sebut harga", None),
-  ("custom-ai", "Sistem AI tersuai", "Jika enam pekerja digital belum cukup, kami bina sesuatu yang dibuat khas untuk syarikat anda. Contohnya: pangkalan pengetahuan AI yang menjawab soalan berdasarkan dokumen syarikat anda sendiri; aliran kerja yang menyambungkan langkah berulang anda secara automatik; sistem panggilan di mana AI membantu semasa panggilan telefon; sistem kalendar yang menetapkan jadual dan temu janji untuk anda. Dan lagi, bergantung pada keperluan anda.", "Hubungi kami di WhatsApp untuk sebut harga", None)],
+  ("custom-ai", "Sistem AI tersuai", "Jika enam pekerja digital belum cukup, kami bina <a href=\"/ms/custom-ai-development/\">sistem AI tersuai</a> untuk syarikat anda. Contohnya: pangkalan pengetahuan AI yang menjawab soalan berdasarkan dokumen syarikat anda sendiri; aliran kerja yang menyambungkan langkah berulang anda secara automatik; sistem panggilan di mana AI membantu semasa panggilan telefon; sistem kalendar yang menetapkan jadual dan temu janji untuk anda. Dan lagi, bergantung pada keperluan anda.", "Hubungi kami di WhatsApp untuk sebut harga", None)],
  aie="APA AI KAMI BOLEH BUAT", aih="Apa AI kami boleh buat", demo_l="Cuba demo interaktif",
  aisub="Enam pekerja digital: tiga melayan pelanggan, tiga membantu pasukan.",
  outh="Di luar: melayan pelanggan", inh="Di dalam: membantu pasukan",
@@ -214,7 +214,7 @@ def _main(k):
              % (h["aie"], h["aih"], six_cards(k), links(k, ("recruit", "clinic", "restaurant", "cases"))))
     o.append('<section class="wrap section contact" id="contact"><p class="eyebrow"><i></i>%s</p><div class="contact-row"><h2>%s</h2><div class="contact-actions">'
              '<a class="button whatsapp" data-wa="%s" href="%s" target="_blank" rel="noopener noreferrer">WhatsApp +60196273143 <span aria-hidden="true">↗</span></a>'
-             '<!--email_off--><a class="email-link" href="mailto:hello@hunterfoomedia.com">hello@hunterfoomedia.com <span aria-hidden="true">↗</span></a><!--/email_off--><p>%s</p></div></div></section>\n'
+             '<!--email_off--><a class="email-link" href="mailto:hunter@hunterfoomedia.com">hunter@hunterfoomedia.com <span aria-hidden="true">↗</span></a><!--/email_off--><p>%s</p></div></div></section>\n'
              % (h["ce"], h["ch"], html.escape(h["wamsg"]), wa, h["cnote"]))
     return "\n" + "".join(o)
 

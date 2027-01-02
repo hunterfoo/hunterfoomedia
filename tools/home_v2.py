@@ -111,7 +111,7 @@ def _stage(k):
     # preload=none: the mp4 is not fetched until the visitor presses play. No autoplay (voiceover).
     return ('<section class="paper hm-sec" id="stages" aria-labelledby="hm-stages-h"><div class="wrap section hm-stages">'
             '<figure class="hm-stages-media"><video class="hm-stages-video" controls playsinline preload="none" '
-            'poster="/assets/video/hfm-ai-stages-%s.jpg" width="1080" height="1920" aria-label="%s" title="%s" '
+            'poster="/assets/video/hfm-ai-stages-%s.webp" width="1080" height="1920" aria-label="%s" title="%s" '
             'src="/assets/video/hfm-ai-stages-%s.mp4"></video></figure>'
             '<div class="hm-stages-copy"><p class="pd-kicker">%s</p><h2 class="hm-h2" id="hm-stages-h">%s</h2>'
             '<p class="hm-p">%s</p></div></div></section>\n'
@@ -156,7 +156,7 @@ def _main(k):
     o.append(_home_faq(k))
     o.append('<section class="wrap section contact" id="contact"><p class="eyebrow"><i></i>%s</p><div class="contact-row"><h2>%s</h2><div class="contact-actions">'
              '<a class="button whatsapp" data-wa="%s" href="%s" target="_blank" rel="noopener noreferrer">WhatsApp +60196273143 <span aria-hidden="true">↗</span></a>'
-             '<!--email_off--><a class="email-link" href="mailto:hello@hunterfoomedia.com">hello@hunterfoomedia.com <span aria-hidden="true">↗</span></a><!--/email_off--><p>%s</p></div></div></section>\n'
+             '<!--email_off--><a class="email-link" href="mailto:hunter@hunterfoomedia.com">hunter@hunterfoomedia.com <span aria-hidden="true">↗</span></a><!--/email_off--><p>%s</p></div></div></section>\n'
              % (h["ce"], h["ch"], html.escape(h["wamsg"]), wa, x["cnote"]))
     return "\n" + "".join(o)
 

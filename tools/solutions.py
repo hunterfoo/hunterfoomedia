@@ -139,6 +139,20 @@ Restaurant rosters in Singapore|新加坡餐饮排班|Jadual restoran di Singapu
 For a Singapore food business, we connected AI to the roster process. A draft gives the manager a starting point for reviewing shifts. In a review, we look at changes such as a staff member moving to an earlier shift and check which duties still need cover before the team uses the schedule.|在新加坡的餐饮项目中，我们把 AI 接入排班流程。主管以草稿为起点核对班次。例如员工调去早班，就要检查原班次哪些工作还没人接手，确认后才使用班表。|Bagi sebuah perniagaan makanan di Singapura, kami menghubungkan AI dengan proses penjadualan. Pengurus menggunakan draf untuk menyemak syif. Jika staf berpindah ke syif lebih awal, semak tugas yang masih memerlukan pengganti sebelum jadual digunakan.
 """)
 
+# One extra in-body link on industry and case-study pages (before, anchor text, after, target path).
+MORE_LINKS = {
+    "recruit": {
+        "en": ("Hunter Foo Media is an ", "AI agency in Malaysia", " based in Kuala Lumpur.", "/"),
+        "zh": ("Hunter Foo Media 是位于吉隆坡的", "马来西亚 AI agency", "。", "/"),
+        "ms": ("Hunter Foo Media ialah ", "agensi AI di Malaysia", " yang berpangkalan di Kuala Lumpur.", "/"),
+    },
+    "cases": {
+        "en": ("If your team needs a system built around its own records and steps, see our ", "custom AI system", " work.", "/custom-ai-development/"),
+        "zh": ("如果你的团队需要一套按自己的记录和步骤搭建的系统，可以看看我们的", "定制 AI 系统", "开发。", "/custom-ai-development/"),
+        "ms": ("Jika pasukan anda perlukan sistem yang dibina mengikut rekod dan langkah sendiri, lihat kerja ", "sistem AI tersuai", " kami.", "/custom-ai-development/"),
+    },
+}
+
 LABELS = {
     "en": ("Home", "Services", "Related topics", "Try the AI demo", "Hi Hunter, I read your page on "),
     "zh": ("首页", "服务", "相关主题", "体验 AI 演示", "你好 Hunter，我想了解"),
@@ -176,6 +190,13 @@ def render(key, lang, domain, crumbs):
         f'<p>{escape(item["text"][lang][1])}</p></a></li>'
         for item in (PAGES[k] for k in entry["related"])
     )
+    more = MORE_LINKS.get(key)
+    more_html = ""
+    if more:
+        before, anchor_text, after, target = more[lang]
+        prefix = "" if lang == "en" else "/" + lang
+        href = prefix + target if target != "/" else (prefix + "/" if prefix else "/")
+        more_html = f'<p class="sv-more">{escape(before)}<a class="hm-link" href="{href}">{escape(anchor_text)}</a>{escape(after)}</p>'
     extra = EXTRA.get(key)
     extra_html = faq_html = ""
     faqs = []
@@ -202,7 +223,7 @@ def render(key, lang, domain, crumbs):
 </div></section>
 {faq_html}<section class="paper hm-sec"><div class="wrap section">
   <h2 class="hm-h2">{related}</h2><ul class="hm-notes">{cards}</ul>
-  <p class="hm-links"><a class="hm-link" href="/services/">{services} →</a></p>
+  <p class="hm-links"><a class="hm-link" href="/services/">{services} →</a></p>{more_html}
 </div></section>"""
     web = {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title,
            "description": desc, "isPartOf": {"@id": domain + "/#website"}}

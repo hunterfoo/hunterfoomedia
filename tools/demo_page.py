@@ -188,8 +188,8 @@ DATA["zh"] = dict(
 
 # ---------------------------------------------------------------- MS
 P["ms"] = dict(
- title="Cuba AI Kami: Demo Interaktif (Data Contoh) | Hunter Foo Media",
- desc="Demo klik-dan-cuba enam pekerja digital AI: laman web, pemasaran, khidmat pelanggan, kerani, pengurus dan PA. Data contoh sahaja. Tiada apa dihantar atau diterbitkan.",
+ title="Cuba AI Kami: Demo Interaktif untuk PKS | Hunter Foo Media",
+ desc="Demo klik-dan-cuba enam pekerja digital AI: laman web, pemasaran, khidmat pelanggan, kerani, pengurus dan PA. Data contoh sahaja, tiada apa dihantar.",
  eyebrow="DEMO · DATA CONTOH", h1='Cuba apa yang <span class="orange">AI kami boleh buat</span>',
  lede="Klik enam pekerja digital contoh. Ini demo dengan data contoh rekaan. Tiada apa dihantar, diterbitkan atau disimpan.",
  out="Di luar: melayan pelanggan", inn="Di dalam: membantu pasukan",
@@ -301,7 +301,7 @@ def _main(k):
     o.append('<script type="application/json" id="dm-data">%s</script>\n' % blob)
     o.append('<section class="wrap section contact" id="contact"><p class="eyebrow"><i></i>%s</p><div class="contact-row"><h2>%s</h2><div class="contact-actions">'
              '<a class="button whatsapp" data-wa="%s" href="%s" target="_blank" rel="noopener noreferrer">%s <span aria-hidden="true">↗</span></a>'
-             '<!--email_off--><a class="email-link" href="mailto:hello@hunterfoomedia.com">hello@hunterfoomedia.com <span aria-hidden="true">↗</span></a><!--/email_off--><p>%s</p></div></div></section>\n'
+             '<!--email_off--><a class="email-link" href="mailto:hunter@hunterfoomedia.com">hunter@hunterfoomedia.com <span aria-hidden="true">↗</span></a><!--/email_off--><p>%s</p></div></div></section>\n'
              % (h["ce"], h["ch"], html.escape(h["wamsg"]), wa, h["cta"], h["cnote"]))
     return "\n" + "".join(o)
 

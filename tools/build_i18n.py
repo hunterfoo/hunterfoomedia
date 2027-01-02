@@ -32,8 +32,13 @@ FONT_LINKS = (
     '<link rel="stylesheet" href="%s">\n' % FONT_HREF
 )
 
-def ensure_font_links(s):
-    """Insert font preconnect + stylesheet once, just before /styles.css (or </head>)."""
+FONT_HREF_LATIN = "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+
+def ensure_font_links(s, lang="zh"):
+    """Insert font preconnect + stylesheet once, just before /styles.css (or </head>).
+    Noto Sans SC is only needed on /zh/ pages; EN and MS pages load DM Sans only."""
+    if lang != "zh":
+        s = s.replace(FONT_HREF, FONT_HREF_LATIN)
     if "fonts.googleapis.com/css2" in s and "fonts.gstatic.com" in s:
         return s
     needle = '<link rel="stylesheet" href="/styles.css">'
@@ -46,7 +51,7 @@ SUF = {"en": " a year", "ms": " setahun"}
 ORG = {"@type": ["Organization", "ProfessionalService"], "@id": D + "/#organization", "name": "Hunter Foo Media",
        "legalName": "HF Media Solution", "alternateName": "Hunter Foo Media",
        "identifier": {"@type": "PropertyValue", "propertyID": "Malaysia business registration (SSM)", "value": "IP0633909-U"},
-       "url": D + "/", "logo": D + "/assets/hfm-logo.png", "email": "hello@hunterfoomedia.com", "telephone": "+60 19-627 3143",
+       "url": D + "/", "logo": D + "/assets/hfm-logo.png", "email": "hunter@hunterfoomedia.com", "telephone": "+60 19-627 3143",
        "address": {"@type": "PostalAddress", "streetAddress": "D-1-28, Residensi Bandar Razak, Salak Selatan", "postalCode": "57100",
                    "addressLocality": "Kuala Lumpur", "addressRegion": "Wilayah Persekutuan Kuala Lumpur", "addressCountry": "MY"},
        "areaServed": [{"@type": "Country", "name": "Malaysia"}, {"@type": "Country", "name": "Singapore"}],
@@ -66,7 +71,7 @@ ORG = {"@type": ["Organization", "ProfessionalService"], "@id": D + "/#organizat
        "knowsAbout": ["AI agency", "AI automation for SMEs", "Forward Deployed Engineer (FDE)", "custom AI development",
                       "WhatsApp AI automation", "Google Business Profile management"],
        "founder": {"@id": D + "/#founder"},
-       "contactPoint": [{"@type": "ContactPoint", "telephone": "+60 19-627 3143", "email": "hello@hunterfoomedia.com",
+       "contactPoint": [{"@type": "ContactPoint", "telephone": "+60 19-627 3143", "email": "hunter@hunterfoomedia.com",
                          "contactType": "customer service", "url": "https://wa.me/60196273143",
                          "availableLanguage": ["en", "zh-Hans", "ms"], "areaServed": ["MY", "SG"]}]}
 
@@ -111,7 +116,7 @@ ADDR_FOOT = "D-1-28, Residensi Bandar Razak, Salak Selatan, 57100 Kuala Lumpur, 
 
 def legal(lang, p):
     return ('<p class="legal">© <span id="year">2026</span> HF Media Solution (IP0633909-U) · Hunter Foo Media · '
-            'WhatsApp <a href="https://wa.me/60196273143">+60 19-627 3143</a> · <!--email_off--><a href="mailto:hello@hunterfoomedia.com">hello@hunterfoomedia.com</a><!--/email_off--> · '
+            'WhatsApp <a href="https://wa.me/60196273143">+60 19-627 3143</a> · <!--email_off--><a href="mailto:hunter@hunterfoomedia.com">hunter@hunterfoomedia.com</a><!--/email_off--> · '
             '%s · '
             '<a href="%s/about/">%s</a></p>' % (ADDR_FOOT, p, LEGAL[lang]))
 
@@ -186,14 +191,14 @@ def foot_html(lang):
     svc = "".join('<a href="%s%s">%s</a>' % (p, "/website-design/" if sid == "website-building" else "/services/#" + sid, short(name))
                   for sid, name, d_, pr, l_ in SP[lang]["services"])
     ct = ('<a href="https://wa.me/60196273143" target="_blank" rel="noopener noreferrer">WhatsApp +60 19-627 3143</a>'
-          '<!--email_off--><a href="mailto:hello@hunterfoomedia.com">hello@hunterfoomedia.com</a><!--/email_off-->')
+          '<!--email_off--><a href="mailto:hunter@hunterfoomedia.com">hunter@hunterfoomedia.com</a><!--/email_off-->')
     svc += '<a href="%s/demo/">%s</a>' % (p, FOOT_DEMO[lang])
     return ('<div class="fn-g"><strong>%s</strong>%s</div><div class="fn-g"><strong>%s</strong>%s</div>' % (FOOT_G[lang][0], svc, FOOT_G[lang][1], ct))
 
 def build(src, path, lang):
     p, hl, loc, _ = LANGS[lang]
     s = src
-    s = ensure_font_links(s)
+    s = ensure_font_links(s, lang)
     s = re.sub(r'(<nav class="compact" aria-label="[^"]*">).*?</nav>', r'\1@@NAV@@</nav>', s, count=1, flags=re.S)
     s = re.sub(r'(<nav class="footer-nav" aria-label="[^"]*">).*?</nav>', r'\1@@FNAV@@</nav>', s, count=1, flags=re.S)
     if lang != "zh":
