@@ -4,6 +4,7 @@ The build step localises root-relative URLs and supplies the shared organisation
 """
 from html import escape
 from urllib.parse import quote
+from service_detail import DETAIL, CONTACT
 
 PAGES = {}
 LANG = {"en": 0, "zh": 1, "ms": 2}
@@ -197,6 +198,21 @@ def render(key, lang, domain, crumbs):
         prefix = "" if lang == "en" else "/" + lang
         href = prefix + target if target != "/" else (prefix + "/" if prefix else "/")
         more_html = f'<p class="sv-more">{escape(before)}<a class="hm-link" href="{href}">{escape(anchor_text)}</a>{escape(after)}</p>'
+    detail = DETAIL.get(key)
+    detail_html = ""
+    if detail:
+        blocks = []
+        secs = detail["sections"][lang]
+        for n, (h2, paras, items) in enumerate(secs, 1):
+            body_html = "".join(f"<p>{escape(p)}</p>" for p in paras)
+            if items:
+                tag = "ol" if n == 2 else "ul"
+                body_html += f'<{tag} class="sv-points">' + "".join(f"<li>{escape(i)}</li>" for i in items) + f"</{tag}>"
+            if n == len(secs):
+                body_html += f'<p>{CONTACT[lang]}</p>'
+            blocks.append(f'<article class="sv-block"><span class="hm-n">{n}</span>'
+                          f'<div class="sv-body"><h2 class="hm-h2">{escape(h2)}</h2>{body_html}</div></article>')
+        detail_html = '<section class="paper hm-sec sv-sec sv-detail"><div class="wrap section">' + "".join(blocks) + "</div></section>\n"
     extra = EXTRA.get(key)
     extra_html = faq_html = ""
     faqs = []
@@ -204,8 +220,17 @@ def render(key, lang, domain, crumbs):
         extra_html = (f'<p class="lede">{escape(extra["intro"][lang])}</p>'
                       f'<p class="lede">{escape(extra["area"][lang])}</p>')
         faqs = [(q, a.format(wa=WA_LINK[lang])) for q, a in extra["faq"][lang]]
+        if detail:
+            faqs = faqs + list(detail["faq"][lang])
         kicker, faq_h = FAQ_LABELS[lang]
         items = "".join('<details%s><summary>%s</summary><p>%s</p></details>' % (' open' if i == 0 else '', escape(q), a)
+                        for i, (q, a) in enumerate(faqs))
+        faq_html = (f'<section class="paper pd-faq-wrap" id="faq"><div class="wrap section"><div class="pd-faq">'
+                    f'<p class="pd-kicker">{kicker}</p><h2>{faq_h}</h2>{items}</div></div></section>\n')
+    if detail and not extra:
+        faqs = list(detail["faq"][lang])
+        kicker, faq_h = FAQ_LABELS[lang]
+        items = "".join('<details%s><summary>%s</summary><p>%s</p></details>' % (' open' if i == 0 else '', escape(q), escape(a))
                         for i, (q, a) in enumerate(faqs))
         faq_html = (f'<section class="paper pd-faq-wrap" id="faq"><div class="wrap section"><div class="pd-faq">'
                     f'<p class="pd-kicker">{kicker}</p><h2>{faq_h}</h2>{items}</div></div></section>\n')
@@ -221,7 +246,7 @@ def render(key, lang, domain, crumbs):
 <section class="paper hm-sec sv-sec"><div class="wrap section">
   <h2 class="hm-h2">{escape(heading)}</h2>{sections}
 </div></section>
-{faq_html}<section class="paper hm-sec"><div class="wrap section">
+{detail_html}{faq_html}<section class="paper hm-sec"><div class="wrap section">
   <h2 class="hm-h2">{related}</h2><ul class="hm-notes">{cards}</ul>
   <p class="hm-links"><a class="hm-link" href="/services/">{services} →</a></p>{more_html}
 </div></section>"""
